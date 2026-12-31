@@ -1,0 +1,1418 @@
+{
+  "target_date": "20261228",
+  "notes": "Slate 2026-12-28 \u2014 41 verified live lines (LIVE ONLY (zero estimated); 3 moved vs open). Odds API: 349/500 left | spent 0 (day 33/82) | cache hits 4.",
+  "props": {
+    "harles_assey": {
+      "player": "Charles Bassey",
+      "matchup": "GS @ PHX",
+      "market": "REB",
+      "line": 9.5,
+      "over_odds": 122,
+      "under_odds": -127,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+122",
+          "under": "-127"
+        },
+        "FanDuel": {
+          "over": "+108",
+          "under": "-144"
+        },
+        "PrizePicks": {
+          "over": "-137 @9",
+          "under": "-137 @9"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28GSWPHX-GSWCBASSEY28-10",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 6893,
+      "open_line": 9.5,
+      "open_over_odds": 122,
+      "open_under_odds": -127,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "axel_endeborg": {
+      "player": "Yaxel Lendeborg",
+      "matchup": "GS @ PHX",
+      "market": "PTS",
+      "line": 19.5,
+      "over_odds": 113,
+      "under_odds": -117,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+113",
+          "under": "-117"
+        },
+        "FanDuel": {
+          "over": "-106",
+          "under": "-125"
+        },
+        "PrizePicks": {
+          "over": "-137 (2P)",
+          "under": "-137 (2P)"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWYLENDEBORG1-20",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 12387,
+      "open_line": 19.5,
+      "open_over_odds": 108,
+      "open_under_odds": -117,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -1.13,
+      "under_move_pp": 0.0
+    },
+    "ikola_oki": {
+      "player": "Nikola Joki\u0107",
+      "matchup": "MIN @ DEN",
+      "market": "PRA",
+      "line": 44.5,
+      "over_odds": -122,
+      "under_odds": 117,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-122",
+          "under": "+117"
+        },
+        "FanDuel": {
+          "over": "-106 @45.5",
+          "under": "-125 @45.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @45.5",
+          "under": "-137 @45.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPRA-26DEC28MINDEN-DENNJOKIC15-45",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 3371,
+      "open_line": 44.5,
+      "open_over_odds": -122,
+      "open_under_odds": 117,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "van_obley_3": {
+      "player": "Evan Mobley",
+      "matchup": "CLE @ BOS",
+      "market": "3PM",
+      "line": 1.5,
+      "over_odds": 133,
+      "under_odds": -138,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+133",
+          "under": "-138"
+        },
+        "Polymarket": {
+          "over": "+133",
+          "under": "-170"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBA3PT-26DEC28CLEBOS-CLEEMOBLEY4-2",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 6266,
+      "open_line": 1.5,
+      "open_over_odds": 133,
+      "open_under_odds": -138,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "amal_head": {
+      "player": "Jamal Shead",
+      "matchup": "NO @ TOR",
+      "market": "PRA",
+      "line": 14.5,
+      "over_odds": 108,
+      "under_odds": -117,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+108",
+          "under": "-117"
+        },
+        "FanDuel": {
+          "over": "-106",
+          "under": "-125"
+        },
+        "PrizePicks": {
+          "over": "-137 @14",
+          "under": "-137 @14"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPRA-26DEC28NOPTOR-TORJSHEAD1-15",
+      "game_state": "pre",
+      "book_spread": 0.02,
+      "book_vol": 2268,
+      "open_line": 14.5,
+      "open_over_odds": 117,
+      "open_under_odds": -122,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 1.99,
+      "under_move_pp": -1.04
+    },
+    "mmanuel_uickley": {
+      "player": "Immanuel Quickley",
+      "matchup": "NO @ TOR",
+      "market": "PTS",
+      "line": 19.5,
+      "over_odds": -117,
+      "under_odds": 113,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-117",
+          "under": "+113"
+        },
+        "FanDuel": {
+          "over": "-102 @20.5",
+          "under": "-130 @20.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @20.5",
+          "under": "-137 @20.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28NOPTOR-TORIQUICKLEY5-20",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 1698,
+      "open_line": 19.5,
+      "open_over_odds": -122,
+      "open_under_odds": 117,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -1.04,
+      "under_move_pp": 0.87
+    },
+    "evin_ooker": {
+      "player": "Devin Booker",
+      "matchup": "GS @ PHX",
+      "market": "PTS",
+      "line": 29.5,
+      "over_odds": -104,
+      "under_odds": 100,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-104",
+          "under": "+100"
+        },
+        "FanDuel": {
+          "over": "-110",
+          "under": "-120"
+        },
+        "PrizePicks": {
+          "over": "-137 (2P)",
+          "under": "-137 (2P)"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28GSWPHX-PHXDBOOKER15-30",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 2082,
+      "open_line": 29.5,
+      "open_over_odds": -104,
+      "open_under_odds": 100,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "arrett_llen": {
+      "player": "Jarrett Allen",
+      "matchup": "CLE @ BOS",
+      "market": "BLK",
+      "line": 0.5,
+      "over_odds": -144,
+      "under_odds": 138,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-144",
+          "under": "+138"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBABLK-26DEC28CLEBOS-CLEJALLEN31-1",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 2521,
+      "open_line": 0.5,
+      "open_over_odds": -150,
+      "open_under_odds": 144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -0.98,
+      "under_move_pp": 1.03
+    },
+    "mmanuel_uickley_9": {
+      "player": "Immanuel Quickley",
+      "matchup": "NO @ TOR",
+      "market": "AST",
+      "line": 7.5,
+      "over_odds": 138,
+      "under_odds": -144,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+138",
+          "under": "-144"
+        },
+        "FanDuel": {
+          "over": "+116",
+          "under": "-154"
+        },
+        "PrizePicks": {
+          "over": "-137 @7",
+          "under": "-137 @7"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28NOPTOR-TORIQUICKLEY5-8",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 5465,
+      "open_line": 7.5,
+      "open_over_odds": 138,
+      "open_under_odds": -144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "a_elo_all_3": {
+      "player": "LaMelo Ball",
+      "matchup": "MIN @ DEN",
+      "market": "3PM",
+      "line": 3.5,
+      "over_odds": 117,
+      "under_odds": -122,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+117",
+          "under": "-122"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBA3PT-26DEC28MINDEN-MINLBALL1-4",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 7532,
+      "open_line": 3.5,
+      "open_over_odds": 138,
+      "open_under_odds": -144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 4.07,
+      "under_move_pp": -4.06
+    },
+    "ollin_illespie": {
+      "player": "Collin Gillespie",
+      "matchup": "GS @ PHX",
+      "market": "REB",
+      "line": 3.5,
+      "over_odds": 138,
+      "under_odds": -144,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+138",
+          "under": "-144"
+        },
+        "FanDuel": {
+          "over": "+118",
+          "under": "-158"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXCGILLESPIE12-4",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 924,
+      "open_line": 3.5,
+      "open_over_odds": 138,
+      "open_under_odds": -144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "ayson_atum": {
+      "player": "Jayson Tatum",
+      "matchup": "CLE @ BOS",
+      "market": "AST",
+      "line": 5.5,
+      "over_odds": -194,
+      "under_odds": 186,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-194",
+          "under": "+186"
+        },
+        "FanDuel": {
+          "over": "-125 @6.5",
+          "under": "-106 @6.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @6.5",
+          "under": "-137 @6.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28CLEBOS-BOSJTATUM0-6",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 966,
+      "open_line": 5.5,
+      "open_over_odds": -194,
+      "open_under_odds": 186,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "amal_head_13": {
+      "player": "Jamal Shead",
+      "matchup": "NO @ TOR",
+      "market": "AST",
+      "line": 5.5,
+      "over_odds": 127,
+      "under_odds": -133,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+127",
+          "under": "-133"
+        },
+        "FanDuel": {
+          "over": "-166 @4.5",
+          "under": "+124 @4.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @5",
+          "under": "-137 @5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28NOPTOR-TORJSHEAD1-6",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 1315,
+      "open_line": 5.5,
+      "open_over_odds": 127,
+      "open_under_odds": -133,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "ollin_urray_oyles_3": {
+      "player": "Collin Murray-Boyles",
+      "matchup": "NO @ TOR",
+      "market": "3PM",
+      "line": 0.5,
+      "over_odds": 104,
+      "under_odds": -108,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+104",
+          "under": "-108"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBA3PT-26DEC28NOPTOR-TORCMURRAYBOYLES30-1",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 1224,
+      "open_line": 0.5,
+      "open_over_odds": 104,
+      "open_under_odds": -113,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": -1.13
+    },
+    "arrett": {
+      "player": "RJ Barrett",
+      "matchup": "NO @ TOR",
+      "market": "PTS",
+      "line": 24.5,
+      "over_odds": 170,
+      "under_odds": -178,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+170",
+          "under": "-178"
+        },
+        "FanDuel": {
+          "over": "-118 @22.5",
+          "under": "-112 @22.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @22.5",
+          "under": "-137 @22.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28NOPTOR-TORRBARRETT9-25",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 1203,
+      "open_line": 24.5,
+      "open_over_odds": 163,
+      "open_under_odds": -178,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -0.99,
+      "under_move_pp": 0.0
+    },
+    "ichael_orter_r": {
+      "player": "Michael Porter Jr.",
+      "matchup": "NO @ TOR",
+      "market": "PTS",
+      "line": 19.5,
+      "over_odds": 138,
+      "under_odds": -144,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+138",
+          "under": "-144"
+        },
+        "FanDuel": {
+          "over": "-102 @18.5",
+          "under": "-130 @18.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @18.5",
+          "under": "-137 @18.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPMPORTER17-20",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 2349,
+      "open_line": 19.5,
+      "open_over_odds": 138,
+      "open_under_odds": -144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "am_errill": {
+      "player": "Sam Merrill",
+      "matchup": "CLE @ BOS",
+      "market": "AST",
+      "line": 1.5,
+      "over_odds": -156,
+      "under_odds": 150,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-156",
+          "under": "+150"
+        },
+        "FanDuel": {
+          "over": "+154 @2.5",
+          "under": "-210 @2.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28CLEBOS-CLESMERRILL5-2",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 868,
+      "open_line": 1.5,
+      "open_over_odds": -156,
+      "open_under_odds": 150,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "axel_endeborg_19": {
+      "player": "Yaxel Lendeborg",
+      "matchup": "GS @ PHX",
+      "market": "AST",
+      "line": 5.5,
+      "over_odds": 133,
+      "under_odds": -138,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+133",
+          "under": "-138"
+        },
+        "FanDuel": {
+          "over": "+116",
+          "under": "-154"
+        },
+        "PrizePicks": {
+          "over": "-137 @5",
+          "under": "-137 @5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28GSWPHX-GSWYLENDEBORG1-6",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 1520,
+      "open_line": 5.5,
+      "open_over_odds": 127,
+      "open_under_odds": -133,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -1.13,
+      "under_move_pp": 0.9
+    },
+    "aylor_cheierman": {
+      "player": "Baylor Scheierman",
+      "matchup": "CLE @ BOS",
+      "market": "PTS",
+      "line": 9.5,
+      "over_odds": 223,
+      "under_odds": -233,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+223",
+          "under": "-233"
+        },
+        "FanDuel": {
+          "over": "-130 @6.5",
+          "under": "-102 @6.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @6.5",
+          "under": "-137 @6.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSBSCHEIERMAN55-10",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 604,
+      "open_line": 9.5,
+      "open_over_odds": 212,
+      "open_under_odds": -223,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -1.09,
+      "under_move_pp": 0.93
+    },
+    "ikola_oki_21": {
+      "player": "Nikola Joki\u0107",
+      "matchup": "MIN @ DEN",
+      "market": "PTS",
+      "line": 24.5,
+      "over_odds": -117,
+      "under_odds": 113,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-117",
+          "under": "+113"
+        },
+        "FanDuel": {
+          "over": "-122",
+          "under": "-108"
+        },
+        "PrizePicks": {
+          "over": "-137 (2P)",
+          "under": "-137 (2P)"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28MINDEN-DENNJOKIC15-25",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 3508,
+      "open_line": 24.5,
+      "open_over_odds": -104,
+      "open_under_odds": 100,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 2.94,
+      "under_move_pp": -3.05
+    },
+    "ayson_atum_22": {
+      "player": "Jayson Tatum",
+      "matchup": "CLE @ BOS",
+      "market": "PTS",
+      "line": 29.5,
+      "over_odds": 156,
+      "under_odds": -163,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+156",
+          "under": "-163"
+        },
+        "FanDuel": {
+          "over": "-110 @27.5",
+          "under": "-120 @27.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @27.5",
+          "under": "-137 @27.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28CLEBOS-BOSJTATUM0-30",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 2894,
+      "open_line": 29.5,
+      "open_over_odds": 156,
+      "open_under_odds": -163,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "ill_ichard": {
+      "player": "Will Richard",
+      "matchup": "GS @ PHX",
+      "market": "REB",
+      "line": 1.5,
+      "over_odds": -203,
+      "under_odds": 194,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-203",
+          "under": "+194"
+        },
+        "FanDuel": {
+          "over": "+104 @2.5",
+          "under": "-138 @2.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28GSWPHX-GSWWRICHARD3-2",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 931,
+      "open_line": 1.5,
+      "open_over_odds": -203,
+      "open_under_odds": 194,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "arrett_24": {
+      "player": "RJ Barrett",
+      "matchup": "NO @ TOR",
+      "market": "REB",
+      "line": 5.5,
+      "over_odds": -127,
+      "under_odds": 122,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-127",
+          "under": "+122"
+        },
+        "FanDuel": {
+          "over": "-138",
+          "under": "+104"
+        },
+        "PrizePicks": {
+          "over": "-137 @6",
+          "under": "-137 @6"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28NOPTOR-TORRBARRETT9-6",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 622,
+      "open_line": 5.5,
+      "open_over_odds": -122,
+      "open_under_odds": 117,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.99,
+      "under_move_pp": -1.04
+    },
+    "addiq_ey": {
+      "player": "Saddiq Bey",
+      "matchup": "NO @ TOR",
+      "market": "PTS",
+      "line": 9.5,
+      "over_odds": -150,
+      "under_odds": 138,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-150",
+          "under": "+138"
+        },
+        "FanDuel": {
+          "over": "+102 @11.5",
+          "under": "-136 @11.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @11.5",
+          "under": "-137 @11.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPSBEY41-10",
+      "game_state": "pre",
+      "book_spread": 0.02,
+      "book_vol": 1482,
+      "open_line": 9.5,
+      "open_over_odds": -156,
+      "open_under_odds": 144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -0.94,
+      "under_move_pp": 1.03
+    },
+    "ollin_urray_oyles": {
+      "player": "Collin Murray-Boyles",
+      "matchup": "NO @ TOR",
+      "market": "PRA",
+      "line": 24.5,
+      "over_odds": -104,
+      "under_odds": 100,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "-104",
+          "under": "+100"
+        },
+        "FanDuel": {
+          "over": "-106 @25.5",
+          "under": "-125 @25.5"
+        },
+        "PrizePicks": {
+          "over": "-137 (2P)",
+          "under": "-137 (2P)"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPRA-26DEC28NOPTOR-TORCMURRAYBOYLES30-25",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 678,
+      "open_line": 24.5,
+      "open_over_odds": -108,
+      "open_under_odds": 100,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -0.94,
+      "under_move_pp": 0.0
+    },
+    "ikola_oki_27": {
+      "player": "Nikola Joki\u0107",
+      "matchup": "MIN @ DEN",
+      "market": "REB",
+      "line": 11.5,
+      "over_odds": 138,
+      "under_odds": -144,
+      "platform": "standard",
+      "line_source": "verified",
+      "books": {
+        "Kalshi": {
+          "over": "+138",
+          "under": "-144"
+        },
+        "FanDuel": {
+          "over": "-138 @10.5",
+          "under": "+104 @10.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @10.5",
+          "under": "-137 @10.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28MINDEN-DENNJOKIC15-12",
+      "game_state": "pre",
+      "book_spread": 0.01,
+      "book_vol": 657,
+      "open_line": 11.5,
+      "open_over_odds": 138,
+      "open_under_odds": -150,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": -0.98
+    },
+    "ves_issi": {
+      "player": "Yves Missi",
+      "matchup": "",
+      "market": "PTS",
+      "line": 4.5,
+      "over_odds": -113,
+      "under_odds": 108,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "-113",
+          "under": "+108"
+        },
+        "FanDuel": {
+          "over": "-104 @5.5",
+          "under": "-128 @5.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @5.5",
+          "under": "-137 @5.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPYMISSI21-5",
+      "auto_discovered": true,
+      "open_line": 4.5,
+      "open_over_odds": -117,
+      "open_under_odds": 113,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -0.87,
+      "under_move_pp": 1.13,
+      "book_spread": 0.01,
+      "book_vol": 4706
+    },
+    "ion_illiamson": {
+      "player": "Zion Williamson",
+      "matchup": "",
+      "market": "PRA",
+      "line": 29.5,
+      "over_odds": -117,
+      "under_odds": 113,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "-117",
+          "under": "+113"
+        },
+        "FanDuel": {
+          "over": "-114 @30.5",
+          "under": "-114 @30.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @30.5",
+          "under": "-137 @30.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPRA-26DEC28NOPTOR-NOPZWILLIAMSON1-30",
+      "auto_discovered": true,
+      "open_line": 29.5,
+      "open_over_odds": -117,
+      "open_under_odds": 113,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0,
+      "book_spread": 0.01,
+      "book_vol": 4541
+    },
+    "akob_oeltl": {
+      "player": "Jakob Poeltl",
+      "matchup": "",
+      "market": "PRA",
+      "line": 19.5,
+      "over_odds": -108,
+      "under_odds": 104,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "-108",
+          "under": "+104"
+        },
+        "FanDuel": {
+          "over": "-130",
+          "under": "-102"
+        },
+        "PrizePicks": {
+          "over": "-137 (2P)",
+          "under": "-137 (2P)"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPRA-26DEC28NOPTOR-TORJPOELTL19-20",
+      "auto_discovered": true,
+      "open_line": 19.5,
+      "open_over_odds": -113,
+      "open_under_odds": 104,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": -1.13,
+      "under_move_pp": 0.0,
+      "book_spread": 0.01,
+      "book_vol": 2327
+    },
+    "randin_odziemski": {
+      "player": "Brandin Podziemski",
+      "matchup": "",
+      "market": "PTS",
+      "line": 19.5,
+      "over_odds": 150,
+      "under_odds": -163,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+150",
+          "under": "-163"
+        },
+        "FanDuel": {
+          "over": "-112 @17.5",
+          "under": "-118 @17.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @17.5",
+          "under": "-137 @17.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28GSWPHX-GSWBPODZIEMSKI2-20",
+      "auto_discovered": true,
+      "open_line": 19.5,
+      "open_over_odds": 150,
+      "open_under_odds": -156,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 1.04,
+      "book_spread": 0.02,
+      "book_vol": 2596
+    },
+    "ayson_atum_3": {
+      "player": "Jayson Tatum",
+      "matchup": "",
+      "market": "3PM",
+      "line": 3.5,
+      "over_odds": 133,
+      "under_odds": -138,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+133",
+          "under": "-138"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBA3PT-26DEC28CLEBOS-BOSJTATUM0-4",
+      "auto_discovered": true,
+      "open_line": 3.5,
+      "open_over_odds": 138,
+      "open_under_odds": -144,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.9,
+      "under_move_pp": -1.03,
+      "book_spread": 0.01,
+      "book_vol": 2173
+    },
+    "alen_reen": {
+      "player": "Jalen Green",
+      "matchup": "",
+      "market": "AST",
+      "line": 3.5,
+      "over_odds": 150,
+      "under_odds": -156,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+150",
+          "under": "-156"
+        },
+        "FanDuel": {
+          "over": "+130",
+          "under": "-174"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28NOPTOR-NOPJGREEN4-4",
+      "auto_discovered": true,
+      "open_line": 3.5,
+      "open_over_odds": 150,
+      "open_under_odds": -156,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0,
+      "book_spread": 0.01,
+      "book_vol": 2589
+    },
+    "erik_ueen": {
+      "player": "Derik Queen",
+      "matchup": "",
+      "market": "PTS",
+      "line": 9.5,
+      "over_odds": 150,
+      "under_odds": -156,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+150",
+          "under": "-156"
+        },
+        "FanDuel": {
+          "over": "-106 @8.5",
+          "under": "-125 @8.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @8.5",
+          "under": "-137 @8.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28NOPTOR-NOPDQUEEN22-10",
+      "auto_discovered": true,
+      "open_line": 9.5,
+      "open_over_odds": 150,
+      "open_under_odds": -156,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0,
+      "book_spread": 0.01,
+      "book_vol": 1187
+    },
+    "randin_odziemski_3": {
+      "player": "Brandin Podziemski",
+      "matchup": "",
+      "market": "3PM",
+      "line": 2.5,
+      "over_odds": 100,
+      "under_odds": -104,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+100",
+          "under": "-104"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBA3PT-26DEC28GSWPHX-GSWBPODZIEMSKI2-3",
+      "auto_discovered": true,
+      "open_line": 2.5,
+      "open_over_odds": 100,
+      "open_under_odds": -104,
+      "open_ts": "1:58 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0,
+      "book_spread": 0.01,
+      "book_vol": 884
+    },
+    "haman_aluach": {
+      "player": "Khaman Maluach",
+      "matchup": "",
+      "market": "REB",
+      "line": 5.5,
+      "over_odds": -163,
+      "under_odds": 156,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "-163",
+          "under": "+156"
+        },
+        "FanDuel": {
+          "over": "-118 @6.5",
+          "under": "-112 @6.5"
+        },
+        "PrizePicks": {
+          "over": "-137 @6.5",
+          "under": "-137 @6.5"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXKMALUACH10-6",
+      "auto_discovered": true,
+      "open_line": 7.5,
+      "open_over_odds": 156,
+      "open_under_odds": -163,
+      "open_ts": "1:58 PM ET",
+      "line_move": -2.0,
+      "over_move_pp": 22.91,
+      "under_move_pp": -22.91,
+      "book_spread": 0.01,
+      "book_vol": 279
+    },
+    "ordan_oodwin_3": {
+      "player": "Jordan Goodwin",
+      "matchup": "",
+      "market": "3PM",
+      "line": 1.5,
+      "over_odds": -117,
+      "under_odds": 104,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "-117",
+          "under": "+104"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBA3PT-26DEC28GSWPHX-PHXJGOODWIN23-2",
+      "auto_discovered": true,
+      "open_line": 1.5,
+      "open_over_odds": -117,
+      "open_under_odds": 104,
+      "open_ts": "3:45 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "a_elo_all": {
+      "player": "LaMelo Ball",
+      "matchup": "",
+      "market": "PRA",
+      "line": 34.5,
+      "over_odds": 104,
+      "under_odds": -108,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+104",
+          "under": "-108"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPRA-26DEC28MINDEN-MINLBALL1-35",
+      "auto_discovered": true,
+      "open_line": 34.5,
+      "open_over_odds": 104,
+      "open_under_odds": -108,
+      "open_ts": "3:45 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "randon_illiams": {
+      "player": "Brandon Williams",
+      "matchup": "",
+      "market": "AST",
+      "line": 3.5,
+      "over_odds": 156,
+      "under_odds": -163,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+156",
+          "under": "-163"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAAST-26DEC28GSWPHX-GSWBWILLIAMS10-4",
+      "auto_discovered": true,
+      "open_line": 3.5,
+      "open_over_odds": 156,
+      "open_under_odds": -163,
+      "open_ts": "3:45 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "onovan_itchell": {
+      "player": "Donovan Mitchell",
+      "matchup": "",
+      "market": "PTS",
+      "line": 24.5,
+      "over_odds": 163,
+      "under_odds": -170,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+163",
+          "under": "-170"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAPTS-26DEC28CLEBOS-CLEDMITCHELL45-25",
+      "auto_discovered": true,
+      "open_line": 24.5,
+      "open_over_odds": 163,
+      "open_under_odds": -170,
+      "open_ts": "3:45 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "udy_obert": {
+      "player": "Rudy Gobert",
+      "matchup": "",
+      "market": "REB",
+      "line": 11.5,
+      "over_odds": 117,
+      "under_odds": -122,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+117",
+          "under": "-122"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28MINDEN-MINRGOBERT27-12",
+      "auto_discovered": true,
+      "open_line": 11.5,
+      "open_over_odds": 117,
+      "open_under_odds": -122,
+      "open_ts": "3:45 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    },
+    "so_ghodaro": {
+      "player": "Oso Ighodaro",
+      "matchup": "",
+      "market": "REB",
+      "line": 5.5,
+      "over_odds": 122,
+      "under_odds": -127,
+      "platform": "standard",
+      "line_source": "verified",
+      "game_state": "pre",
+      "books": {
+        "Kalshi": {
+          "over": "+122",
+          "under": "-127"
+        }
+      },
+      "best_over_book": "Kalshi",
+      "best_under_book": "Kalshi",
+      "ticker": "KXNBAREB-26DEC28GSWPHX-PHXOIGHODARO11-6",
+      "auto_discovered": true,
+      "open_line": 5.5,
+      "open_over_odds": 122,
+      "open_under_odds": -127,
+      "open_ts": "3:45 PM ET",
+      "line_move": 0.0,
+      "over_move_pp": 0.0,
+      "under_move_pp": 0.0
+    }
+  }
+}

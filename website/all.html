@@ -1,0 +1,998 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>GreenCheck All Sports — Unified Hub</title><style>
+:root{--bg:#060A12;--card:rgba(15,23,39,.92);--inset:rgba(255,255,255,.045);--border:rgba(148,163,184,.14);--border-hi:rgba(148,163,184,.28);--text:#F4F7FC;--muted:#94A3B8;--emerald:#22E3A0;--cyan:#38BDF8;--violet:#A78BFA;--amber:#FBBF24;--rose:#FB7185;}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-variant-numeric:tabular-nums;
+background:radial-gradient(900px 420px at 10% -6%,rgba(120,190,32,.14),transparent 58%),radial-gradient(900px 420px at 90% -4%,rgba(0,51,141,.36),transparent 60%),radial-gradient(600px 300px at 96% 108%,rgba(198,12,48,.20),transparent 62%),var(--bg);
+background-attachment:fixed;color:var(--text);padding:12px 14px 32px;min-height:100vh;overflow-x:hidden;border-top:3px solid transparent;border-image:linear-gradient(90deg,#78BE20 0%,#236192 38%,#00338D 64%,#C60C30 100%) 1}
+.hdr{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+h1{margin:0;font-size:22px;font-weight:900;letter-spacing:-.025em} .sub{color:var(--muted);font-size:12px}
+.btn{border:1px solid rgba(34,227,160,.45);background:rgba(34,227,160,.14);color:var(--emerald);padding:6px 12px;border-radius:9px;font-size:11.5px;font-weight:800;cursor:pointer}
+.btn:hover{background:rgba(34,227,160,.25)}
+.btn-s{border:1px solid var(--border-hi);background:var(--inset);color:var(--text);padding:6px 11px;border-radius:9px;font-size:11.5px;font-weight:700;cursor:pointer}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:6px 8px;margin-bottom:12px}
+.tab{background:rgba(255,255,255,.04);color:var(--muted);border:1px solid transparent;border-radius:8px;padding:5px 12px;font-size:12px;font-weight:800;cursor:pointer}
+.tab.active{background:linear-gradient(135deg,#22E3A0,#38BDF8);color:#05221A}
+.fp{background:rgba(255,255,255,.04);color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:4px 11px;font-size:11.5px;font-weight:700;cursor:pointer}
+.fp.active{background:rgba(34,227,160,.18);color:var(--emerald);border-color:rgba(34,227,160,.45)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpi{background:var(--card);border:1px solid var(--border);border-radius:11px;padding:9px 11px;border-top:2.5px solid var(--cyan)}
+.kpi.hi{border-top-color:var(--emerald)} .kl{font-size:9.5px;text-transform:uppercase;color:var(--muted);font-weight:700;letter-spacing:.05em} .kv{font-size:18px;font-weight:900;margin-top:2px;white-space:nowrap}
+.kpi.hi .kv{color:var(--emerald)}
+.grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:15px;margin-bottom:16px} @media(max-width:960px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:15px 16px;margin-bottom:15px}
+.t10-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:10px;margin-top:10px}
+.pc{background:linear-gradient(180deg,rgba(13,21,38,.96),rgba(8,13,24,.96));border:1px solid var(--border);border-radius:14px;padding:12px 13px;position:relative;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+.pc:hover{border-color:var(--border-hi);transform:translateY(-1px)}
+.pc-top{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:9px}
+.pc-tags{display:flex;align-items:center;gap:4px;min-width:0;flex-wrap:wrap}
+.pc-id{display:flex;gap:10px;align-items:center;min-width:0}
+.pc-title{font-size:13.5px;font-weight:900;letter-spacing:-.01em;color:#F8FAFC;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-sub{font-size:11px;color:var(--muted);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.pick-box{margin:10px 0 9px;padding:9px 11px;border-radius:10px;background:rgba(255,255,255,.045);border:1px solid rgba(148,163,184,.16);border-left:3px solid var(--emerald);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pick-box.pb-b{border-left-color:var(--cyan)}
+.pick-box.pb-over{border-left-color:var(--emerald)}
+.pick-box.pb-under{border-left-color:var(--rose)}
+.pick-main{font-size:16.5px;font-weight:900;letter-spacing:-.015em;color:#FFFFFF;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pick-book{text-align:right;flex-shrink:0;line-height:1.15}
+.pick-odds{font-size:13.5px;font-weight:900;color:#E2E8F0;white-space:nowrap}
+.pick-venue{font-size:10px;font-weight:700;color:var(--muted);white-space:nowrap;margin-top:1px}
+.pc-foot{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:11.5px;padding-top:8px;margin-top:auto;border-top:1px solid var(--border)}
+.av-w{position:relative;width:42px;height:42px;flex-shrink:0}
+.av{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(148,163,184,.36);overflow:hidden;background:#131C30;display:grid;place-items:center;font-weight:800;font-size:13px}
+.av.av-logo{background:radial-gradient(circle,rgba(255,255,255,.55) 0%,rgba(226,232,240,.22) 66%,rgba(30,41,59,.96) 100%);border-color:rgba(226,232,240,.52)}
+.av img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.av.av-logo img{object-fit:contain;padding:5px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+.av-tm{position:absolute;right:-3px;bottom:-2px;width:17px;height:17px;border-radius:50%;background:#0B1220;padding:1px;object-fit:contain}
+.sp-nba{background:rgba(251,146,60,.18);color:#FDBA74;border:1px solid rgba(251,146,60,.38)}
+.sp-nfl{background:rgba(56,189,248,.18);color:#7DD3FC;border:1px solid rgba(56,189,248,.38)}
+.sp-nhl{background:rgba(34,227,160,.16);color:#6EE7B7;border:1px solid rgba(34,227,160,.38)}
+.sp-cbb{background:rgba(228,0,43,.18);color:#FCA5A5;border:1px solid rgba(228,0,43,.45)}
+.pill{font-size:9.5px;font-weight:800;padding:2px 6.5px;border-radius:999px;letter-spacing:.03em;white-space:nowrap}
+.mkt-pill{background:rgba(148,163,184,.12);color:#CBD5E1;border:1px solid rgba(148,163,184,.22)}
+.lock-pill{background:rgba(34,227,160,.16);color:#22E3A0;border:1px solid rgba(34,227,160,.45)}
+.g-A{background:rgba(34,227,160,.18);color:var(--emerald);border:1px solid rgba(34,227,160,.3)} .g-B{background:rgba(56,189,248,.18);color:var(--cyan);border:1px solid rgba(56,189,248,.3)} .g-LEAN{background:rgba(251,191,36,.14);color:var(--amber);border:1px solid rgba(251,191,36,.35)}
+.dt-pill{background:rgba(148,163,184,.12);color:#94A3B8;border:1px solid rgba(148,163,184,.22)}
+.dt-today{background:rgba(34,227,160,.14);color:var(--emerald);border:1px solid rgba(34,227,160,.38)}
+.spot-sec{margin-bottom:14px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.spot-hdr{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.pick-box.pb-lean{border-left-color:var(--amber)}
+.alert-row{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;background:var(--inset);border-radius:9px;margin-bottom:6px;font-size:12px}
+.pos{color:var(--emerald)} .neg{color:var(--rose)}
+input.inp{background:#0A101E;border:1px solid var(--border-hi);color:var(--text);border-radius:8px;padding:6px 10px;font-size:12px;width:110px}
+table{width:100%;border-collapse:collapse;font-size:12px} th,td{padding:7px 9px;border-bottom:1px solid var(--border);text-align:left} th{color:var(--muted);font-size:10px;text-transform:uppercase}
+.sgp-leg{display:flex;justify-content:space-between;padding:7px 10px;background:var(--inset);border-radius:9px;margin-bottom:5px;cursor:pointer;font-size:12px;border:1px solid transparent}
+.sgp-leg.sel{border-color:var(--emerald);background:rgba(34,227,160,.10)}
+</style><style id="gc-mobile-css">
+/* === UNIFIED 3-SPORT HUD (NBA=Wolves, NFL=Bills, NHL=Sabres — layout identical, colors only differ!) === */
+body, .shell {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
+}
+.shell { padding: 12px 14px 32px !important; }
+h1, .brand-title { font-size: 20px !important; font-weight: 900 !important; letter-spacing: -0.025em !important; }
+.nav-strip, .bar-f .tabs, html:not([data-gc-hud="unified"]) body > .tabs {
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  background: var(--card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 13px !important;
+  padding: 7px 9px !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22) !important;
+  margin-bottom: 12px !important;
+}
+.nav-btn, html:not([data-gc-hud="unified"]) .tabs .tab {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  padding: 6px 13px !important;
+  min-height: 34px !important;
+  border-radius: 9px !important;
+  font-size: 12px !important;
+  font-weight: 800 !important;
+  line-height: 1.2 !important;
+  white-space: nowrap !important;
+}
+.nav-btn svg { display: none !important; }
+.nav-pill {
+  font-size: 10.5px !important;
+  font-weight: 700 !important;
+  padding: 1px 6px !important;
+  border-radius: 999px !important;
+  opacity: 0.9 !important;
+}
+.kpis {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  margin-bottom: 12px !important;
+}
+@media (max-width: 980px) { .kpis { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+.kpi {
+  border-radius: 11px !important;
+  padding: 9px 11px !important;
+  border-top-width: 2.5px !important;
+}
+.kpi .kl, .kpi .lbl {
+  font-size: 9.5px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+.kpi .kv, .kpi .val {
+  font-size: 18px !important;
+  font-weight: 900 !important;
+  margin-top: 2px !important;
+  white-space: nowrap !important;
+}
+/* === OLED Pure Black Night Mode === */
+html.gc-oled, html.gc-oled body {
+  background: #000000 !important;
+  background-image: none !important;
+  --bg: #000000;
+  --bg-elev: #050505;
+  --card: #080808;
+  --card-hover: #101010;
+  --inset: #121212;
+  --border: rgba(255, 255, 255, 0.14);
+  --border-hi: rgba(255, 255, 255, 0.28);
+}
+html.gc-oled .card, html.gc-oled .pcard, html.gc-oled .gl-card, html.gc-oled .hero,
+html.gc-oled .drawer, html.gc-oled .kpi, html.gc-oled .nav-strip,
+html.gc-oled:not([data-gc-hud="unified"]) .tabs {
+  background: #080808 !important;
+  backdrop-filter: none !important;
+}
+
+/* === Favorite-Team Highlighter (MIN Wolves / BUF Bills / BUF Sabres) === */
+.gc-fav {
+  position: relative !important;
+  box-shadow: 0 0 0 1.5px rgba(251, 191, 36, 0.55), 0 8px 24px rgba(251, 191, 36, 0.12) !important;
+}
+.gc-fav-corner {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: #1C1917;
+  color: #FDE68A;
+  border: 1px solid rgba(251, 191, 36, 0.72);
+  z-index: 4;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.gc-lock-soon {
+  display: inline-flex;
+  align-items: center;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 1.5px 6px;
+  border-radius: 999px;
+  background: rgba(244, 63, 94, 0.18);
+  color: #FDA4AF;
+  border: 1px solid rgba(244, 63, 94, 0.45);
+  margin-left: 4px;
+  white-space: nowrap;
+}
+
+/* === Prevent score pills & header badges wrapping + boost dark logo contrast === */
+.gl-score-pill, .h-sc, .score-pill, .h-top .pill {
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+}
+.h-lg, .t-logo-lg {
+  background: radial-gradient(circle, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.06) 72%, transparent 100%) !important;
+  border-radius: 50%;
+  padding: 2px;
+}
+.av-tm {
+  background: #1B2740 !important;
+}
+.pcard, .gl-card, .hero, .pc, .t5-card, .card {
+  overflow: visible;
+}
+.pc-top, .pc-id, .pc-metrics, .pc-line, .l10-box, .l10-bars, .gl-hdr, .mu-logos, .h-mid, .h-tm {
+  min-width: 0 !important;
+}
+
+/* === Drawer Quick Action Bar + Confidence Curve === */
+.gc-dr-actions {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 6px;
+  flex-wrap: wrap;
+}
+.gc-act-btn {
+  flex: 1 1 120px;
+  border: 1px solid rgba(34, 227, 160, 0.42);
+  background: rgba(34, 227, 160, 0.12);
+  color: #6EE7B7;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 8px 11px;
+  border-radius: 9px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.gc-act-btn.sec {
+  border-color: rgba(56, 189, 248, 0.42);
+  background: rgba(56, 189, 248, 0.12);
+  color: #7DD3FC;
+}
+.gc-act-btn:active { transform: scale(0.98); }
+.gc-curve-box {
+  margin: 10px 0;
+  padding: 10px 11px;
+  background: rgba(5, 10, 20, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 11px;
+}
+
+/* === ALL Hub Record & Sparkline Strip === */
+.gc-rec-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: rgba(15, 23, 39, 0.90);
+  border: 1px solid rgba(34, 227, 160, 0.25);
+  border-radius: 13px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+}
+.gc-rec-metrics {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.gc-rm { display: flex; flex-direction: column; }
+.gc-rm small { font-size: 9px; text-transform: uppercase; color: #94A3B8; font-weight: 700; letter-spacing: 0.05em; }
+.gc-rm strong { font-size: 15px; font-weight: 900; color: #F4F7FC; }
+.gc-rm strong.pos { color: #22E3A0; }
+.gc-rm strong.neg { color: #FB7185; }
+
+/* === Mobile Responsiveness === */
+html, body {
+  max-width: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  overflow-x: clip;
+}
+button, a, select, input, .pcard, .card, .gl-card, .hero, .pc, .chip, .tab, .nav-btn, .fp {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.gc-tbl-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+@media (max-width: 768px) {
+  html:not([data-gc-hud="unified"]) body { padding: 10px 10px 88px !important; background-attachment: scroll !important; }
+  .shell { padding: 10px 10px 28px !important; }
+  h1, .brand-title { font-size: 18px !important; line-height: 1.2 !important; }
+  .brand-row, .hdr, .bar-f { gap: 8px !important; }
+  .hdr-actions { width: 100%; flex-wrap: wrap; gap: 6px !important; }
+  .tabs, .nav-strip, .chips {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none;
+    max-width: 100%;
+    padding-bottom: 6px;
+  }
+  .tabs::-webkit-scrollbar, .nav-strip::-webkit-scrollbar, .chips::-webkit-scrollbar { display: none; }
+  .tab, .nav-btn, .chip, .fp { flex-shrink: 0 !important; white-space: nowrap !important; }
+  .tbl-w, .tbl-wrap, .gc-tbl-scroll { overflow-x: auto !important; -webkit-overflow-scrolling: touch !important; max-width: 100%; }
+  .gc-tbl-scroll table { min-width: 420px; }
+  .drawer-bg.open { align-items: flex-end !important; justify-content: center !important; }
+  .drawer {
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: 88dvh !important;
+    border-left: none !important;
+    border-top: 1px solid var(--border-hi, rgba(148,163,184,.35)) !important;
+    border-radius: 22px 22px 0 0 !important;
+    padding: 0 14px max(24px, env(safe-area-inset-bottom)) !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+@media (max-width: 640px) {
+  input, select, textarea { font-size: 16px !important; }
+  input.inp, input.srch, select.srch, .search, select.ctrl { min-width: 0 !important; max-width: 100% !important; }
+  .search, #allQ { width: 100% !important; flex: 1 1 100% !important; }
+  .filter-row { gap: 7px !important; }
+  .view-switch { margin-left: 0 !important; }
+  .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 7px !important; }
+  .kpi { padding: 8px 10px !important; min-width: 0 !important; }
+  .kpi .val, .kpi .kv { font-size: 16px !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+  .sgp-leg { gap: 8px !important; }
+  .sgp-leg > span { min-width: 0 !important; }
+  .grid, .grid2, .t10-grid, .hero-grid, .t5-grid, .gl-grid, .sgp-grid {
+    grid-template-columns: 1fr !important;
+    gap: 10px !important;
+  }
+  .card, .pcard, .gl-card, .hero, .pc { padding: 12px !important; max-width: 100% !important; box-sizing: border-box !important; }
+  /* Fix NBA mobile prop cards clipping right edge at 390px */
+  .pcard { width: 100% !important; }
+  .pc-top { gap: 6px !important; align-items: center !important; }
+  .pc-id { flex: 1 1 auto !important; min-width: 0 !important; gap: 8px !important; }
+  .pc-name { font-size: 13.5px !important; }
+  .pc-line { flex-wrap: wrap !important; gap: 6px !important; padding: 8px 9px !important; }
+  .pc-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; gap: 5px !important; }
+  .pc-metrics > div { min-width: 0 !important; overflow: hidden !important; padding: 6px 4px !important; }
+  .pc-metrics .pval { font-size: 13.5px !important; white-space: nowrap !important; }
+  .l10-box { padding: 7px 8px !important; overflow: hidden !important; }
+  .l10-hdr { flex-wrap: wrap !important; gap: 3px !important; font-size: 10px !important; }
+  .l10-bars { gap: 2px !important; }
+  .gl-hdr { gap: 6px !important; flex-wrap: nowrap !important; }
+  .mu-logos { gap: 4px !important; overflow: hidden !important; }
+  .gl-title { font-size: 14px !important; }
+  .gl-score-pill, .h-sc { font-size: 12px !important; padding: 2px 8px !important; }
+  .t-logo-lg { width: 26px !important; height: 26px !important; }
+  .h-top { gap: 6px !important; flex-wrap: wrap !important; }
+  .h-top .pill { font-size: 9.5px !important; }
+  .kv-grid, .kv-g { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 6px !important; }
+  .banner { padding: 12px !important; }
+  .tname { font-size: 14.5px !important; }
+  .tlogo { width: 34px !important; height: 34px !important; }
+  .score-pill { font-size: 12.5px !important; padding: 2px 9px !important; }
+  .bm-wm { width: 84px !important; height: 84px !important; }
+  .row { grid-template-columns: 44px minmax(0, 1fr) auto auto; gap: 6px !important; padding: 7px 8px !important; }
+  .row > * { min-width: 0; }
+  .btn, .btn-s, .btn-primary, .btn-sec, .tab, .nav-btn { min-height: 38px; }
+  .pin-btn, .drawer-close { min-width: 36px; min-height: 36px; }
+  .stack-row, .alert-row { flex-wrap: wrap !important; gap: 6px !important; }
+  .bar-col, .bars { gap: 4px !important; }
+}
+@media (max-width: 390px) {
+  .brand-icon { width: 34px !important; height: 34px !important; }
+  h1, .brand-title { font-size: 16.5px !important; }
+}
+</style>
+</head><body>
+<div class="hdr">
+  <div style="display:flex;align-items:center;gap:10px"><div style="display:flex;align-items:center;gap:4px"><img src="https://a.espncdn.com/i/teamlogos/nba/500/min.png" style="width:26px;height:26px;object-fit:contain" alt="MIN"><img src="https://a.espncdn.com/i/teamlogos/nfl/500/buf.png" style="width:26px;height:26px;object-fit:contain" alt="BUF"><img src="https://a.espncdn.com/i/teamlogos/nhl/500/buf.png" style="width:26px;height:26px;object-fit:contain" alt="SABRES"><img src="https://a.espncdn.com/i/teamlogos/ncaa/500/41.png" style="width:26px;height:26px;object-fit:contain" alt="UCONN"></div><div><h1 style="font-size:18px">Best Plays — All Sports</h1><div class="sub">Updated Dec 30 · 11:02 PM ET · Top NBA, NFL, NHL &amp; CBB picks</div></div></div>
+  <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+    <button class="btn-s" id="cpBtn" onclick="copyTop10()">Copy Top 10</button>
+    <button class="btn-s" type="button" onclick="exportBetsCSV()">Export CSV</button>
+    <button class="btn" onclick="exportCardPNG()">Save Image</button>
+  </div>
+</div>
+<div class="tabs" id="allTabs">
+  <button class="tab active" onclick="showAllTab('best',this)">★ Best Plays</button>
+  <button class="tab" onclick="showAllTab('slips',this)">PrizePicks Slips</button>
+  <button class="tab" onclick="showAllTab('bets',this)">My Bets</button>
+  <button class="tab" onclick="showAllTab('adv',this)">Advanced Tools</button>
+</div>
+<!-- GC_AGE_START --><div id="gcAgeStrip" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:-4px 0 10px"><span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(16,185,129,.12);color:#6EE7B7;border:1px solid #78BE2044">NBA: 65m ago</span><span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(16,185,129,.12);color:#6EE7B7;border:1px solid #4F95FF44">NFL: 31m ago</span><span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(16,185,129,.12);color:#6EE7B7;border:1px solid #FFB81C44">NHL: 66m ago</span><span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(16,185,129,.12);color:#6EE7B7;border:1px solid #E4002B44">CBB: 66m ago</span><span style="font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;background:rgba(56,189,248,.14);color:#7DD3FC;border:1px solid rgba(56,189,248,.35)">★ Polymarket &amp; Novig Primary</span></div><!-- GC_AGE_END --><!-- GC_REC_START --><div class="gc-rec-strip" id="gcRecStrip"><div class="gc-rec-metrics"><div class="gc-rm"><small>Season Record</small><strong class="pos">0-0 (+0.00u)</strong></div><div class="gc-rm"><small>Last 10</small><strong class="pos">0-0 (+0.0u)</strong></div><div class="gc-rm"><small>Last 25</small><strong class="pos">0-0 (+0.0u)</strong></div></div><svg width="190" height="38" viewBox="0 0 190 38" style="flex-shrink:0"><polyline points="3,19 187,19" fill="none" stroke="#22E3A0" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/></svg></div><!-- GC_REC_END --><!-- GC_SNIPER_START --><div id="gcSniperStrip" style="margin:0 0 12px;padding:10px 12px;border-radius:12px;background:linear-gradient(135deg,rgba(16,185,129,.12),rgba(6,13,26,.94));border:1px solid rgba(34,227,160,.38)"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px"><strong style="font-size:13px;color:#22E3A0">Today's A+ Picks (2) — All 4 Sports</strong><span style="font-size:10.5px;color:#94A3B8">High win% · Low volatility · NBA · NFL · NHL · CBB</span></div><div style="display:flex;flex-wrap:wrap;gap:7px"><div style="flex:1 1 205px;background:rgba(10,20,38,.92);border:1px solid rgba(34,227,160,.35);border-radius:10px;padding:8px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px"><div style="min-width:0"><div style="font-size:9.5px;font-weight:800;color:#4F95FF;letter-spacing:.4px">NFL · A+ · CONS 85 · L10 7/10</div><div style="font-size:12px;font-weight:800;color:#CBD5E1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px">Justin Herbert</div><div style="font-size:11.5px;font-weight:800;color:#FB7185;margin-top:2px">UNDER 224.5 PASS YDS</div></div><div style="text-align:right;white-space:nowrap"><div style="font-size:12.5px;font-weight:900;color:#22E3A0">+4.0%</div><div style="font-size:10px;color:#94A3B8">61.8% win</div></div></div><div style="flex:1 1 205px;background:rgba(10,20,38,.92);border:1px solid rgba(34,227,160,.35);border-radius:10px;padding:8px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px"><div style="min-width:0"><div style="font-size:9.5px;font-weight:800;color:#78BE20;letter-spacing:.4px">NBA · A+ · CONS 65 · L10 7/10</div><div style="font-size:12px;font-weight:800;color:#CBD5E1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px">Reed Sheppard</div><div style="font-size:11.5px;font-weight:800;color:#FB7185;margin-top:2px">UNDER 19.5 PRA</div></div><div style="text-align:right;white-space:nowrap"><div style="font-size:12.5px;font-weight:900;color:#22E3A0">+6.9%</div><div style="font-size:10px;color:#94A3B8">61.6% win</div></div></div></div></div><!-- GC_SNIPER_END --><!-- GC_OLE_START --><div id="gcOleStrip" style="display:flex;gap:8px;flex-wrap:wrap;margin:-4px 0 12px"><a href="#" onclick="if(window.parent)window.parent.location.hash='#nba';return false;" style="flex:1 1 200px;min-width:0;text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(255,255,255,.04);border:1px solid rgba(148,163,184,.18);border-left:3px solid #78BE20;border-radius:10px;padding:7px 10px;color:#F4F7FC"><div style="min-width:0"><span style="font-size:9px;font-weight:900;color:#78BE20;letter-spacing:.05em">NBA #1 OLE RELIABLE</span><div style="font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Caleb Wilson</div><div style="font-size:10.5px;color:#94A3B8">OVER 14.5 PTS</div></div><strong style="font-size:13px;color:#22E3A0;white-space:nowrap">8/10</strong></a><a href="#" onclick="if(window.parent)window.parent.location.hash='#nhl';return false;" style="flex:1 1 200px;min-width:0;text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(255,255,255,.04);border:1px solid rgba(148,163,184,.18);border-left:3px solid #FFB81C;border-radius:10px;padding:7px 10px;color:#F4F7FC"><div style="min-width:0"><span style="font-size:9px;font-weight:900;color:#FFB81C;letter-spacing:.05em">NHL #1 OLE RELIABLE</span><div style="font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Jackson LaCombe</div><div style="font-size:10.5px;color:#94A3B8">UNDER 1.5 SOG</div></div><strong style="font-size:13px;color:#22E3A0;white-space:nowrap">32/41</strong></a></div><!-- GC_OLE_END -->
+<div id="kpis" class="kpis"></div>
+
+<div id="pane-best">
+  <div class="card">
+    <div id="spotSec" class="spot-sec">
+      <div class="spot-hdr">
+        <strong>★ Best Play Per Sport (Today + Next NFL)</strong>
+        <span class="sub">One top look per sport · <span class="pill g-LEAN">LEAN</span> = watchlist only (no A/B triggered today)</span>
+      </div>
+      <div id="spotGrid" class="t10-grid"></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center" id="spFilters"></div>
+      <input class="inp" id="allQ" style="width:180px" placeholder="Search player or team..." oninput="renderBest()">
+    </div>
+    <div style="font-size:11.5px;color:var(--muted);margin-bottom:10px"><strong>How to read this:</strong> <span class="pill g-A">A</span> = Strongest picks · <span class="pill g-B">B</span> = Good picks · <span class="pill dt-today">TODAY</span> plays appear first · Click <strong>+ Track</strong> to save any bet you place.</div>
+    <div id="top10" class="t10-grid"></div>
+  </div>
+</div>
+
+<div id="pane-slips" style="display:none">
+  <div class="card"><strong>Best PrizePicks Slips (Combined Across Sports)</strong><div class="sub" style="margin:3px 0 10px">Built only from verified Standard lines in different games.</div><div id="slipBox"></div></div>
+</div>
+
+<div id="pane-bets" style="display:none">
+  <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><strong>My Placed Bets &amp; Profit Curve</strong><span class="sub" id="btStats"></span></div><div id="btBox" style="margin-top:9px"></div></div>
+</div>
+
+<div id="pane-adv" style="display:none">
+  <div class="grid2">
+    <div class="card"><strong>Line Moves &amp; Price Gaps</strong><div id="steamBox" style="margin-top:9px"></div></div>
+    <div class="card"><strong>Same-Game Correlation Check</strong><div id="corrBox" style="margin-top:9px"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><strong>Accuracy Curve (Calibration)</strong><div id="calBox" style="margin-top:8px"></div></div>
+    <div class="card"><strong>Historical Results by Market</strong><div id="btTabBox" style="margin-top:9px"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><strong>Parlay / SGP Fair Odds Calculator</strong><div id="sgpBox" style="margin-top:9px"></div></div>
+    <div class="card"><strong>Odds Boost Calculator &amp; Line Gaps</strong><div id="arbBox" style="margin-top:9px"></div></div>
+  </div>
+  <div class="card"><strong>Why Losses Happened &amp; Market Tuning</strong><div id="attrBox" style="margin-top:9px"></div></div>
+</div>
+<canvas id="expCanvas" width="1080" height="680" style="display:none"></canvas>
+<script>
+const D = {"updated_et": "Dec 30 \u00b7 11:02 PM ET", "plays": [{"sport": "NBA", "kind": "PROP", "player": "Reed Sheppard", "date_ymd": "20261230", "tip_et": "10:00 PM EST", "athlete_id": "4711272", "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png", "team": "HOU", "opp": "GS", "matchup": "HOU @ GS", "market": "PRA", "pick": "Under 19.5 PRA", "odds": -121.0, "venue": "Kalshi", "proj": 15.9, "win_prob_pct": 61.6, "raw_win_prob_pct": 61.6, "cal_win_prob_pct": 61.6, "pick_bucket": "LOCK", "no_chase_odds": "-136", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": true, "imp_prob_pct": 54.8, "robust_ev_pct": 94.0, "edge_pct": 6.9, "kelly_pct": 1.53, "grade": "A", "books": {"Kalshi": {"over": "-103", "under": "-121"}}, "flag": "", "is_today": true, "date_tag": "TODAY", "adj_kelly_pct": 1.3}, {"sport": "NBA", "kind": "PROP", "player": "Brandin Podziemski", "date_ymd": "20261230", "tip_et": "10:00 PM EST", "athlete_id": "4709138", "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png", "team": "GS", "opp": "HOU", "matchup": "GS vs HOU", "market": "3PM", "pick": "Over 2.5 3PM", "odds": -112.0, "venue": "Kalshi", "proj": 3.8, "win_prob_pct": 57.5, "raw_win_prob_pct": 57.5, "cal_win_prob_pct": 57.5, "pick_bucket": "LEAN", "no_chase_odds": "-115", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 52.8, "robust_ev_pct": 100.0, "edge_pct": 4.7, "kelly_pct": 1.27, "grade": "A", "books": {"Kalshi": {"over": "-112", "under": "-107"}}, "flag": "", "is_today": true, "date_tag": "TODAY", "adj_kelly_pct": 1.08}, {"sport": "NFL", "kind": "PROP", "player": "Justin Herbert", "date_ymd": "20270102", "tip_et": "8:00 PM EST", "athlete_id": "4038941", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png", "team": "LAC", "opp": "KC", "matchup": "KC @ LAC", "market": "PASS_YDS", "pick": "Under 224.5 PASS YDS", "odds": -137.0, "venue": "Kalshi", "proj": 193.8, "win_prob_pct": 61.8, "raw_win_prob_pct": 61.8, "cal_win_prob_pct": 61.8, "pick_bucket": "LOCK", "no_chase_odds": "-137", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": true, "imp_prob_pct": 57.8, "robust_ev_pct": 93.0, "edge_pct": 4.0, "kelly_pct": 2.38, "grade": "A", "books": {"Kalshi": "-137"}, "flag": "", "is_today": false, "date_tag": "SAT 1/2", "adj_kelly_pct": 2.02}, {"sport": "NFL", "kind": "PROP", "player": "Omarion Hampton", "date_ymd": "20270102", "tip_et": "8:00 PM EST", "athlete_id": "4685382", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4685382.png", "team": "LAC", "opp": "KC", "matchup": "KC @ LAC", "market": "RUSH_YDS", "pick": "Under 59.5 RUSH YDS", "odds": -131.0, "venue": "Kalshi", "proj": 47.1, "win_prob_pct": 60.8, "raw_win_prob_pct": 60.8, "cal_win_prob_pct": 60.8, "pick_bucket": "LEAN", "no_chase_odds": "-131", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 56.7, "robust_ev_pct": 90.0, "edge_pct": 4.0, "kelly_pct": 2.34, "grade": "A", "books": {"Kalshi": "-131"}, "flag": "", "is_today": false, "date_tag": "SAT 1/2", "adj_kelly_pct": 1.98}, {"sport": "NFL", "kind": "PROP", "player": "Chig Okonkwo", "date_ymd": "20270102", "tip_et": "4:30 PM EST", "athlete_id": "4360635", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4360635.png", "team": "WSH", "opp": "JAX", "matchup": "WSH @ JAX", "market": "REC_YDS", "pick": "Under 29.5 REC YDS", "odds": 105.0, "venue": "Kalshi", "proj": 21.4, "win_prob_pct": 56.6, "raw_win_prob_pct": 56.6, "cal_win_prob_pct": 56.6, "pick_bucket": "LEAN", "no_chase_odds": "-111", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 48.8, "robust_ev_pct": 100.0, "edge_pct": 7.8, "kelly_pct": 3.0, "grade": "A", "books": {"Kalshi": "+105"}, "flag": "", "is_today": false, "date_tag": "SAT 1/2", "adj_kelly_pct": 2.54}, {"sport": "NFL", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20270103", "tip_et": "4:05 PM EST", "team": "ARI", "opp": "LV", "matchup": "LV @ ARI", "market": "Total", "pick": "LV @ ARI Over 46.5", "odds": -105.0, "venue": "Novig", "proj": "53.3", "win_prob_pct": 56.3, "raw_win_prob_pct": 56.3, "cal_win_prob_pct": 56.3, "pick_bucket": "LEAN", "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 51.2, "robust_ev_pct": 94.0, "edge_pct": 5.1, "kelly_pct": 1.27, "grade": "A", "books": {"DraftKings": "-115", "Kalshi": "-116", "Polymarket": "-108", "Novig": "-105"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 1.08}, {"sport": "NFL", "kind": "PROP", "player": "Colston Loveland", "date_ymd": "20270103", "tip_et": "4:25 PM EST", "athlete_id": "4723086", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4723086.png", "team": "CHI", "opp": "DET", "matchup": "DET @ CHI", "market": "REC_YDS", "pick": "Under 49.5 REC YDS", "odds": -126.0, "venue": "Kalshi", "proj": 39.0, "win_prob_pct": 59.7, "raw_win_prob_pct": 59.7, "cal_win_prob_pct": 59.7, "pick_bucket": "LEAN", "no_chase_odds": "-126", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 55.8, "robust_ev_pct": 92.0, "edge_pct": 3.9, "kelly_pct": 2.21, "grade": "B", "books": {"Kalshi": "-126"}, "flag": "RET", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 1.87}, {"sport": "NFL", "kind": "PROP", "player": "Andrei Iosivas", "date_ymd": "20261231", "tip_et": "8:15 PM EST", "athlete_id": "4368003", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4368003.png", "team": "CIN", "opp": "BAL", "matchup": "BAL @ CIN", "market": "REC_YDS", "pick": "Over 9.5 REC YDS", "odds": -121.0, "venue": "Kalshi", "proj": 21.3, "win_prob_pct": 58.7, "raw_win_prob_pct": 58.7, "cal_win_prob_pct": 58.7, "pick_bucket": "LEAN", "no_chase_odds": "-121", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 54.8, "robust_ev_pct": 92.0, "edge_pct": 3.9, "kelly_pct": 2.17, "grade": "B", "books": {"Kalshi": "-121"}, "flag": "RET", "is_today": false, "date_tag": "THU 12/31", "adj_kelly_pct": 1.84}, {"sport": "NFL", "kind": "PROP", "player": "Jerry Jeudy", "date_ymd": "20270103", "tip_et": "1:00 PM EST", "athlete_id": "4241463", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4241463.png", "team": "CLE", "opp": "IND", "matchup": "IND @ CLE", "market": "REC_YDS", "pick": "Over 14.5 REC YDS", "odds": -116.0, "venue": "Kalshi", "proj": 29.8, "win_prob_pct": 57.5, "raw_win_prob_pct": 57.5, "cal_win_prob_pct": 57.5, "pick_bucket": "LEAN", "no_chase_odds": "-115", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 53.7, "robust_ev_pct": 82.0, "edge_pct": 3.8, "kelly_pct": 2.03, "grade": "B", "books": {"Kalshi": "-116"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 1.72}, {"sport": "NFL", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20270103", "tip_et": "1:00 PM EST", "team": "MIA", "opp": "BUF", "matchup": "BUF @ MIA", "market": "1H Spr", "pick": "BUF @ MIA 1H SPREAD MIA +10.5", "odds": -113.0, "venue": "Polymarket", "proj": "MIA +7.0", "win_prob_pct": 56.7, "raw_win_prob_pct": 56.7, "cal_win_prob_pct": 56.7, "pick_bucket": "LEAN", "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 53.1, "robust_ev_pct": 94.0, "edge_pct": 3.6, "kelly_pct": 0.9, "grade": "B", "books": {"Novig": "-121", "Kalshi": "-121", "Polymarket": "-113"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 0.76}, {"sport": "NFL", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20270103", "tip_et": "4:25 PM EST", "team": "CHI", "opp": "DET", "matchup": "DET @ CHI", "market": "1H Spr", "pick": "DET @ CHI 1H SPREAD DET +3.5", "odds": -108.0, "venue": "Polymarket", "proj": "CHI +0.5", "win_prob_pct": 55.6, "raw_win_prob_pct": 55.6, "cal_win_prob_pct": 55.6, "pick_bucket": "LEAN", "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 51.9, "robust_ev_pct": 97.0, "edge_pct": 3.7, "kelly_pct": 0.93, "grade": "B", "books": {"Polymarket": "-108", "Kalshi": "-116", "Novig": "-114"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 0.79}, {"sport": "NFL", "kind": "PROP", "player": "Roman Wilson", "date_ymd": "20270103", "tip_et": "1:00 PM EST", "athlete_id": "4431492", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4431492.png", "team": "PIT", "opp": "TEN", "matchup": "PIT @ TEN", "market": "REC_YDS", "pick": "Over 9.5 REC YDS", "odds": -107.0, "venue": "Kalshi", "proj": 21.6, "win_prob_pct": 55.1, "raw_win_prob_pct": 55.1, "cal_win_prob_pct": 55.1, "pick_bucket": "LEAN", "no_chase_odds": "-104", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 51.7, "robust_ev_pct": 91.0, "edge_pct": 3.4, "kelly_pct": 1.77, "grade": "B", "books": {"Kalshi": "-107"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 1.5}, {"sport": "NFL", "kind": "PROP", "player": "Chris Godwin Jr.", "date_ymd": "20270103", "tip_et": "1:00 PM EST", "athlete_id": "3116165", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/3116165.png", "team": "TB", "opp": "LAR", "matchup": "LAR @ TB", "market": "REC_YDS", "pick": "Over 19.5 REC YDS", "odds": 105.0, "venue": "Kalshi", "proj": 27.0, "win_prob_pct": 52.4, "raw_win_prob_pct": 52.4, "cal_win_prob_pct": 52.4, "pick_bucket": "SKIP", "no_chase_odds": "+107", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 48.8, "robust_ev_pct": 87.0, "edge_pct": 3.7, "kelly_pct": 1.79, "grade": "B", "books": {"Kalshi": "+105"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3", "adj_kelly_pct": 1.52}], "shadow_plays": [{"sport": "NBA", "kind": "PROP", "player": "Brandon Williams", "date_ymd": "20261230", "tip_et": "10:00 PM EST", "athlete_id": "4397040", "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397040.png", "team": "GS", "opp": "HOU", "matchup": "GS vs HOU", "market": "PRA", "pick": "Under 19.5 PRA", "odds": -103.0, "venue": "Kalshi", "proj": 17.7, "win_prob_pct": 55.5, "raw_win_prob_pct": 55.5, "cal_win_prob_pct": 55.5, "pick_bucket": "LEAN", "no_chase_odds": "-106", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 50.7, "robust_ev_pct": 89.0, "edge_pct": 4.7, "kelly_pct": 1.22, "grade": "A", "books": {"Kalshi": {"over": "-116", "under": "-103"}, "FanDuel": {"over": "-118", "under": "-112"}, "PrizePicks": {"over": "-137 (2P)", "under": "-137 (2P)"}}, "flag": "\u2713 3-BOOK", "is_today": true, "date_tag": "TODAY"}, {"sport": "NBA", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20261230", "tip_et": "10:00 PM EST", "team": "GS", "opp": "HOU", "matchup": "HOU @ GS", "market": "Total", "pick": "HOU @ GS Over 221.5", "odds": 117.0, "venue": "Polymarket", "proj": "223.1", "win_prob_pct": 51.2, "raw_win_prob_pct": 51.2, "cal_win_prob_pct": 51.2, "pick_bucket": "SKIP", "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 46.1, "robust_ev_pct": 85.0, "edge_pct": 5.1, "kelly_pct": 2.36, "grade": "B", "books": {"Polymarket": "+117", "Novig": "+112", "DraftKings": "-112"}, "flag": "", "is_today": true, "date_tag": "TODAY"}, {"sport": "NBA", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20261230", "tip_et": "9:00 PM EST", "team": "PHX", "opp": "PHI", "matchup": "PHI @ PHX", "market": "ML", "pick": "PHI @ PHX PHX ML", "odds": -151.0, "venue": "Novig", "proj": "PHX 69.4%", "win_prob_pct": 63.4, "raw_win_prob_pct": 63.4, "cal_win_prob_pct": 63.4, "pick_bucket": "PAPER", "market_health": "PAUSED", "is_sniper": false, "imp_prob_pct": 60.2, "robust_ev_pct": 78.0, "edge_pct": 3.2, "kelly_pct": 2.04, "grade": "B", "books": {"Kalshi": "-161", "Polymarket": "-150", "Novig": "-151", "Pinnacle": "-163", "DraftKings": "-167"}, "flag": "", "is_today": true, "date_tag": "TODAY"}, {"sport": "NBA", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20261230", "tip_et": "8:00 PM EST", "team": "CHI", "opp": "BOS", "matchup": "BOS @ CHI", "market": "Spread", "pick": "BOS @ CHI CHI +12.5", "odds": 117.0, "venue": "Polymarket", "proj": "CHI +9.0 (107-116)", "win_prob_pct": 52.8, "raw_win_prob_pct": 52.8, "cal_win_prob_pct": 52.8, "pick_bucket": "PAPER", "market_health": "PAUSED", "is_sniper": false, "imp_prob_pct": 46.1, "robust_ev_pct": 95.0, "edge_pct": 6.8, "kelly_pct": 3.0, "grade": "A", "books": {"Kalshi": "-103", "Polymarket": "+117", "DraftKings": "-107"}, "flag": "", "is_today": true, "date_tag": "TODAY"}, {"sport": "NBA", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20261230", "tip_et": "7:00 PM EST", "team": "DET", "opp": "NO", "matchup": "NO @ DET", "market": "Spread", "pick": "NO @ DET NO +10.5", "odds": -114.0, "venue": "DraftKings", "proj": "DET -4.0 (111-107)", "win_prob_pct": 56.4, "raw_win_prob_pct": 56.4, "cal_win_prob_pct": 56.4, "pick_bucket": "PAPER", "market_health": "PAUSED", "is_sniper": false, "imp_prob_pct": 53.3, "robust_ev_pct": 80.0, "edge_pct": 3.1, "kelly_pct": 1.69, "grade": "B", "books": {"Kalshi": "-290", "Polymarket": "-257", "DraftKings": "-114"}, "flag": "", "is_today": true, "date_tag": "TODAY"}, {"sport": "NFL", "kind": "PROP", "player": "Ladd McConkey", "date_ymd": "20270102", "tip_et": "8:00 PM EST", "athlete_id": "4612826", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4612826.png", "team": "LAC", "opp": "KC", "matchup": "KC @ LAC", "market": "REC", "pick": "Under 4.5 REC", "odds": -103.0, "venue": "Kalshi", "proj": 3.5, "win_prob_pct": 56.1, "raw_win_prob_pct": 56.1, "cal_win_prob_pct": 56.1, "pick_bucket": "LEAN", "no_chase_odds": "-109", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 50.7, "robust_ev_pct": 94.0, "edge_pct": 5.4, "kelly_pct": 2.73, "grade": "A", "books": {"Kalshi": "-103"}, "flag": "", "is_today": false, "date_tag": "SAT 1/2"}, {"sport": "NFL", "kind": "PROP", "player": "Quentin Johnston", "date_ymd": "20270102", "tip_et": "8:00 PM EST", "athlete_id": "4429025", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4429025.png", "team": "LAC", "opp": "KC", "matchup": "KC @ LAC", "market": "REC", "pick": "Under 3.5 REC", "odds": 101.0, "venue": "Kalshi", "proj": 2.8, "win_prob_pct": 54.8, "raw_win_prob_pct": 54.8, "cal_win_prob_pct": 54.8, "pick_bucket": "LEAN", "no_chase_odds": "-103", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 49.8, "robust_ev_pct": 86.0, "edge_pct": 5.0, "kelly_pct": 2.51, "grade": "B", "books": {"Kalshi": "+101"}, "flag": "", "is_today": false, "date_tag": "SAT 1/2"}, {"sport": "NFL", "kind": "GAME", "player": "", "athlete_id": "", "headshot_url": "", "date_ymd": "20270103", "tip_et": "4:25 PM EST", "team": "CHI", "opp": "DET", "matchup": "DET @ CHI", "market": "Spread", "pick": "DET @ CHI DET +5.5", "odds": 100.0, "venue": "Polymarket", "proj": "CHI +0.5", "win_prob_pct": 54.8, "raw_win_prob_pct": 54.8, "cal_win_prob_pct": 54.8, "pick_bucket": "LEAN", "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 50.0, "robust_ev_pct": 95.0, "edge_pct": 4.8, "kelly_pct": 1.2, "grade": "B", "books": {"DraftKings": "-108", "Kalshi": "-112", "Polymarket": "+100", "Novig": "-103"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3"}, {"sport": "NFL", "kind": "PROP", "player": "Tyrone Tracy Jr.", "date_ymd": "20270103", "tip_et": "1:00 PM EST", "athlete_id": "4360516", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4360516.png", "team": "NYG", "opp": "DAL", "matchup": "NYG @ DAL", "market": "RUSH_YDS", "pick": "Under 39.5 RUSH YDS", "odds": 109.0, "venue": "Kalshi", "proj": 29.4, "win_prob_pct": 57.4, "raw_win_prob_pct": 57.4, "cal_win_prob_pct": 57.4, "pick_bucket": "SKIP", "no_chase_odds": "-115", "trap_line": true, "market_health": "NEUTRAL", "is_sniper": false, "imp_prob_pct": 47.8, "robust_ev_pct": 100.0, "edge_pct": 9.5, "kelly_pct": 3.0, "grade": "A", "books": {"Kalshi": "+109"}, "flag": "", "is_today": false, "date_tag": "SUN 1/3"}], "sport_spotlights": [{"sport": "NBA", "kind": "PROP", "player": "Reed Sheppard", "date_ymd": "20261230", "tip_et": "10:00 PM EST", "athlete_id": "4711272", "headshot_url": "https://a.espncdn.com/i/headshots/nba/players/full/4711272.png", "team": "HOU", "opp": "GS", "matchup": "HOU @ GS", "market": "PRA", "pick": "Under 19.5 PRA", "odds": -121.0, "venue": "Kalshi", "proj": 15.9, "win_prob_pct": 61.6, "raw_win_prob_pct": 61.6, "cal_win_prob_pct": 61.6, "pick_bucket": "LOCK", "no_chase_odds": "-136", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": true, "imp_prob_pct": 54.8, "robust_ev_pct": 94.0, "edge_pct": 6.9, "kelly_pct": 1.53, "grade": "A", "books": {"Kalshi": {"over": "-103", "under": "-121"}}, "flag": "", "is_today": true, "date_tag": "TODAY", "is_watchlist": false, "spot_note": "Top A/B pick"}, {"sport": "NHL", "kind": "GAME", "player": "", "headshot_url": "", "logo_url": "", "team": "LAK", "opp": "TOR", "matchup": "TOR@LAK", "market": "ML", "pick": "TOR@LAK LAK ML", "odds": -150.0, "venue": "Polymarket", "proj": "TOR 2.64 - LAK 3.51", "win_prob_pct": 61.3, "cal_win_prob_pct": 61.3, "edge_pct": 1.3, "grade": "LEAN", "is_watchlist": true, "is_sniper": false, "date_ymd": "20261230", "is_today": true, "date_tag": "TODAY", "tip_et": "10:00 PM EST", "spot_note": "Best lean \u00b7 no A/B today"}, {"sport": "NFL", "kind": "PROP", "player": "Justin Herbert", "date_ymd": "20270102", "tip_et": "8:00 PM EST", "athlete_id": "4038941", "headshot_url": "https://a.espncdn.com/i/headshots/nfl/players/full/4038941.png", "team": "LAC", "opp": "KC", "matchup": "KC @ LAC", "market": "PASS_YDS", "pick": "Under 224.5 PASS YDS", "odds": -137.0, "venue": "Kalshi", "proj": 193.8, "win_prob_pct": 61.8, "raw_win_prob_pct": 61.8, "cal_win_prob_pct": 61.8, "pick_bucket": "LOCK", "no_chase_odds": "-137", "trap_line": false, "market_health": "NEUTRAL", "is_sniper": true, "imp_prob_pct": 57.8, "robust_ev_pct": 93.0, "edge_pct": 4.0, "kelly_pct": 2.38, "grade": "A", "books": {"Kalshi": "-137"}, "flag": "", "is_today": false, "date_tag": "SAT 1/2", "is_watchlist": false, "spot_note": "Next slate (SAT 1/2)"}], "total_raw_ab": 22, "portfolio": {"raw_exposure_pct": 23.59, "capped_exposure_pct": 20.0, "daily_cap_pct": 20.0, "scaled_factor": 0.848, "nba_pct": 2.38, "nfl_pct": 17.62, "nhl_pct": 0, "cbb_pct": 0, "warnings": []}, "steam": {"steam": [], "stale": [], "tracked_count": 80}, "calibration": {"n_graded": 252, "brier": 0.2436, "log_loss": 0.6793, "bins": [{"label": "0-10%", "n": 0, "pred_pct": 5, "actual_pct": null}, {"label": "10-20%", "n": 1, "pred_pct": 18.5, "actual_pct": 0.0}, {"label": "20-30%", "n": 7, "pred_pct": 27.3, "actual_pct": 28.6}, {"label": "30-40%", "n": 10, "pred_pct": 37.0, "actual_pct": 30.0}, {"label": "40-50%", "n": 47, "pred_pct": 45.4, "actual_pct": 36.2}, {"label": "50-60%", "n": 163, "pred_pct": 54.5, "actual_pct": 46.6}, {"label": "60-70%", "n": 17, "pred_pct": 63.2, "actual_pct": 58.8}, {"label": "70-80%", "n": 3, "pred_pct": 72.5, "actual_pct": 33.3}, {"label": "80-90%", "n": 4, "pred_pct": 84.6, "actual_pct": 100.0}, {"label": "90-100%", "n": 0, "pred_pct": 95, "actual_pct": null}], "miss_reasons": {"Blowout / Script": 8, "Low Vol / Injury": 4, "High Variance": 5, "Game-Line Variance": 96, "Model Bias": 26}, "platt": {"CBB_GAME": {"a": 0.8521, "b": -0.1823, "n": 113, "bias_pp": 9.3, "oos_brier_raw": 0.258, "oos_brier_cal": 0.2423, "active": true}, "NBA_GAME": {"a": 1.0, "b": 0.0, "n": 39, "active": false, "bias_pp": 18.1}, "NBA_PROP": {"a": 1.0, "b": 0.0, "n": 74, "active": false, "bias_pp": 5.3}, "NFL_GAME": {"a": 1.0, "b": 0.0, "n": 2, "active": false, "bias_pp": -45.3}, "NFL_PROP": {"a": 1.0, "b": 0.0, "n": 8, "active": false, "bias_pp": -16.5}, "NHL_GAME": {"a": 1.0, "b": 0.0, "n": 16, "active": false, "bias_pp": -0.7}}, "backtest": {"buckets": [{"label": "<4%", "n": 157, "w": 66, "l": 91, "hit_pct": 42.0, "roi_pct": -15.8, "units": -24.81}, {"label": "4-7%", "n": 65, "w": 38, "l": 27, "hit_pct": 58.5, "roi_pct": 16.7, "units": 10.83}, {"label": "7-10%", "n": 22, "w": 3, "l": 19, "hit_pct": 13.6, "roi_pct": -73.2, "units": -16.11}, {"label": "10%+", "n": 8, "w": 6, "l": 2, "hit_pct": 75.0, "roi_pct": 105.4, "units": 8.43}], "sports": [{"label": "NBA", "n": 113, "w": 45, "l": 68, "hit_pct": 39.8, "roi_pct": -19.4, "units": -21.97}, {"label": "NFL", "n": 10, "w": 8, "l": 2, "hit_pct": 80.0, "roi_pct": 53.6, "units": 5.36}, {"label": "NHL", "n": 16, "w": 10, "l": 6, "hit_pct": 62.5, "roi_pct": 9.7, "units": 1.55}, {"label": "CBB", "n": 113, "w": 50, "l": 63, "hit_pct": 44.2, "roi_pct": -5.8, "units": -6.6}], "markets": [{"label": "CBB_G_1H_SPREAD", "n": 9, "w": 5, "l": 4, "hit_pct": 55.6, "roi_pct": 9.6, "units": 0.86}, {"label": "CBB_G_1H_TOTAL", "n": 13, "w": 5, "l": 8, "hit_pct": 38.5, "roi_pct": -26.8, "units": -3.49}, {"label": "CBB_G_ML", "n": 14, "w": 9, "l": 5, "hit_pct": 64.3, "roi_pct": 83.0, "units": 11.62}, {"label": "CBB_G_SPREAD", "n": 42, "w": 18, "l": 24, "hit_pct": 42.9, "roi_pct": -15.3, "units": -6.41}, {"label": "CBB_G_TOTAL", "n": 35, "w": 13, "l": 22, "hit_pct": 37.1, "roi_pct": -26.2, "units": -9.18}, {"label": "NBA_3PM", "n": 8, "w": 4, "l": 4, "hit_pct": 50.0, "roi_pct": -6.1, "units": -0.49}, {"label": "NBA_AST", "n": 12, "w": 4, "l": 8, "hit_pct": 33.3, "roi_pct": -34.0, "units": -4.08}, {"label": "NBA_BLK", "n": 2, "w": 2, "l": 0, "hit_pct": 100.0, "roi_pct": 119.0, "units": 2.38}, {"label": "NBA_G_ML", "n": 13, "w": 1, "l": 12, "hit_pct": 7.7, "roi_pct": -83.5, "units": -10.85}, {"label": "NBA_G_Spread", "n": 13, "w": 5, "l": 8, "hit_pct": 38.5, "roi_pct": -23.3, "units": -3.03}, {"label": "NBA_G_Total", "n": 13, "w": 6, "l": 7, "hit_pct": 46.2, "roi_pct": -6.7, "units": -0.87}, {"label": "NBA_PRA", "n": 18, "w": 11, "l": 7, "hit_pct": 61.1, "roi_pct": 25.4, "units": 4.57}, {"label": "NBA_PTS", "n": 22, "w": 6, "l": 16, "hit_pct": 27.3, "roi_pct": -44.8, "units": -9.85}, {"label": "NBA_REB", "n": 10, "w": 5, "l": 5, "hit_pct": 50.0, "roi_pct": -0.9, "units": -0.09}, {"label": "NBA_STL", "n": 2, "w": 1, "l": 1, "hit_pct": 50.0, "roi_pct": 17.0, "units": 0.34}, {"label": "NFL_G_1H Tot", "n": 1, "w": 1, "l": 0, "hit_pct": 100.0, "roi_pct": 86.0, "units": 0.86}, {"label": "NFL_G_Total", "n": 1, "w": 1, "l": 0, "hit_pct": 100.0, "roi_pct": 102.0, "units": 1.02}, {"label": "NFL_P_REC", "n": 1, "w": 1, "l": 0, "hit_pct": 100.0, "roi_pct": 104.0, "units": 1.04}, {"label": "NFL_P_REC_YDS", "n": 4, "w": 4, "l": 0, "hit_pct": 100.0, "roi_pct": 89.0, "units": 3.56}, {"label": "NFL_P_RUSH_YDS", "n": 3, "w": 1, "l": 2, "hit_pct": 33.3, "roi_pct": -37.3, "units": -1.12}, {"label": "NHL_G_1P_SPR", "n": 1, "w": 1, "l": 0, "hit_pct": 100.0, "roi_pct": 16.0, "units": 0.16}, {"label": "NHL_G_1P_TOT", "n": 2, "w": 0, "l": 2, "hit_pct": 0.0, "roi_pct": -100.0, "units": -2.0}, {"label": "NHL_G_ML", "n": 2, "w": 2, "l": 0, "hit_pct": 100.0, "roi_pct": 91.5, "units": 1.83}, {"label": "NHL_G_PUCKLINE", "n": 5, "w": 3, "l": 2, "hit_pct": 60.0, "roi_pct": -2.8, "units": -0.14}, {"label": "NHL_G_TOTAL", "n": 6, "w": 4, "l": 2, "hit_pct": 66.7, "roi_pct": 28.3, "units": 1.7}]}}, "shrinkage": {"CBB_G_1H_SPREAD": {"n": 9, "brier": 0.2293, "log_loss": 0.6516, "hit_pct": 55.6, "pred_pct": 51.9, "bias_pp": -3.7, "roi_pct": 9.5, "w_mkt": 0.55, "active": false, "by_side": {}}, "CBB_G_1H_TOTAL": {"n": 13, "brier": 0.2554, "log_loss": 0.7038, "hit_pct": 38.5, "pred_pct": 54.6, "bias_pp": 16.1, "roi_pct": -26.8, "w_mkt": 0.62, "active": true, "by_side": {}}, "CBB_G_ML": {"n": 14, "brier": 0.2537, "log_loss": 0.6957, "hit_pct": 64.3, "pred_pct": 48.1, "bias_pp": -16.2, "roi_pct": 83.0, "w_mkt": 0.57, "active": true, "by_side": {}}, "CBB_G_SPREAD": {"n": 42, "brier": 0.2576, "log_loss": 0.7086, "hit_pct": 42.9, "pred_pct": 54.7, "bias_pp": 11.9, "roi_pct": -15.3, "w_mkt": 0.66, "active": true, "by_side": {}}, "CBB_G_TOTAL": {"n": 35, "brier": 0.2608, "log_loss": 0.7148, "hit_pct": 37.1, "pred_pct": 54.5, "bias_pp": 17.3, "roi_pct": -26.2, "w_mkt": 0.69, "active": true, "by_side": {}}, "NBA_3PM": {"n": 8, "brier": 0.2614, "log_loss": 0.7171, "hit_pct": 50.0, "pred_pct": 54.7, "bias_pp": 4.7, "roi_pct": -6.1, "w_mkt": 0.68, "active": false, "by_side": {"OVER": {"n": 1, "pred_pct": 46.7, "actual_pct": 0.0, "bias_pp": 46.7, "brier": 0.218}, "UNDER": {"n": 7, "pred_pct": 55.9, "actual_pct": 57.1, "bias_pp": -1.2, "brier": 0.2676}}}, "NBA_AST": {"n": 12, "brier": 0.233, "log_loss": 0.6598, "hit_pct": 33.3, "pred_pct": 48.3, "bias_pp": 15.0, "roi_pct": -34.0, "w_mkt": 0.75, "active": true, "by_side": {"OVER": {"n": 4, "pred_pct": 44.1, "actual_pct": 50.0, "bias_pp": -5.9, "brier": 0.2448}, "UNDER": {"n": 8, "pred_pct": 50.5, "actual_pct": 25.0, "bias_pp": 25.5, "brier": 0.2271}}}, "NBA_BLK": {"n": 2, "brier": 0.2549, "log_loss": 0.7031, "hit_pct": 100.0, "pred_pct": 50.2, "bias_pp": -49.8, "roi_pct": 119.0, "w_mkt": 0.62, "active": false, "by_side": {"UNDER": {"n": 2, "pred_pct": 50.2, "actual_pct": 100.0, "bias_pp": -49.8, "brier": 0.2549}}}, "NBA_G_ML": {"n": 13, "brier": 0.1696, "log_loss": 0.5217, "hit_pct": 7.7, "pred_pct": 39.3, "bias_pp": 31.6, "roi_pct": -83.5, "w_mkt": 0.65, "active": true, "by_side": {}}, "NBA_G_Spread": {"n": 13, "brier": 0.26, "log_loss": 0.7133, "hit_pct": 38.5, "pred_pct": 53.8, "bias_pp": 15.3, "roi_pct": -23.3, "w_mkt": 0.65, "active": true, "by_side": {}}, "NBA_G_Total": {"n": 13, "brier": 0.2573, "log_loss": 0.7078, "hit_pct": 46.2, "pred_pct": 53.5, "bias_pp": 7.4, "roi_pct": -6.7, "w_mkt": 0.65, "active": true, "by_side": {}}, "NBA_PRA": {"n": 18, "brier": 0.2399, "log_loss": 0.6727, "hit_pct": 61.1, "pred_pct": 50.4, "bias_pp": -10.7, "roi_pct": 25.4, "w_mkt": 0.55, "active": true, "by_side": {"OVER": {"n": 7, "pred_pct": 49.2, "actual_pct": 57.1, "bias_pp": -8.0, "brier": 0.2619}, "UNDER": {"n": 11, "pred_pct": 51.1, "actual_pct": 63.6, "bias_pp": -12.5, "brier": 0.2259}}}, "NBA_PTS": {"n": 22, "brier": 0.2363, "log_loss": 0.666, "hit_pct": 27.3, "pred_pct": 49.1, "bias_pp": 21.8, "roi_pct": -44.8, "w_mkt": 0.77, "active": true, "by_side": {"OVER": {"n": 12, "pred_pct": 46.1, "actual_pct": 25.0, "bias_pp": 21.1, "brier": 0.226}, "UNDER": {"n": 10, "pred_pct": 52.7, "actual_pct": 30.0, "bias_pp": 22.7, "brier": 0.2486}}}, "NBA_REB": {"n": 10, "brier": 0.2463, "log_loss": 0.6864, "hit_pct": 50.0, "pred_pct": 50.8, "bias_pp": 0.8, "roi_pct": -0.9, "w_mkt": 0.69, "active": true, "by_side": {"OVER": {"n": 2, "pred_pct": 43.2, "actual_pct": 50.0, "bias_pp": -6.8, "brier": 0.2492}, "UNDER": {"n": 8, "pred_pct": 52.7, "actual_pct": 50.0, "bias_pp": 2.7, "brier": 0.2455}}}, "NBA_STL": {"n": 2, "brier": 0.2533, "log_loss": 0.6997, "hit_pct": 50.0, "pred_pct": 40.0, "bias_pp": -10.0, "roi_pct": 17.0, "w_mkt": 0.62, "active": false, "by_side": {"OVER": {"n": 2, "pred_pct": 40.0, "actual_pct": 50.0, "bias_pp": -10.0, "brier": 0.2533}}}, "NFL_G_1H Tot": {"n": 1, "brier": 0.2014, "log_loss": 0.5957, "hit_pct": 100.0, "pred_pct": 55.1, "bias_pp": -44.9, "roi_pct": 86.0, "w_mkt": 0.55, "active": false, "by_side": {}}, "NFL_G_Total": {"n": 1, "brier": 0.2088, "log_loss": 0.6105, "hit_pct": 100.0, "pred_pct": 54.3, "bias_pp": -45.7, "roi_pct": 102.0, "w_mkt": 0.55, "active": false, "by_side": {}}, "NFL_P_REC": {"n": 1, "brier": 0.2165, "log_loss": 0.626, "hit_pct": 100.0, "pred_pct": 53.5, "bias_pp": -46.5, "roi_pct": 104.0, "w_mkt": 0.69, "active": false, "by_side": {"UNDER": {"n": 1, "pred_pct": 53.5, "actual_pct": 100.0, "bias_pp": -46.5, "brier": 0.2165}}}, "NFL_P_REC_YDS": {"n": 4, "brier": 0.1755, "log_loss": 0.5423, "hit_pct": 100.0, "pred_pct": 58.2, "bias_pp": -41.8, "roi_pct": 89.0, "w_mkt": 0.67, "active": false, "by_side": {"OVER": {"n": 1, "pred_pct": 54.7, "actual_pct": 100.0, "bias_pp": -45.3, "brier": 0.2051}, "UNDER": {"n": 3, "pred_pct": 59.4, "actual_pct": 100.0, "bias_pp": -40.6, "brier": 0.1656}}}, "NFL_P_RUSH_YDS": {"n": 3, "brier": 0.2767, "log_loss": 0.7478, "hit_pct": 33.3, "pred_pct": 60.6, "bias_pp": 27.3, "roi_pct": -37.3, "w_mkt": 0.64, "active": false, "by_side": {"OVER": {"n": 1, "pred_pct": 53.8, "actual_pct": 0.0, "bias_pp": 53.8, "brier": 0.2892}, "UNDER": {"n": 2, "pred_pct": 64.0, "actual_pct": 50.0, "bias_pp": 14.0, "brier": 0.2704}}}, "NHL_G_1P_SPR": {"n": 1, "brier": 0.01, "log_loss": 0.1056, "hit_pct": 100.0, "pred_pct": 90.0, "bias_pp": -10.0, "roi_pct": 16.0, "w_mkt": 0.55, "active": false, "by_side": {}}, "NHL_G_1P_TOT": {"n": 2, "brier": 0.3069, "log_loss": 0.8075, "hit_pct": 0.0, "pred_pct": 55.4, "bias_pp": 55.4, "roi_pct": -100.0, "w_mkt": 0.71, "active": false, "by_side": {}}, "NHL_G_ML": {"n": 2, "brier": 0.1585, "log_loss": 0.5053, "hit_pct": 100.0, "pred_pct": 60.6, "bias_pp": -39.4, "roi_pct": 91.5, "w_mkt": 0.55, "active": false, "by_side": {}}, "NHL_G_PUCKLINE": {"n": 5, "brier": 0.2564, "log_loss": 0.7085, "hit_pct": 60.0, "pred_pct": 67.2, "bias_pp": 7.2, "roi_pct": -2.8, "w_mkt": 0.7, "active": false, "by_side": {}}, "NHL_G_TOTAL": {"n": 6, "brier": 0.2199, "log_loss": 0.6325, "hit_pct": 66.7, "pred_pct": 55.2, "bias_pp": -11.4, "roi_pct": 28.3, "w_mkt": 0.55, "active": false, "by_side": {}}}, "misses": [{"sport": "NBA", "pick": "Charles Bassey Under 9.5 REB", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Will Richard Under 1.5 REB", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Jayson Tatum Under 5.5 AST", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Jamal Shead Over 14.5 PRA", "tag": "Blowout / Script"}, {"sport": "NBA", "pick": "Baylor Scheierman Over 9.5 PTS", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Nikola Jokic Under 24.5 PTS", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Khaman Maluach Under 5.5 REB", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Brandon Williams Under 3.5 AST", "tag": "High Variance"}, {"sport": "NBA", "pick": "Derik Queen Over 9.5 PTS", "tag": "Blowout / Script"}, {"sport": "NBA", "pick": "Saddiq Bey Under 9.5 PTS", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Jayson Tatum Over 29.5 PTS", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Jamal Shead Over 5.5 AST", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Immanuel Quickley Under 19.5 PTS", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Brandin Podziemski Under 2.5 3PM", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Evan Mobley Under 1.5 3PM", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Sam Merrill Under 1.5 AST", "tag": "Model Bias"}, {"sport": "NBA", "pick": "Rudy Gobert Under 11.5 REB", "tag": "High Variance"}, {"sport": "NBA", "pick": "Collin Gillespie Over 3.5 REB", "tag": "Low Vol / Injury"}, {"sport": "NBA", "pick": "Jalen Green Over 3.5 AST", "tag": "Low Vol / Injury"}, {"sport": "NBA", "pick": "Michael Porter Jr. Over 19.5 PTS", "tag": "Blowout / Script"}], "slips": [{"label": "2-Pick Power (3\u00d7)", "n_legs": 2, "ev_pct": 14.2, "profit_prob_pct": 38.1, "avg_win_pct": 61.7, "legs": [{"sport": "NFL", "player": "Justin Herbert", "pick": "Under 224.5 PASS YDS", "win_prob_pct": 61.8, "venue": "Kalshi"}, {"sport": "NBA", "player": "Reed Sheppard", "pick": "Under 19.5 PRA", "win_prob_pct": 61.6, "venue": "Kalshi"}]}, {"label": "3-Pick Power (5\u00d7)", "n_legs": 3, "ev_pct": 13.6, "profit_prob_pct": 22.7, "avg_win_pct": 61.0, "legs": [{"sport": "NFL", "player": "Justin Herbert", "pick": "Under 224.5 PASS YDS", "win_prob_pct": 61.8, "venue": "Kalshi"}, {"sport": "NBA", "player": "Reed Sheppard", "pick": "Under 19.5 PRA", "win_prob_pct": 61.6, "venue": "Kalshi"}, {"sport": "NFL", "player": "Colston Loveland", "pick": "Under 49.5 REC YDS", "win_prob_pct": 59.7, "venue": "Kalshi"}]}, {"label": "5-Pick Flex (10\u00d7/2\u00d7/0.4\u00d7)", "n_legs": 5, "ev_pct": 42.1, "profit_prob_pct": 33.4, "avg_win_pct": 59.9, "legs": [{"sport": "NFL", "player": "Justin Herbert", "pick": "Under 224.5 PASS YDS", "win_prob_pct": 61.8, "venue": "Kalshi"}, {"sport": "NBA", "player": "Reed Sheppard", "pick": "Under 19.5 PRA", "win_prob_pct": 61.6, "venue": "Kalshi"}, {"sport": "NFL", "player": "Colston Loveland", "pick": "Under 49.5 REC YDS", "win_prob_pct": 59.7, "venue": "Kalshi"}, {"sport": "NFL", "player": "Andrei Iosivas", "pick": "Over 9.5 REC YDS", "win_prob_pct": 58.7, "venue": "Kalshi"}, {"sport": "NFL", "player": "Jerry Jeudy", "pick": "Over 14.5 REC YDS", "win_prob_pct": 57.5, "venue": "Kalshi"}]}, {"label": "6-Pick Flex (25\u00d7/2\u00d7/0.4\u00d7)", "n_legs": 6, "ev_pct": 56.7, "profit_prob_pct": 22.3, "avg_win_pct": 59.3, "legs": [{"sport": "NFL", "player": "Justin Herbert", "pick": "Under 224.5 PASS YDS", "win_prob_pct": 61.8, "venue": "Kalshi"}, {"sport": "NBA", "player": "Reed Sheppard", "pick": "Under 19.5 PRA", "win_prob_pct": 61.6, "venue": "Kalshi"}, {"sport": "NFL", "player": "Colston Loveland", "pick": "Under 49.5 REC YDS", "win_prob_pct": 59.7, "venue": "Kalshi"}, {"sport": "NFL", "player": "Andrei Iosivas", "pick": "Over 9.5 REC YDS", "win_prob_pct": 58.7, "venue": "Kalshi"}, {"sport": "NFL", "player": "Jerry Jeudy", "pick": "Over 14.5 REC YDS", "win_prob_pct": 57.5, "venue": "Kalshi"}, {"sport": "NFL", "player": "Chig Okonkwo", "pick": "Under 29.5 REC YDS", "win_prob_pct": 56.6, "venue": "Kalshi"}]}], "arbs": [{"sport": "NBA", "pick": "NO @ DET NO +10.5", "best_book": "DraftKings", "best_odds": "-114", "sharp_book": "Kalshi", "sharp_odds": "-290", "edge_gap_pp": 21.1, "tag": "LINE GAP"}, {"sport": "NBA", "pick": "HOU @ GS Over 221.5", "best_book": "Polymarket", "best_odds": "+117", "sharp_book": "DraftKings", "sharp_odds": "-112", "edge_gap_pp": 6.7, "tag": "LINE GAP"}, {"sport": "NBA", "pick": "BOS @ CHI CHI +12.5", "best_book": "Polymarket", "best_odds": "+117", "sharp_book": "DraftKings", "sharp_odds": "-107", "edge_gap_pp": 5.6, "tag": "LINE GAP"}, {"sport": "NFL", "pick": "DET @ CHI DET +5.5", "best_book": "Polymarket", "best_odds": "+100", "sharp_book": "Kalshi", "sharp_odds": "-112", "edge_gap_pp": 2.8, "tag": "LOW-HOLD"}, {"sport": "NBA", "pick": "PHI @ PHX PHX ML", "best_book": "Polymarket", "best_odds": "-150", "sharp_book": "DraftKings", "sharp_odds": "-167", "edge_gap_pp": 2.5, "tag": "LOW-HOLD"}], "correlations": [{"sport": "NFL", "matchup": "KC @ LAC", "kind": "STACK", "label": "Low-Pace Stack (+\u03c1)", "a": "Justin Herbert Under 224.5 PASS YDS", "b": "Omarion Hampton Under 59.5 RUSH YDS"}], "display_record": {"w": 0, "l": 0, "units": 0.0}};
+const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fo = o => { const v=Math.round(Number(o)); return v===-100?'+100':(v>=0?'+'+v:''+v); };
+const lcode = (sp,a) => { if(sp==='NFL') return ({WSH:'wsh',JAX:'jax',LAR:'lar'}[a]||String(a||'').toLowerCase()); if(sp==='NHL') return ({LAK:'la',NJD:'nj',SJS:'sj',TBL:'tb',UTA:'utah',WSH:'wsh',CBJ:'cbj',CGY:'cgy',MTL:'mtl',NSH:'nsh',VGK:'vgk',WPG:'wpg'}[a]||String(a||'').toLowerCase()); return ({NOP:'no',UTA:'utah',NYK:'ny',GSW:'gs',SAS:'sa'}[a]||String(a||'').toLowerCase()); };
+const lurl = (sp,a,p) => (p && p.logo_url) ? p.logo_url : (sp==='CBB' ? 'https://a.espncdn.com/i/teamlogos/ncaa/500/41.png' : `https://a.espncdn.com/i/teamlogos/${sp==='NFL'?'nfl':(sp==='NHL'?'nhl':'nba')}/500/${lcode(sp,a)}.png`);
+const spCls = sp => sp==='NFL'?'sp-nfl':(sp==='NHL'?'sp-nhl':(sp==='CBB'?'sp-cbb':'sp-nba'));
+const ini = n => String(n||'').split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase();
+let sgpSel=[], curSp='ALL', onlyA=false, curScope='ALL';
+const fmtMatchup = m => String(m||'').trim().replace(/\s*@\s*/g,' @ ');
+const fmtMkt = p => String((p&&p.market)||'').trim().replace(/_/g,' ').toUpperCase();
+const cleanPickStr = (pk, mu, mk) => {
+  let s = String(pk||'').trim();
+  const mRaw = String(mu||'').trim();
+  const escRe = t => t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  if (mRaw) {
+    const muPat = escRe(mRaw).replace(/\s*@\s*/g,'\\s*@\\s*');
+    s = s.replace(new RegExp('^'+muPat+'\\s*[-—:·]?\\s*','i'),'').trim();
+  } else {
+    s = s.replace(/^[A-Z0-9]{2,6}\s*@\s*[A-Z0-9]{2,6}\s+/i,'').trim();
+  }
+  const mkUp = String(mk||'').replace(/_/g,' ').toUpperCase();
+  if (mkUp) {
+    const mkPat = escRe(mkUp).replace(/\s+/g,'\\s+');
+    s = s.replace(new RegExp('^'+mkPat+'\\s+','i'),'').trim();
+  }
+  s = s.replace(/^Over\s+/i,'OVER ').replace(/^Under\s+/i,'UNDER ');
+  return s || String(pk||'').trim();
+};
+const cleanPick = p => cleanPickStr(p&&p.pick, p&&p.matchup, p&&p.market);
+function showAllTab(t,el){
+  document.querySelectorAll('#allTabs .tab').forEach(b=>b.classList.remove('active'));
+  if(el) el.classList.add('active');
+  ['best','slips','bets','adv'].forEach(k=>document.getElementById('pane-'+k).style.display=(k===t?'block':'none'));
+}
+function copyTop10(){
+  const txt = D.plays.slice(0,10).map((p,i)=>{
+    const lbl = p.player ? `${p.player} (${fmtMatchup(p.matchup)})` : fmtMatchup(p.matchup);
+    return `#${i+1} [${p.sport} ${fmtMkt(p)}] ${lbl} — ${cleanPick(p)} (${fo(p.odds)} ${p.venue})`;
+  }).join('\n');
+  navigator.clipboard?.writeText(txt);
+  const b=document.getElementById('cpBtn'); b.textContent='Copied!'; setTimeout(()=>b.textContent='Copy Top 10',1400);
+}
+function renderCard(p, trackIdx){
+  const av = p.headshot_url ? `<div class="av-w"><div class="av"><img src="${p.headshot_url}" onerror="this.parentElement.innerHTML='${ini(p.player)}'"></div><img class="av-tm" src="${lurl(p.sport,p.team,p)}" onerror="this.style.display='none'"></div>`
+                            : `<div class="av-w"><div class="av av-logo"><img src="${lurl(p.sport,p.team,p)}" onerror="this.style.display='none'"></div></div>`;
+  const isGame = !p.player;
+  const muTxt = fmtMatchup(p.matchup);
+  const mkt = fmtMkt(p);
+  const pkTxt = cleanPick(p);
+  const baseSub = isGame ? (p.proj ? String(p.proj) : (mkt.startsWith('1H')?'1st Half':(mkt.startsWith('1P')?'1st Period':'Full Game'))) : muTxt;
+  const subTxt = p.tip_et ? `${baseSub} · ${p.tip_et}` : baseSub;
+  const isLean = p.is_watchlist || p.grade==='LEAN';
+  const pbCls = isLean ? 'pb-lean' : (pkTxt.startsWith('OVER ') ? 'pb-over' : (pkTxt.startsWith('UNDER ') ? 'pb-under' : (p.grade==='A' ? '' : 'pb-b')));
+  const borderCol = isLean ? '#FBBF24' : (p.grade==='A'?'#22E3A0':'#38BDF8');
+  const grLbl = isLean ? 'LEAN' : (p.grade==='A'?'★ A':'B');
+  const oddsCls = Number(p.odds) > 0 ? 'pos' : '';
+  const dtTag = p.date_tag || (p.is_today ? 'TODAY' : '');
+  const dtCls = (dtTag==='TODAY') ? 'dt-today' : 'dt-pill';
+  const footRight = (trackIdx >= 0 && !isLean) ? `<button class="btn-s" style="padding:3px 9px;font-size:10.5px" onclick="trackPlay(${trackIdx})">+ Track</button>` : `<span class="sub" style="font-size:10px">${esc(p.spot_note||'Watchlist')}</span>`;
+  return `<div class="pc" style="border-top:2.5px solid ${borderCol}">
+    <div class="pc-top">
+      <div class="pc-tags"><span class="pill ${spCls(p.sport)}">${p.sport}</span>${mkt?`<span class="pill mkt-pill">${esc(mkt)}</span>`:''}${dtTag?`<span class="pill ${dtCls}">${esc(dtTag)}</span>`:''}</div>
+      <div class="pc-tags">${p.is_sniper?'<span class="pill lock-pill">A+</span>':''}<span class="pill g-${isLean?'LEAN':p.grade}">${grLbl}</span></div>
+    </div>
+    <div class="pc-id">${av}<div style="min-width:0;flex:1"><strong class="pc-title">${esc(isGame?muTxt:p.player)}</strong><span class="pc-sub">${esc(subTxt)}</span></div></div>
+    <div class="pick-box ${pbCls}">
+      <div class="pick-main" title="${esc(pkTxt)}">${esc(pkTxt)}</div>
+      <div class="pick-book"><div class="pick-odds ${oddsCls}">${fo(p.odds)}</div><div class="pick-venue">${esc(p.venue)}</div></div>
+    </div>
+    ${p.no_chase_odds?`<div style="font-size:10px;color:var(--muted);margin:-4px 0 8px">No-Chase limit: <strong style="color:#CBD5E1">${esc(p.no_chase_odds)}</strong></div>`:''}
+    <div class="pc-foot">
+      <span><strong style="color:#E2E8F0">${p.cal_win_prob_pct||p.win_prob_pct}%</strong> <span style="color:var(--muted)">cal</span> · <strong class="${Number(p.edge_pct)>=0?'pos':'neg'}">${Number(p.edge_pct)>=0?'+':''}${p.edge_pct}%</strong></span>
+      ${footRight}
+    </div></div>`;
+}
+function renderBest(){
+  const spots = D.sport_spotlights || [];
+  document.getElementById('spotSec').style.display = spots.length ? 'block' : 'none';
+  document.getElementById('spotGrid').innerHTML = spots.map(s=>{
+    const ti = D.plays.findIndex(x=>x.sport===s.sport && x.matchup===s.matchup && x.market===s.market && x.pick===s.pick && x.player===s.player);
+    return renderCard(s, ti);
+  }).join('');
+  document.getElementById('spFilters').innerHTML =
+    [['ALL','All Sports'],['NBA','NBA'],['NFL','NFL'],['NHL','NHL'],['CBB','CBB']].map(([k,l])=>`<button class="fp ${curSp===k?'active':''}" onclick="curSp='${k}';renderBest()">${l}</button>`).join('') +
+    `<button class="fp ${curScope==='TODAY'?'active':''}" onclick="curScope=curScope==='TODAY'?'ALL':'TODAY';renderBest()">${curScope==='TODAY'?'Date: Today Only':'Date: Today + Upcoming'}</button>` +
+    `<button class="fp ${onlyA?'active':''}" onclick="onlyA=!onlyA;renderBest()">${onlyA?'Showing: Grade A Only':'Showing: A + B'}</button>`;
+  const q=(document.getElementById('allQ').value||'').trim().toLowerCase();
+  const list=D.plays.map((p,i)=>({p,i})).filter(({p})=>{
+    if(curSp!=='ALL' && p.sport!==curSp) return false;
+    if(curScope==='TODAY' && !p.is_today) return false;
+    if(onlyA && p.grade!=='A') return false;
+    if(q && !`${p.player} ${p.matchup} ${fmtMatchup(p.matchup)} ${p.pick} ${p.market} ${p.sport} ${p.venue} ${p.date_tag||''}`.toLowerCase().includes(q)) return false;
+    return true;
+  }).slice(0,24);
+  document.getElementById('top10').innerHTML = list.map(({p,i})=>renderCard(p,i)).join('') || '<div class="sub">No A/B plays match that filter. Check the per-sport spotlight above for the top leans.</div>';
+}
+function render(){
+  const aCnt = D.plays.filter(x=>x.grade==='A').length;
+  const tdCnt = D.plays.filter(x=>x.is_today).length;
+  const upCnt = D.plays.length - tdCnt;
+  const top = D.plays.slice().sort((a,b)=>b.edge_pct-a.edge_pct)[0];
+  const dr = D.display_record || {w:0, l:0, units:0};
+  const rw = Number(dr.w || 0), rl = Number(dr.l || 0), ru = Number(dr.units || 0);
+  document.getElementById('kpis').innerHTML = [
+    ['Best Picks (A)', aCnt, 'hi'],
+    ['All Good (A + B)', `${D.plays.length} (${tdCnt} today · ${upCnt} next)`, ''],
+    ['Biggest Edge', top?`+${top.edge_pct}% (${top.sport})`:'—', 'hi'],
+    ['Model Record', `${rw}-${rl} (${ru>=0?'+':''}${ru.toFixed(1)}u)`, ''],
+  ].map(([l,v,c])=>`<div class="kpi ${c}"><div class="kl">${l}</div><div class="kv">${v}</div></div>`).join('');
+
+  renderBest();
+
+  const sRows = [
+    ...D.steam.steam.map(s=>`<div class="alert-row"><span><span class="pill ${spCls(s.sport)}">${s.sport}</span> <strong>${esc(cleanPickStr(s.pick))}</strong></span><strong class="${s.delta_pp>0?'pos':'neg'}">${s.dir} ${s.delta_pp>0?'+':''}${s.delta_pp}pp</strong></div>`),
+    ...D.steam.stale.map(s=>`<div class="alert-row"><span><span class="pill ${spCls(s.sport)}">${s.sport}</span> <strong>${esc(cleanPickStr(s.pick))}</strong> <span class="sub">(${s.soft_book} vs ${s.sharp_book})</span></span><strong class="pos">GAP +${s.gap_pp}pp</strong></div>`),
+  ];
+  document.getElementById('steamBox').innerHTML = sRows.join('') || `<div class="sub">Snapshot saved (${D.steam.tracked_count} quotes tracked). Run again before tip/kickoff to catch steam &amp; price gaps!</div>`;
+
+  // #3 Calibration SVG
+  const cal=D.calibration, valid=cal.bins.filter(b=>b.n>0);
+  const pts=valid.map(b=>`<circle cx="${30+b.pred_pct*3.4}" cy="${155-b.actual_pct*1.4}" r="${Math.min(10,3+b.n*0.4)}" fill="#22E3A0" opacity=".88"/>`).join('');
+  document.getElementById('calBox').innerHTML = `<div class="sub">Graded: ${cal.n_graded} · Brier: ${cal.brier??'—'} · LogLoss: ${cal.log_loss??'—'}</div>
+    <svg width="100%" viewBox="0 0 400 175" style="background:#070C17;border:1px solid var(--border);border-radius:10px;margin-top:6px"><line x1="30" y1="155" x2="370" y2="15" stroke="#475569" stroke-dasharray="4 3"/><text x="36" y="24" fill="#94A3B8" font-size="10">Perfect calibration diagonal</text>${pts || '<text x="200" y="95" text-anchor="middle" fill="#64748B" font-size="11">Populates automatically once graded games accumulate</text>'}</svg>`;
+
+  // #8 Copula SGP + payout edge check (preserve input focus across edits!)
+  const pool = D.plays.slice(0,12);
+  const bkOddsIn = document.getElementById('sgpOdds') ? document.getElementById('sgpOdds').value : '+350';
+  document.getElementById('sgpBox').innerHTML = pool.slice(0,7).map((p,i)=>`<div class="sgp-leg ${sgpSel.includes(i)?'sel':''}" onclick="sgpSel.includes(${i})?sgpSel=sgpSel.filter(x=>x!==${i}):sgpSel.length<4&&sgpSel.push(${i});render()"><span><span class="pill ${spCls(p.sport)}">${p.sport}</span> ${esc(p.player||fmtMatchup(p.matchup))} · <strong>${esc(cleanPick(p))}</strong></span><strong class="pos">${p.win_prob_pct}%</strong></div>`).join('') +
+    `<div style="display:flex;gap:8px;align-items:center;margin-top:8px"><span class="sub">Book Odds:</span><input class="inp" id="sgpOdds" value="${esc(bkOddsIn)}" oninput="updateSgpCalc()"><strong class="pos" id="sgpFair"></strong></div><div class="sub" style="margin-top:5px" id="sgpEdge"></div>`;
+  updateSgpCalc();
+
+  // #4 Attribution & #6 Shrinkage
+  const mrs=Object.entries(cal.miss_reasons||{}).map(([k,v])=>`<span class="pill" style="background:var(--inset);color:var(--text)">${k}: ${v}</span>`).join(' ');
+  const shRows=Object.entries(D.shrinkage||{}).slice(0,8).map(([m,v])=>`<tr><td>${m}</td><td>${v.n}</td><td>${v.brier}</td><td>${v.w_mkt} (${v.active?'learned':'default'})</td></tr>`).join('');
+  document.getElementById('attrBox').innerHTML = `<div style="display:flex;gap:5px;flex-wrap:wrap;margin-bottom:9px">${mrs}</div><table><thead><tr><th>Market</th><th>n</th><th>Brier</th><th>w_mkt</th></tr></thead><tbody>${shRows||'<tr><td colspan="4">Shrinkage auto-activates at n ≥ 20 graded per market.</td></tr>'}</tbody></table>`;
+
+  // #7 PrizePicks Slip Optimizer (+ Track Slip button!)
+  document.getElementById('slipBox').innerHTML = (D.slips||[]).map((s,si)=>`<div style="background:var(--inset);border:1px solid var(--border);border-radius:10px;padding:9px 11px;margin-bottom:8px"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px"><strong>${esc(s.label)}</strong><div style="display:flex;align-items:center;gap:6px"><strong class="${s.ev_pct>=0?'pos':'neg'}">${s.ev_pct>=0?'+':''}${s.ev_pct}% EV</strong><button class="btn-s" style="padding:2px 7px;font-size:10px" onclick="trackSlip(${si})">+ Track Slip</button></div></div><div class="sub">Avg Leg ${s.avg_win_pct}% · Profit Prob ${s.profit_prob_pct}% · Distinct matchups ✓</div><div style="font-size:11px;margin-top:5px;color:#CBD5E1">${s.legs.map(l=>`<span class="pill ${spCls(l.sport)}">${l.sport}</span> ${esc(l.player)} (${esc(l.pick)})`).join(' · ')}</div></div>`).join('') || '<div class="sub">Need 2+ distinct A/B props >= 54% to build slips.</div>';
+
+  // #8 Arb / Low-Hold Scanner & Odds-Boost EV Calculator (preserve input focus across edits!)
+  const bOdds=document.getElementById('boostOdds')?document.getElementById('boostOdds').value:'-110';
+  const bPct=document.getElementById('boostPct')?document.getElementById('boostPct').value:'50';
+  const bWin=document.getElementById('boostWin')?document.getElementById('boostWin').value:'54';
+  const arbRows=(D.arbs||[]).map(a=>`<div class="alert-row"><span><span class="pill ${spCls(a.sport)}">${a.sport}</span> <strong>${esc(cleanPickStr(a.pick))}</strong> <span class="sub">${a.best_book} ${a.best_odds} vs ${a.sharp_book} ${a.sharp_odds}</span></span><strong class="pos">${a.tag} +${a.edge_gap_pp}pp</strong></div>`).join('');
+  document.getElementById('arbBox').innerHTML = (arbRows||'<div class="sub" style="margin-bottom:8px">No cross-venue arb/low-hold gaps >= 2.5pp right now.</div>') +
+    `<div style="margin-top:10px;padding:9px;background:#070C17;border:1px solid var(--border);border-radius:10px"><div class="sub" style="margin-bottom:5px"><strong>Odds Boost / Promo EV Calc</strong></div><div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:11.5px">Odds <input class="inp" style="width:68px" id="boostOdds" value="${esc(bOdds)}" oninput="updateBoostCalc()"> Boost% <input class="inp" style="width:55px" id="boostPct" value="${esc(bPct)}" oninput="updateBoostCalc()"> Win% <input class="inp" style="width:55px" id="boostWin" value="${esc(bWin)}" oninput="updateBoostCalc()"> <strong id="boostOut"></strong></div></div>`;
+  updateBoostCalc();
+
+  // Correlation & Conflict Heatmap
+  const corr = D.correlations || [];
+  document.getElementById('corrBox').innerHTML = corr.map(c=>{
+    const col = c.kind==='CONFLICT'?'var(--rose)':(c.kind==='WARN'?'var(--amber)':'var(--emerald)');
+    const bg = c.kind==='CONFLICT'?'rgba(251,113,133,.10)':(c.kind==='WARN'?'rgba(251,191,36,.08)':'rgba(34,227,160,.08)');
+    return `<div class="alert-row" style="background:${bg};border-left:3px solid ${col}"><span><span class="pill ${spCls(c.sport)}">${c.sport}</span> <strong>${esc(c.label)}</strong><div class="sub">${esc(c.a)} ↔ ${esc(c.b)}</div></span><strong style="color:${col};font-size:10.5px">${c.kind}</strong></div>`;
+  }).join('') || '<div class="sub">No conflicting same-game plays detected across top 40 A/B picks.</div>';
+
+  // Historical Backtest & ROI by Market / Sport
+  const bt = (D.calibration && D.calibration.backtest) || {};
+  const btMk = (bt.markets||[]).map(m=>`<tr><td>${esc(m.label)}</td><td>${m.w}-${m.l}</td><td>${m.hit_pct}%</td><td class="${m.roi_pct>=0?'pos':'neg'}"><strong>${m.roi_pct>=0?'+':''}${m.roi_pct}%</strong></td><td>${m.units>=0?'+':''}${m.units}u</td></tr>`).join('');
+  const btSp = (bt.sports||[]).map(s=>`<span class="pill ${spCls(s.label)}">${s.label} ${s.w}-${s.l} (${s.roi_pct>=0?'+':''}${s.roi_pct}%)</span>`).join(' ');
+  document.getElementById('btTabBox').innerHTML = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">${btSp||'<span class="sub">Accumulating graded results...</span>'}</div><table><thead><tr><th>Market</th><th>W-L</th><th>Hit %</th><th>ROI %</th><th>Units</th></tr></thead><tbody>${btMk||'<tr><td colspan="5" class="sub">Populates automatically as picks finish grading.</td></tr>'}</tbody></table>`;
+
+  renderBets();
+}
+function updateSgpCalc(){
+  const pool=D.plays.slice(0,12);
+  let pInd=1, pCorr=1, edgeTxt='Select 2+ legs and enter book SGP odds (e.g. +350).';
+  if(sgpSel.length>=2){
+    const legs=sgpSel.map(i=>pool[i]).filter(Boolean);
+    pInd=legs.reduce((a,b)=>a*(b.win_prob_pct/100),1);
+    let boost=0; for(let i=0;i<legs.length;i++) for(let j=i+1;j<legs.length;j++){ if(legs[i].matchup===legs[j].matchup) boost+=0.14; }
+    pCorr=Math.min(0.95,Math.max(0.01,pInd*(1+boost)));
+    const bkVal=Number((document.getElementById('sgpOdds')||{}).value||0);
+    if(bkVal!==0 && !isNaN(bkVal)){ const imp=bkVal<0?Math.abs(bkVal)/(Math.abs(bkVal)+100):100/(bkVal+100); edgeTxt=`Book implied ${(imp*100).toFixed(1)}% -> SGP Edge: ${((pCorr-imp)*100)>=0?'+':''}${((pCorr-imp)*100).toFixed(1)}%`; }
+  }
+  const fEl=document.getElementById('sgpFair'), eEl=document.getElementById('sgpEdge');
+  if(fEl) fEl.textContent=`Fair ${(pCorr*100).toFixed(1)}% (${fo(pCorr>0.5?-100*pCorr/(1-pCorr):100*(1-pCorr)/Math.max(pCorr,0.01))})`;
+  if(eEl) eEl.textContent=edgeTxt;
+}
+function updateBoostCalc(){
+  const bOdds=Number((document.getElementById('boostOdds')||{}).value||-110);
+  const bPct=Number((document.getElementById('boostPct')||{}).value||50);
+  const bProb=Number((document.getElementById('boostWin')||{}).value||54)/100;
+  const decBase=bOdds>0?(1+bOdds/100):(1+100/Math.abs(bOdds||110));
+  const decBoost=1+(decBase-1)*(1+bPct/100);
+  const bEV=(bProb*decBoost-1)*100;
+  const out=document.getElementById('boostOut');
+  if(out){ out.className=bEV>=0?'pos':'neg'; out.textContent=`EV: ${bEV>=0?'+':''}${bEV.toFixed(1)}%`; }
+}
+
+let betsCache = JSON.parse(localStorage.getItem('gc_placed_bets')||'[]');
+async function loadBets(){
+  try { const r={ok:false}; if(r.ok) { betsCache=await r.json(); localStorage.setItem('gc_placed_bets',JSON.stringify(betsCache)); renderBets(); } } catch(e){}
+}
+async function trackPlay(i){
+  const p=D.plays[i]; if(!p) return;
+  const stk=Number(prompt(`Stake ($) for ${p.player||p.matchup} — ${p.pick} (${fo(p.odds)})?`, '10'))||0;
+  if(stk<=0) return;
+  const b={id:'b'+Date.now(),date:new Date().toISOString().slice(0,10),sport:p.sport,pick:`${p.player?p.player+' ':''}${p.pick}`,odds:p.odds,book:p.venue,stake:stk,status:'PENDING',profit:0};
+  betsCache.unshift(b); localStorage.setItem('gc_placed_bets',JSON.stringify(betsCache));
+  try { void 0; } catch(e){}
+  renderBets();
+}
+async function trackSlip(si){
+  const s=(D.slips||[])[si]; if(!s) return;
+  const stk=Number(prompt(`Stake ($) for PrizePicks ${s.label} (EV ${s.ev_pct>=0?'+':''}${s.ev_pct}%)?`, '10'))||0;
+  if(stk<=0) return;
+  const mult=s.n_legs===2?3.0:(s.n_legs===3?5.0:(s.n_legs===5?10.0:25.0));
+  const amOdds=Math.round((mult-1)*100);
+  const b={id:'s'+Date.now(),date:new Date().toISOString().slice(0,10),sport:'MIX',pick:`PP ${s.label}: ${s.legs.map(l=>l.player).join(', ')}`,odds:amOdds,book:'PrizePicks',stake:stk,status:'PENDING',profit:0};
+  betsCache.unshift(b); localStorage.setItem('gc_placed_bets',JSON.stringify(betsCache));
+  try { void 0; } catch(e){}
+  renderBets();
+}
+async function settleBet(id,st){
+  const b=betsCache.find(x=>x.id===id); if(!b) return;
+  b.status=st;
+  b.profit=st==='W'?Number((b.stake*(b.odds>0?b.odds/100:100/Math.abs(b.odds||110))).toFixed(2)):(st==='L'?-b.stake:0);
+  localStorage.setItem('gc_placed_bets',JSON.stringify(betsCache));
+  try { void 0; } catch(e){}
+  renderBets();
+}
+async function delBet(id){
+  betsCache=betsCache.filter(x=>x.id!==id); localStorage.setItem('gc_placed_bets',JSON.stringify(betsCache));
+  try { void 0; } catch(e){}
+  renderBets();
+}
+function renderBets(){
+  const w=betsCache.filter(x=>x.status==='W').length, l=betsCache.filter(x=>x.status==='L').length;
+  const risk=betsCache.filter(x=>x.status==='W'||x.status==='L').reduce((a,b)=>a+Number(b.stake||0),0);
+  const prof=betsCache.filter(x=>x.status==='W'||x.status==='L').reduce((a,b)=>a+Number(b.profit||0),0);
+  const roi=risk>0?(100*prof/risk).toFixed(1):'0.0';
+  document.getElementById('btStats').textContent=`${w}-${l} · P&L $${prof>=0?'+':''}${prof.toFixed(2)} · ROI ${roi}%`;
+  let cum=0; const eq=[0,...betsCache.slice().reverse().filter(x=>x.status==='W'||x.status==='L').map(x=>{cum+=Number(x.profit||0);return cum;})];
+  const mn=Math.min(...eq,-10), mx=Math.max(...eq,10), sp=Math.max(mx-mn,1);
+  const eqSvg=eq.length>=2?`<svg width="100%" viewBox="0 0 400 90" style="background:#070C17;border:1px solid var(--border);border-radius:9px;margin-bottom:8px"><polyline fill="none" stroke="#22E3A0" stroke-width="2.2" points="${eq.map((v,i)=>`${12+i*(376/(eq.length-1))},${78-((v-mn)/sp)*66}`).join(' ')}"/></svg>`:'';
+  document.getElementById('btBox').innerHTML = eqSvg + `<table><thead><tr><th>Date</th><th>Sport</th><th>Pick</th><th>Odds</th><th>Stake</th><th>Status</th><th>P&amp;L</th><th>Actions</th></tr></thead><tbody>${betsCache.slice(0,25).map(b=>`<tr><td>${esc(b.date)}</td><td><span class="pill ${spCls(b.sport)}">${b.sport}</span></td><td><strong>${esc(b.pick)}</strong></td><td>${fo(b.odds)}</td><td>$${b.stake}</td><td>${esc(b.status)}</td><td class="${b.profit>0?'pos':(b.profit<0?'neg':'')}">${b.status==='PENDING'?'—':('$'+(b.profit>=0?'+':'')+Number(b.profit).toFixed(2))}</td><td style="white-space:nowrap"><button class="btn-s" style="padding:2px 6px;font-size:10px" data-id="${esc(b.id)}" onclick="settleBet(this.dataset.id,'W')">W</button> <button class="btn-s" style="padding:2px 6px;font-size:10px" data-id="${esc(b.id)}" onclick="settleBet(this.dataset.id,'L')">L</button> <button class="btn-s" style="padding:2px 6px;font-size:10px" data-id="${esc(b.id)}" onclick="delBet(this.dataset.id)">×</button></td></tr>`).join('')||'<tr><td colspan="8" class="sub">Click "+ Bet" on any Top 10 card above to track your real placed tickets, ROI &amp; bankroll curve.</td></tr>'}</tbody></table>`;
+}
+loadBets();
+
+function exportCardPNG(){
+  const c=document.getElementById('expCanvas'), ctx=c.getContext('2d');
+  const g=ctx.createLinearGradient(0,0,1080,680); g.addColorStop(0,'#070B14'); g.addColorStop(1,'#10203A');
+  ctx.fillStyle=g; ctx.fillRect(0,0,1080,680);
+  ctx.fillStyle='#22E3A0'; ctx.font='bold 34px Inter, sans-serif'; ctx.fillText('GREENCHECK ALL-SPORTS TOP PICKS',44,64);
+  ctx.fillStyle='#78BE20'; ctx.fillRect(44,74,260,4);
+  ctx.fillStyle='#00338D'; ctx.fillRect(304,74,260,4);
+  ctx.fillStyle='#C60C30'; ctx.fillRect(564,74,260,4);
+  ctx.fillStyle='#94A3B8'; ctx.font='18px Inter, sans-serif'; ctx.fillText(`Updated ${D.updated_et}  |  NBA + NFL + NHL + CBB  |  10,000-Trial Sims`,44,96);
+  D.plays.slice(0,8).forEach((p,i)=>{
+    const y=132+i*64;
+    ctx.fillStyle='rgba(255,255,255,0.06)'; ctx.fillRect(44,y,992,54);
+    ctx.fillStyle=p.sport==='NFL'?'#38BDF8':(p.sport==='NHL'?'#22E3A0':(p.sport==='CBB'?'#E4002B':'#FB923C')); ctx.font='bold 16px Inter, sans-serif'; ctx.fillText(`[${p.sport}]`,62,y+33);
+    ctx.fillStyle='#F8FAFC'; ctx.font='bold 20px Inter, sans-serif'; ctx.fillText(`${p.player?p.player:fmtMatchup(p.matchup)} — ${cleanPick(p)}`,130,y+33);
+    ctx.fillStyle='#22E3A0'; ctx.font='bold 19px Inter, sans-serif'; ctx.fillText(`${fo(p.odds)}  +${p.edge_pct}%`,840,y+33);
+  });
+  const a=document.createElement('a'); a.download='greencheck_picks.png'; a.href=c.toDataURL('image/png'); a.click();
+}
+render();
+function exportBetsCSV(){
+  const rows = Array.isArray(betsCache) ? betsCache : [];
+  const cols = ['id','date','sport','pick','odds','book','stake','status','profit'];
+  const esc = v => { const s = String(v == null ? '' : v); return /[",\n]/.test(s) ? '"' + s.replace(/"/g,'""') + '"' : s; };
+  const csv = [cols.join(',')].concat(rows.map(r => cols.map(c => esc(r[c])).join(','))).join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv;charset=utf-8;'}));
+  a.download = 'greencheck_bets.csv';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+</script><script id="gc-mobile-js">
+(function(){
+  // 1) OLED Night Mode synced with parent shell & localStorage
+  function setOled(on){ document.documentElement.classList.toggle('gc-oled', !!on); }
+  try { if(localStorage.getItem('gc_oled') === '1') setOled(true); } catch(e){}
+  window.addEventListener('message', function(ev){
+    if(ev && ev.data && ev.data.type === 'gc-oled') setOled(ev.data.on);
+  });
+
+  // 2) Auto-wrap wide tables in smooth horizontal scroll containers
+  function wrapTables(){
+    document.querySelectorAll('table').forEach(function(t){
+      var p = t.parentElement;
+      if(!p || p.classList.contains('gc-tbl-scroll') || p.classList.contains('tbl-w') || p.classList.contains('tbl-wrap')) return;
+      var w = document.createElement('div');
+      w.className = 'gc-tbl-scroll';
+      p.insertBefore(w, t);
+      w.appendChild(t);
+    });
+  }
+
+  // 3) Global Favorite-Team Highlighter (MIN Wolves, BUF Bills, BUF Sabres)
+  // Uses a top-right corner ribbon so card titles, player names, and score pills NEVER wrap or clip!
+  var SPORT = (location.pathname.indexOf('nba') !== -1) ? 'NBA'
+            : (location.pathname.indexOf('nfl') !== -1) ? 'NFL'
+            : (location.pathname.indexOf('nhl') !== -1) ? 'NHL'
+            : (location.pathname.indexOf('cbb') !== -1) ? 'CBB' : 'ALL';
+  var FAV_RE = (SPORT === 'NBA') ? /\b(MIN|Timberwolves)\b/
+             : (SPORT === 'NFL') ? /\b(BUF|Bills)\b/
+             : (SPORT === 'NHL') ? /\b(BUF|Sabres)\b/
+             : (SPORT === 'CBB') ? /\b(CONN|UCONN|Connecticut|Huskies)\b/i
+             : /\b(MIN|BUF|CONN|UCONN)\b|\b(Timberwolves|Bills|Sabres|Huskies)\b/i;
+  function tagFavorites(){
+    document.querySelectorAll('.pcard,.gl-card,.hero,.t5-card,.pc,.mob-card,.card.clk').forEach(function(el){
+      if(el.dataset.gcFavDone) return;
+      var txt = (el.textContent || '') + ' ' + (el.innerHTML.match(/alt="([^"]+)"/gi) || []).join(' ');
+      if(FAV_RE.test(txt)){
+        el.classList.add('gc-fav');
+        if(!el.querySelector('.gc-fav-corner')){
+          var b = document.createElement('span');
+          b.className = 'gc-fav-corner';
+          b.textContent = '★ FAV';
+          el.appendChild(b);
+        }
+      }
+      el.dataset.gcFavDone = '1';
+    });
+  }
+
+  // 4) "Locking Soon" (< 30 min until tip/kickoff ET) indicator on cards
+  function tagLockSoon(){
+    var now = new Date();
+    var et = new Date(now.toLocaleString('en-US', {timeZone:'America/New_York'}));
+    var nowM = et.getHours()*60 + et.getMinutes();
+    document.querySelectorAll('.tip, .h-top span, .brand-sub').forEach(function(el){
+      if(el.dataset.gcLockDone) return;
+      var m = (el.textContent || '').match(/(\d{1,2}):(\d{2})\s*(AM|PM)\s*ET/i);
+      if(m){
+        var hh = parseInt(m[1], 10) % 12;
+        if(m[3].toUpperCase() === 'PM') hh += 12;
+        var gm = hh*60 + parseInt(m[2], 10);
+        var diff = gm - nowM;
+        if(diff > 0 && diff <= 30 && !el.querySelector('.gc-lock-soon')){
+          var s = document.createElement('span');
+          s.className = 'gc-lock-soon';
+          s.textContent = 'LOCK ' + diff + 'm';
+          el.appendChild(s);
+        }
+      }
+      el.dataset.gcLockDone = '1';
+    });
+  }
+
+  // 5) Shareable 1080x1350 PNG Pick Card Generator (Canvas) + Copy Discord Pick
+  function extractDrawerPick(dr){
+    if(dr.dataset.drawerKind === 'prop' && window.__gcActiveProp){
+      var ap = window.__gcActiveProp;
+      return {
+        isGame: false,
+        title: String(ap.player || 'GreenCheck Pick').slice(0, 42),
+        pick: String((ap.side || 'OVER') + (ap.line != null ? ' ' + ap.line : '') + (ap.market ? ' ' + ap.market : '')),
+        proj: (ap.proj != null && isFinite(Number(ap.proj))) ? Number(ap.proj) : null,
+        line: (ap.line != null && isFinite(Number(ap.line))) ? Number(ap.line) : null,
+        side: String(ap.side || 'OVER').toUpperCase(),
+        win: (ap.win_prob_pct != null && isFinite(Number(ap.win_prob_pct))) ? Number(ap.win_prob_pct) : null,
+        edge: (ap.edge_pct != null && isFinite(Number(ap.edge_pct))) ? String(ap.edge_pct).replace(/^\+/, '') : null,
+        grade: String(ap.is_sniper ? 'A+' : (ap.grade || 'PICK')),
+        sport: SPORT === 'ALL' ? 'SPORTS' : SPORT
+      };
+    }
+    var txt = (dr.innerText || '').replace(/\s+/g, ' ').trim();
+    var isGameDrawer = (dr.dataset.drawerKind === 'game') || /Goal Margin Waterfall|Spread Model Waterfall|Priced Markets|Picks & Best Odds|All Markets \(DK|Swap Goalie/i.test(txt);
+    var titleEl = dr.querySelector('h2, .d-hdr strong, .d-hdr div[style*="font-size:1"], strong');
+    var title = titleEl ? titleEl.textContent.trim().slice(0, 42) : 'GreenCheck Pick';
+    var mLine = txt.match(/\b(Over|Under)\s+(\d+(?:\.\d+)?)\s*([A-Z_a-z]{1,12})?/i);
+    var mProj = txt.match(/(?:Model\s+)?Proj(?:ection)?\s*[:\s]\s*(\d+(?:\.\d+)?)/i);
+    var mWin = txt.match(/(?:Cal\s+)?Win\s*%?\s*[:\s]\s*(\d+(?:\.\d+)?)%/i);
+    var mEdge = txt.match(/(?:Edge|Cal\s+EV|EV)\s*%?\s*[:\s]\s*([+\-]?\d+(?:\.\d+)?)%/i);
+    var mGrd = txt.match(/\bGrade\s+(A|B|CHK|PASS)\b/i);
+    var lineV = mLine ? parseFloat(mLine[2]) : null;
+    var projV = mProj ? parseFloat(mProj[1]) : null;
+    // Guard against bogus regex matches (e.g. "1P" or game-drawer headers)
+    if(isGameDrawer || (projV != null && lineV != null && (projV <= 0 || Math.abs(projV - lineV) > Math.max(lineV * 1.5, 25)))){
+      projV = null;
+    }
+    return {
+      isGame: isGameDrawer,
+      title: title,
+      pick: (!isGameDrawer && mLine) ? (mLine[1].toUpperCase() + ' ' + mLine[2] + (mLine[3] ? ' ' + mLine[3] : '')) : title,
+      proj: projV,
+      line: isGameDrawer ? null : lineV,
+      side: mLine ? mLine[1].toUpperCase() : 'OVER',
+      win: mWin ? parseFloat(mWin[1]) : null,
+      edge: mEdge ? mEdge[1].replace(/^\+/, '') : null,
+      grade: mGrd ? mGrd[1] : 'PICK',
+      sport: SPORT === 'ALL' ? 'SPORTS' : SPORT
+    };
+  }
+
+  function savePickCardPNG(info){
+    var c = document.createElement('canvas');
+    c.width = 1080; c.height = 1350;
+    var ctx = c.getContext('2d');
+    var grad = ctx.createLinearGradient(0, 0, 1080, 1350);
+    if(info.sport === 'NBA'){ grad.addColorStop(0, '#0C2340'); grad.addColorStop(0.6, '#091529'); grad.addColorStop(1, '#236192'); }
+    else if(info.sport === 'NFL'){ grad.addColorStop(0, '#00338D'); grad.addColorStop(0.55, '#071124'); grad.addColorStop(1, '#8C0B24'); }
+    else if(info.sport === 'NHL'){ grad.addColorStop(0, '#002654'); grad.addColorStop(0.6, '#040B18'); grad.addColorStop(1, '#7C5808'); }
+    else if(info.sport === 'CBB'){ grad.addColorStop(0, '#000E2F'); grad.addColorStop(0.6, '#050914'); grad.addColorStop(1, '#99001C'); }
+    else { grad.addColorStop(0, '#061529'); grad.addColorStop(1, '#052A22'); }
+    ctx.fillStyle = grad; ctx.fillRect(0, 0, 1080, 1350);
+    // Accent bar
+    ctx.fillStyle = '#22E3A0'; ctx.fillRect(0, 0, 1080, 18);
+    // Card glass panel
+    ctx.fillStyle = 'rgba(6,10,18,0.68)';
+    ctx.strokeStyle = 'rgba(255,255,255,0.18)';
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.roundRect(70, 120, 940, 1080, 42); ctx.fill(); ctx.stroke();
+    // Brand
+    ctx.fillStyle = '#22E3A0'; ctx.font = 'bold 38px Inter, Segoe UI, sans-serif';
+    ctx.fillText('GREENCHECK  ·  ' + info.sport, 130, 225);
+    // Grade pill
+    var grdLbl = info.grade === 'A+' ? 'GRADE A+' : ('GRADE ' + info.grade);
+    ctx.fillStyle = (info.grade === 'A' || info.grade === 'A+') ? '#22E3A0' : (info.grade === 'B' ? '#38BDF8' : '#FBBF24');
+    ctx.font = '900 34px Inter, Segoe UI, sans-serif';
+    var pillW = Math.max(220, Math.ceil(ctx.measureText(grdLbl).width) + 70);
+    ctx.beginPath(); ctx.roundRect(130, 285, pillW, 68, 34); ctx.fill();
+    ctx.fillStyle = '#051A14';
+    ctx.fillText(grdLbl, 165, 331);
+    // Player / Matchup
+    ctx.fillStyle = '#F8FAFC'; ctx.font = '900 66px Inter, Segoe UI, sans-serif';
+    ctx.fillText(info.title.slice(0, 22), 130, 470);
+    // Pick line
+    ctx.fillStyle = '#22E3A0'; ctx.font = '900 84px Inter, Segoe UI, sans-serif';
+    ctx.fillText(info.pick.slice(0, 20), 130, 610);
+    // Metrics boxes
+    var edgeStr = info.edge != null ? (((info.edge[0]==='-'||info.edge[0]==='+')?'':'+') + info.edge + '%') : '—';
+    var boxes = [
+      ['MODEL PROJ', info.proj != null ? String(info.proj) : '—'],
+      ['WIN PROB', info.win != null ? (info.win + '%') : '—'],
+      ['EDGE / EV', edgeStr]
+    ];
+    boxes.forEach(function(b, idx){
+      var x = 130 + idx * 280;
+      ctx.fillStyle = 'rgba(255,255,255,0.06)';
+      ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+      ctx.beginPath(); ctx.roundRect(x, 710, 255, 195, 26); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#94A3B8'; ctx.font = '700 24px Inter, Segoe UI, sans-serif';
+      ctx.fillText(b[0], x + 28, 765);
+      ctx.fillStyle = idx === 2 ? '#22E3A0' : '#FFFFFF';
+      ctx.font = '900 56px Inter, Segoe UI, sans-serif';
+      ctx.fillText(b[1], x + 28, 855);
+    });
+    // Footer URL
+    ctx.fillStyle = '#94A3B8'; ctx.font = '600 30px Inter, Segoe UI, sans-serif';
+    ctx.fillText('greencheck-sports.vercel.app', 130, 1110);
+    ctx.fillStyle = '#64748B'; ctx.font = '500 26px Inter, Segoe UI, sans-serif';
+    ctx.fillText('Model Estimate Only · Not Financial Advice', 130, 1152);
+    var a = document.createElement('a');
+    a.href = c.toDataURL('image/png');
+    a.download = ('greencheck_' + info.title.replace(/[^a-z0-9]+/gi,'_').toLowerCase() + '.png');
+    a.click();
+  }
+
+  // 6) Interactive Confidence Bell-Curve SVG (shades Hit Zone vs Miss Zone)
+  function buildBellCurveSVG(proj, line, side, winPct){
+    var sigma = Math.max(Math.abs(proj - line) * 1.45, Math.max(proj * 0.22, 1.4));
+    var lo = Math.min(proj, line) - sigma * 2.2;
+    var hi = Math.max(proj, line) + sigma * 2.2;
+    var W = 380, H = 104, pad = 14, base = 84;
+    function px(v){ return pad + ((v - lo) / Math.max(hi - lo, 0.01)) * (W - pad * 2); }
+    function pdf(v){ var z = (v - proj) / sigma; return Math.exp(-0.5 * z * z); }
+    var vals = [];
+    for(var i=0;i<=60;i++) vals.push(lo + (i/60)*(hi - lo));
+    if(line >= lo && line <= hi) vals.push(line);
+    vals.sort(function(a,b){ return a - b; });
+    var pts = [], hitPts = [], missPts = [];
+    for(var j=0;j<vals.length;j++){
+      var v = vals[j];
+      var pt = px(v).toFixed(1)+','+(base - pdf(v) * 56).toFixed(1);
+      pts.push(pt);
+      if(v === line){ hitPts.push(pt); missPts.push(pt); }
+      else {
+        var isHit = (side === 'UNDER') ? (v < line) : (v > line);
+        if(isHit) hitPts.push(pt); else missPts.push(pt);
+      }
+    }
+    var lx = px(line);
+    var lxLbl = Math.max(30, Math.min(W-30, lx));
+    var pxLbl = Math.max(30, Math.min(W-30, px(proj)));
+    var hitPoly = hitPts.length >= 2 ? (hitPts[0].split(',')[0]+','+base+' '+hitPts.join(' ')+' '+hitPts[hitPts.length-1].split(',')[0]+','+base) : '';
+    var missPoly = missPts.length >= 2 ? (missPts[0].split(',')[0]+','+base+' '+missPts.join(' ')+' '+missPts[missPts.length-1].split(',')[0]+','+base) : '';
+    return '<div class="gc-curve-box">'
+      + '<div style="display:flex;justify-content:space-between;font-size:10.5px;color:#94A3B8;margin-bottom:4px">'
+      + '<strong style="color:#F4F7FC">Confidence Distribution Curve</strong>'
+      + '<span style="color:#22E3A0;font-weight:800">' + (winPct!=null ? (winPct+'% Hit Zone') : '') + '</span></div>'
+      + '<svg width="100%" viewBox="0 0 '+W+' '+H+'">'
+      + (missPoly ? '<polygon points="'+missPoly+'" fill="rgba(100,116,139,0.28)"/>' : '')
+      + (hitPoly ? '<polygon points="'+hitPoly+'" fill="rgba(34,227,160,0.34)"/>' : '')
+      + '<polyline points="'+pts.join(' ')+'" fill="none" stroke="#E2E8F0" stroke-width="1.8"/>'
+      + '<line x1="'+lx.toFixed(1)+'" y1="18" x2="'+lx.toFixed(1)+'" y2="'+base+'" stroke="#FBBF24" stroke-width="2" stroke-dasharray="4 3"/>'
+      + '<text x="'+lxLbl.toFixed(1)+'" y="98" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700">Line '+line+'</text>'
+      + '<text x="'+pxLbl.toFixed(1)+'" y="12" text-anchor="middle" fill="#22E3A0" font-size="9.5" font-weight="700">Proj '+proj+'</text>'
+      + '</svg></div>';
+  }
+
+  function enhanceDrawer(){
+    var dr = document.querySelector('#drBg.open .drawer') || document.querySelector('.drawer-bg.open:not(#slipBg) .drawer');
+    if(!dr || dr.dataset.drawerKind === 'slip') return;
+    var ap = (dr.dataset.drawerKind === 'prop' && window.__gcActiveProp) ? window.__gcActiveProp : null;
+    var sig = (dr.dataset.drawerKind || '') + ':' + (dr.querySelector('strong') ? dr.querySelector('strong').textContent : '') + ':' + (ap ? (ap.player+'|'+ap.market+'|'+ap.side+'|'+ap.line) : '');
+    if(dr.dataset.gcDrSig === sig) return;
+    var oldBar = dr.querySelector('.gc-dr-actions'); if(oldBar) oldBar.remove();
+    var oldCurve = dr.querySelector('.gc-curve-box'); if(oldCurve) oldCurve.remove();
+    // Hide native fallback Copy button to avoid duplicate Copy controls on live site
+    var dupCopy = dr.querySelector('[data-gc-copy="1"]');
+    if(dupCopy) dupCopy.style.display = 'none';
+    var info = extractDrawerPick(dr);
+    var bar = document.createElement('div');
+    bar.className = 'gc-dr-actions';
+    var copyBtn = document.createElement('button');
+    copyBtn.className = 'gc-act-btn sec';
+    copyBtn.type = 'button';
+    copyBtn.textContent = 'Copy Pick';
+    copyBtn.onclick = function(){
+      var eTxt = info.edge!=null ? (((info.edge[0]==='-'||info.edge[0]==='+')?'':'+')+info.edge+'%') : '';
+      var line = info.title + ' — ' + info.pick
+        + (info.proj!=null ? (' | Proj: '+info.proj) : '')
+        + (info.win!=null ? (' | Win: '+info.win+'%') : '')
+        + (eTxt ? (' | Edge: '+eTxt) : '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(line).then(function(){
+          copyBtn.textContent = 'Copied ✓';
+          setTimeout(function(){ copyBtn.textContent = 'Copy Pick'; }, 1400);
+        });
+      }
+    };
+    var pngBtn = document.createElement('button');
+    pngBtn.className = 'gc-act-btn';
+    pngBtn.type = 'button';
+    pngBtn.textContent = 'Save Card PNG';
+    pngBtn.onclick = function(){ savePickCardPNG(info); };
+    bar.appendChild(copyBtn);
+    bar.appendChild(pngBtn);
+    var hdr = dr.querySelector('.dr-hdr') || dr.firstElementChild;
+    if(hdr && hdr.nextSibling) dr.insertBefore(bar, hdr.nextSibling);
+    else dr.appendChild(bar);
+    // Inject bell curve ONLY on prop drawers when numeric line + projection are valid
+    if(!info.isGame && info.proj != null && info.line != null && isFinite(info.proj) && isFinite(info.line)){
+      var wrap = document.createElement('div');
+      wrap.innerHTML = buildBellCurveSVG(info.proj, info.line, info.side, info.win);
+      bar.insertAdjacentElement('afterend', wrap.firstElementChild);
+    }
+    dr.dataset.gcDrSig = sig;
+  }
+
+  function tick(){ wrapTables(); tagFavorites(); tagLockSoon(); enhanceDrawer(); addFooter(); }
+  function addFooter(){
+    if(document.getElementById('gcDiscFoot')) return;
+    var f = document.createElement('div');
+    f.id = 'gcDiscFoot';
+    f.style.cssText = 'margin:22px auto 6px;padding:10px 14px;text-align:center;font-size:11px;color:#64748B;border-top:1px solid rgba(148,163,184,.12)';
+    f.textContent = 'GreenCheck Sports Hub · Model estimates only · Not betting advice · Gamble responsibly (1-800-GAMBLER)';
+    document.body.appendChild(f);
+  }
+  function init(){
+    tick();
+    if(window.MutationObserver){
+      var t = null;
+      new MutationObserver(function(){
+        if(t) return;
+        t = setTimeout(function(){ t = null; tick(); }, 80);
+      }).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['class']});
+    }
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body></html>

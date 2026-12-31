@@ -1,0 +1,10 @@
+# Quick copy-paste format for verified sportsbook or PrizePicks lines (one per line).
+# Supports optional @capper tags to track independent W-L, ROI & CLV in the Track Record tab!
+# Run with: python nba_prop_model.py --lines-file paste_lines.txt --grade --output-html reports/today.html
+#
+# Markets: PTS, REB, AST, FGA, 3PM, STL, BLK, TOV, STOCKS, PRA, PR, PA, RA, DD, TD
+
+Karl-Anthony Towns REB 12.5 -125/+105
+Jayson Tatum AST 6.5 -110/-110
+# Example with capper tag:
+# Jalen Brunson PTS 24.5 -110/-110 @AlexCaruso

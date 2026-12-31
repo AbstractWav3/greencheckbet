@@ -1,0 +1,65 @@
+{
+  "notes": "Captured PrizePicks NHL board lines from user notebook. Edit or add lines for each slate date (YYYY-MM-DD). Lines matching the active slate date are scored automatically; use --include-all-board-dates to inspect historical/other-date lines.",
+  "pp_mode": "power2",
+  "toi_lines": [
+    {"date": "2026-12-26", "name": "Quinn Hughes",      "pos": "D", "team": "MIN", "opp": "WPG", "home": true,  "line": 28.25, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Neal Pionk",        "pos": "D", "team": "WPG", "opp": "MIN", "home": false, "line": 23.25, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Mark Scheifele",    "pos": "F", "team": "WPG", "opp": "MIN", "home": false, "line": 22.0,  "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Kirill Kaprizov",   "pos": "F", "team": "MIN", "opp": "WPG", "home": true,  "line": 21.25, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Matthew Schaefer",  "pos": "D", "team": "NYI", "opp": "BOS", "home": false, "line": 27.5,  "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Charlie McAvoy",    "pos": "D", "team": "BOS", "opp": "NYI", "home": true,  "line": 24.75, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Clayton Keller",    "pos": "F", "team": "UTA", "opp": "LAK", "home": false, "line": 18.75, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Shea Theodore",     "pos": "D", "team": "VGK", "opp": "SJS", "home": false, "line": 22.25, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Mitch Marner",      "pos": "F", "team": "VGK", "opp": "SJS", "home": false, "line": 22.0,  "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Jacob Trouba",      "pos": "D", "team": "SJS", "opp": "VGK", "home": true,  "line": 21.75, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "name": "Macklin Celebrini", "pos": "F", "team": "SJS", "opp": "VGK", "home": true,  "line": 21.5,  "price": -118, "type": "Standard"}
+  ],
+  "sog_lines": [
+    {"date": "2026-12-26", "player": "Jake Guentzel",    "pos": "F", "team": "TBL", "opp": "FLA", "home": false, "side": "over",  "line": 2.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Jake Guentzel",    "pos": "F", "team": "TBL", "opp": "FLA", "home": false, "side": "under", "line": 2.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Brady Tkachuk",    "pos": "F", "team": "FLA", "opp": "TBL", "home": true,  "side": "over",  "line": 3.5, "price": 140,  "type": "Demon"},
+    {"date": "2026-12-26", "player": "Sam Bennett",      "pos": "F", "team": "FLA", "opp": "TBL", "home": true,  "side": "over",  "line": 1.5, "price": 140,  "type": "Demon"},
+    {"date": "2026-12-26", "player": "Nikita Kucherov",  "pos": "F", "team": "TBL", "opp": "FLA", "home": false, "side": "over",  "line": 1.5, "price": -220, "type": "Goblin"},
+    {"date": "2026-12-26", "player": "Matthew Tkachuk",  "pos": "F", "team": "FLA", "opp": "TBL", "home": true,  "side": "over",  "line": 1.5, "price": -220, "type": "Goblin"},
+    {"date": "2026-12-26", "player": "Sam Reinhart",     "pos": "F", "team": "FLA", "opp": "TBL", "home": true,  "side": "over",  "line": 1.5, "price": -220, "type": "Goblin"},
+
+    {"date": "2026-12-26", "player": "Jack Quinn",       "pos": "F", "team": "BUF", "opp": "NJD", "home": true,  "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Jack Quinn",       "pos": "F", "team": "BUF", "opp": "NJD", "home": true,  "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Rasmus Dahlin",    "pos": "D", "team": "BUF", "opp": "NJD", "home": true,  "side": "over",  "line": 2.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Rasmus Dahlin",    "pos": "D", "team": "BUF", "opp": "NJD", "home": true,  "side": "under", "line": 2.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Josh Doan",        "pos": "F", "team": "BUF", "opp": "NJD", "home": true,  "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Josh Doan",        "pos": "F", "team": "BUF", "opp": "NJD", "home": true,  "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Zach Benson",      "pos": "F", "team": "BUF", "opp": "NJD", "home": true,  "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Zach Benson",      "pos": "F", "team": "BUF", "opp": "NJD", "home": true,  "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Timo Meier",       "pos": "F", "team": "NJD", "opp": "BUF", "home": false, "side": "over",  "line": 1.5, "price": -220, "type": "Goblin"},
+    {"date": "2026-12-26", "player": "Nico Hischier",    "pos": "F", "team": "NJD", "opp": "BUF", "home": false, "side": "over",  "line": 1.5, "price": -220, "type": "Goblin"},
+
+    {"date": "2026-12-26", "player": "Cole Perfetti",    "pos": "F", "team": "WPG", "opp": "MIN", "home": false, "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Cole Perfetti",    "pos": "F", "team": "WPG", "opp": "MIN", "home": false, "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Maxim Shabanov",   "pos": "F", "team": "MIN", "opp": "WPG", "home": true,  "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Maxim Shabanov",   "pos": "F", "team": "MIN", "opp": "WPG", "home": true,  "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Ryan Hartman",     "pos": "F", "team": "MIN", "opp": "WPG", "home": true,  "side": "over",  "line": 1.5, "price": 140,  "type": "Demon"},
+    {"date": "2026-12-26", "player": "Gabriel Vilardi",  "pos": "F", "team": "WPG", "opp": "MIN", "home": false, "side": "over",  "line": 1.5, "price": -220, "type": "Goblin"},
+
+    {"date": "2026-12-26", "player": "Matthew Schaefer", "pos": "D", "team": "NYI", "opp": "BOS", "home": false, "side": "over",  "line": 3.5, "price": 140,  "type": "Demon"},
+    {"date": "2026-12-26", "player": "David Pastrnak",   "pos": "F", "team": "BOS", "opp": "NYI", "home": true,  "side": "over",  "line": 2.5, "price": -220, "type": "Goblin"},
+
+    {"date": "2026-12-26", "player": "Mason Marchment",  "pos": "F", "team": "SJS", "opp": "VGK", "home": true,  "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Mason Marchment",  "pos": "F", "team": "SJS", "opp": "VGK", "home": true,  "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Ivan Barbashev",   "pos": "F", "team": "VGK", "opp": "SJS", "home": false, "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Ivan Barbashev",   "pos": "F", "team": "VGK", "opp": "SJS", "home": false, "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Tyler Toffoli",    "pos": "F", "team": "SJS", "opp": "VGK", "home": true,  "side": "over",  "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "Tyler Toffoli",    "pos": "F", "team": "SJS", "opp": "VGK", "home": true,  "side": "under", "line": 1.5, "price": -118, "type": "Standard"},
+    {"date": "2026-12-26", "player": "William Karlsson", "pos": "F", "team": "VGK", "opp": "SJS", "home": false, "side": "over",  "line": 1.5, "price": 140,  "type": "Demon"}
+  ],
+  "saves_lines": [
+    {"date": "2026-12-14", "name": "Joseph Woll",      "team": "PHI", "opp": "FLA", "home": true,  "line": 23.5, "price": -118, "type": "Standard", "ml_team": 120,  "ml_opp": -140, "total": 6.0},
+    {"date": "2026-12-14", "name": "Akira Schmid",     "team": "FLA", "opp": "PHI", "home": false, "line": 23.5, "price": -118, "type": "Standard", "ml_team": -140, "ml_opp": 120,  "total": 6.0},
+    {"date": "2026-12-14", "name": "Devon Levi",       "team": "EDM", "opp": "MTL", "home": false, "line": 24.5, "price": -118, "type": "Standard", "ml_team": -145, "ml_opp": 125,  "total": 6.5},
+    {"date": "2026-12-14", "name": "Jakub Dobes",      "team": "MTL", "opp": "EDM", "home": true,  "line": 22.5, "price": -118, "type": "Standard", "ml_team": 125,  "ml_opp": -145, "total": 6.5},
+    {"date": "2026-12-14", "name": "Karel Vejmelka",   "team": "UTA", "opp": "COL", "home": false, "line": 24.5, "price": -118, "type": "Standard", "ml_team": 155,  "ml_opp": -185, "total": 6.0},
+    {"date": "2026-12-14", "name": "Scott Wedgewood",  "team": "COL", "opp": "UTA", "home": true,  "line": 23.5, "price": -118, "type": "Standard", "ml_team": -185, "ml_opp": 155,  "total": 6.0},
+    {"date": "2026-12-14", "name": "Kevin Lankinen",   "team": "VAN", "opp": "SJS", "home": false, "line": 25.5, "price": -118, "type": "Standard", "ml_team": 115,  "ml_opp": -135, "total": 6.0},
+    {"date": "2026-12-14", "name": "Yaroslav Askarov", "team": "SJS", "opp": "VAN", "home": true,  "line": 21.5, "price": -118, "type": "Standard", "ml_team": -135, "ml_opp": 115,  "total": 6.0}
+  ]
+}

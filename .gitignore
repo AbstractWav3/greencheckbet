@@ -1,0 +1,31 @@
+# Secrets & local environment
+secrets.json
+.env
+.env*
+!.env.example
+website/.env*
+website/.vercel/
+.vercel/
+
+# Large caches & build artifacts
+cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+node_modules/
+
+# Logs & generated daily reports
+logs/
+*.log
+.app_error.log
+reports/
+
+# Personal wager tracking & compiled Windows binary
+placed_bets.json
+*.exe
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

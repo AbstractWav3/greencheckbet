@@ -1,0 +1,17 @@
+date,event_id,matchup,market,pick,odds,venue,win_prob_pct,edge_pct,grade,closing_odds,clv_pp,result,pnl_units,raw_win_prob,mkt_prob_devig,is_sniper,pooled_win_prob
+2026-12-28,401893017,SJS@WPG,TOTAL,Under 6.5,-104,Kalshi,55.5,4.5,B,,,W,0.96,,,,
+2026-12-28,401893018,LAK@VAN,TOTAL,Under 6.5,-122,DK,59.0,4.0,B,,,W,0.82,,,,
+2026-12-28,401893015,EDM@WSH,1P_TOT,Under 1.5,105,Kalshi,55.8,7.0,A,,,L,-1.00,,,,
+2026-12-28,401893016,TBL@CAR,1P_TOT,Under 1.5,105,Kalshi,55.0,6.3,A,,,L,-1.00,,,,
+2026-12-28,401893018,LAK@VAN,PUCKLINE,VAN +1.5,-120,Polymarket,58.6,4.0,B,,,W,0.83,,,,
+2026-12-28,401893016,TBL@CAR,ML,CAR ML,-123,Novig,66.3,11.1,A,,,W,0.81,,,,
+2026-12-28,401893014,NSH@FLA,PUCKLINE,NSH +1.5,-160,Polymarket,65.9,4.4,B,,,W,0.62,,,,
+2026-12-29,401893026,STL@COL,PUCKLINE,STL +1.5,-130,Polymarket,64.2,7.7,A,,,L,-1.00,,,,
+2026-12-29,401893029,TOR@ANA,TOTAL,Under 6.5,111,Polymarket,53.0,5.6,A,,,L,-1.00,,,,
+2026-12-29,401893027,NJD@UTA,ML,UTA ML,102,Polymarket,54.9,5.4,A,-102,+0.99,W,1.02,,,,
+2026-12-29,401893025,SJS@CGY,PUCKLINE,SJS +1.5,-208,Polymarket,72.2,4.6,B,,,L,-1.00,,,,
+2026-12-29,401893025,SJS@CGY,TOTAL,Under 6.5,102,Polymarket,54.1,4.6,B,,,W,1.02,,,,
+2026-12-29,401893028,PHI@SEA,TOTAL,Under 6.5,-111,Polymarket,57.1,4.5,B,,,W,0.90,,,,
+2026-12-29,401893027,NJD@UTA,PUCKLINE,UTA +1.5,-245,Polymarket,75.3,4.3,B,,,W,0.41,,,,
+2026-12-29,401893026,STL@COL,1P_SPR,STL 1P +1.5,-609,Kalshi,90.0,4.1,B,,,W,0.16,,0.859,,0.8998
+2026-12-29,401893026,STL@COL,TOTAL,Under 6.5,106,Polymarket,52.7,4.2,B,,,L,-1.00,0.527,0.4854,False,0.527

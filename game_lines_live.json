@@ -1,0 +1,5106 @@
+{
+  "target_date": "20261230",
+  "games": {
+    "BOS@CHI": {
+      "ml": {
+        "home": {
+          "Kalshi": "+490",
+          "Polymarket": "+567",
+          "Pinnacle": "+459"
+        },
+        "away": {
+          "Kalshi": "-609",
+          "Polymarket": "-614",
+          "Pinnacle": "-551"
+        }
+      },
+      "spread": {
+        "home": {},
+        "away": {},
+        "lines": {}
+      },
+      "total": {
+        "over": {},
+        "under": {},
+        "lines": {}
+      },
+      "quotes": [
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -19.5,
+          "odds": "+198"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 19.5,
+          "odds": "-239"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -9.5,
+          "odds": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 9.5,
+          "odds": "+152"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -7.5,
+          "odds": "-251"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 7.5,
+          "odds": "+208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -8.5,
+          "odds": "-208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 8.5,
+          "odds": "+173"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -6.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 6.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -10.5,
+          "odds": "-161"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 10.5,
+          "odds": "+134"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -11.5,
+          "odds": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 11.5,
+          "odds": "+114"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -13.5,
+          "odds": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 13.5,
+          "odds": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -14.5,
+          "odds": "+109"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 14.5,
+          "odds": "-131"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -15.5,
+          "odds": "+124"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 15.5,
+          "odds": "-148"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -16.5,
+          "odds": "+134"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 16.5,
+          "odds": "-161"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -21.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 21.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -12.5,
+          "odds": "-116"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 12.5,
+          "odds": "-103"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 5.5,
+          "odds": "+280"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -17.5,
+          "odds": "+159"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 17.5,
+          "odds": "-191"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 222.5,
+          "over": "-154",
+          "under": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 224.5,
+          "over": "-142",
+          "under": "+114"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-276",
+          "under": "+229"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-208",
+          "under": "+173"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+129",
+          "under": "-154"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+152",
+          "under": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 236.5,
+          "over": "+218",
+          "under": "-276"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+114",
+          "under": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 226.5,
+          "over": "-112",
+          "under": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 238.5,
+          "over": "+266",
+          "under": "-340"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-251",
+          "under": "+208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 234.5,
+          "over": "+198",
+          "under": "-239"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -11.5,
+          "odds": "-144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 11.5,
+          "odds": "+133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 226.5,
+          "over": "-113",
+          "under": "+108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -12.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 12.5,
+          "odds": "+117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 224.5,
+          "over": "-133",
+          "under": "+122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -10.5,
+          "odds": "-163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 10.5,
+          "odds": "+156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+108",
+          "under": "-117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -13.5,
+          "odds": "-108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 13.5,
+          "odds": "+104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 222.5,
+          "over": "-170",
+          "under": "+150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -9.5,
+          "odds": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 9.5,
+          "odds": "+178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+133",
+          "under": "-138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -14.5,
+          "odds": "+100"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 14.5,
+          "odds": "-104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-203",
+          "under": "+186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -8.5,
+          "odds": "-223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 8.5,
+          "odds": "+194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+150",
+          "under": "-170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -15.5,
+          "odds": "+113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 15.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-245",
+          "under": "+223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -7.5,
+          "odds": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 7.5,
+          "odds": "+223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 234.5,
+          "over": "+186",
+          "under": "-203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -16.5,
+          "odds": "+127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 16.5,
+          "odds": "-133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-300",
+          "under": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -6.5,
+          "odds": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 6.5,
+          "odds": "+257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 236.5,
+          "over": "+223",
+          "under": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -17.5,
+          "odds": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 17.5,
+          "odds": "-150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 5.5,
+          "odds": "+300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 238.5,
+          "over": "+270",
+          "under": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -19.5,
+          "odds": "+178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 19.5,
+          "odds": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -21.5,
+          "odds": "+212"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 21.5,
+          "odds": "-245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -23.5,
+          "odds": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 23.5,
+          "odds": "-300"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "BOS",
+          "line": -12.0,
+          "odds": "-111"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "CHI",
+          "line": 12.0,
+          "odds": "+101"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Total",
+          "line": 227.0,
+          "over": "-104",
+          "under": "-108"
+        }
+      ],
+      "money": {
+        "ml_vol": 1471936.5,
+        "spread_vol": 409614.1,
+        "total_vol": 344137.0,
+        "home_pct": 16.0,
+        "away_pct": 85.0
+      }
+    },
+    "HOU@GS": {
+      "ml": {
+        "home": {
+          "Kalshi": "+159",
+          "Polymarket": "+170",
+          "Novig": "+165",
+          "Pinnacle": "+257"
+        },
+        "away": {
+          "Kalshi": "-191",
+          "Polymarket": "-178",
+          "Novig": "-179",
+          "Pinnacle": "-299"
+        }
+      },
+      "spread": {
+        "home": {},
+        "away": {},
+        "lines": {}
+      },
+      "total": {
+        "over": {},
+        "under": {},
+        "lines": {}
+      },
+      "quotes": [
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -1.5,
+          "odds": "-175"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 1.5,
+          "odds": "+140"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -3.5,
+          "odds": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 3.5,
+          "odds": "+114"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -2.5,
+          "odds": "-154"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 2.5,
+          "odds": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -6.5,
+          "odds": "+114"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 6.5,
+          "odds": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -12.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 12.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -5.5,
+          "odds": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 5.5,
+          "odds": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -4.5,
+          "odds": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 4.5,
+          "odds": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": -5.5,
+          "odds": "+280"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": -3.5,
+          "odds": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 3.5,
+          "odds": "-263"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": -1.5,
+          "odds": "+173"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 1.5,
+          "odds": "-208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -10.5,
+          "odds": "+198"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 10.5,
+          "odds": "-239"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -11.5,
+          "odds": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 11.5,
+          "odds": "-263"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -9.5,
+          "odds": "+181"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 9.5,
+          "odds": "-218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -7.5,
+          "odds": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 7.5,
+          "odds": "-161"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -8.5,
+          "odds": "+159"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "GS",
+          "line": 8.5,
+          "odds": "-191"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-103",
+          "under": "-116"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-154",
+          "under": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-126",
+          "under": "+105"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+240",
+          "under": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+280",
+          "under": "-360"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+198",
+          "under": "-251"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+166",
+          "under": "-199"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+146",
+          "under": "-175"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+124",
+          "under": "-148"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-191",
+          "under": "+152"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-239",
+          "under": "+189"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-290",
+          "under": "+229"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -6.5,
+          "odds": "+122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 6.5,
+          "odds": "-127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-117",
+          "under": "+113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -7.5,
+          "odds": "+144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 7.5,
+          "odds": "-150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-144",
+          "under": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -5.5,
+          "odds": "+104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 5.5,
+          "odds": "-108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 220.5,
+          "over": "+108",
+          "under": "-113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -8.5,
+          "odds": "+170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 8.5,
+          "odds": "-178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-178",
+          "under": "+163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -4.5,
+          "odds": "-104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 4.5,
+          "odds": "+100"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+133",
+          "under": "-138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -9.5,
+          "odds": "+186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 9.5,
+          "odds": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-203",
+          "under": "+194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -3.5,
+          "odds": "-127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 3.5,
+          "odds": "+122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+150",
+          "under": "-156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -10.5,
+          "odds": "+203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 10.5,
+          "odds": "-212"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-257",
+          "under": "+245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -2.5,
+          "odds": "-144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 2.5,
+          "odds": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+178",
+          "under": "-186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -11.5,
+          "odds": "+223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 11.5,
+          "odds": "-245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 208.5,
+          "over": "-300",
+          "under": "+285"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -1.5,
+          "odds": "-163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 1.5,
+          "odds": "+150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+223",
+          "under": "-233"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -12.5,
+          "odds": "+257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": 12.5,
+          "odds": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+285",
+          "under": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": -1.5,
+          "odds": "+186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 1.5,
+          "odds": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+300",
+          "under": "-355"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": -3.5,
+          "odds": "+233"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 3.5,
+          "odds": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "GS",
+          "line": -5.5,
+          "odds": "+285"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-108",
+          "under": "+104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 221.5,
+          "over": "+117",
+          "under": "-122"
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 13.5,
+          "odds": "-355",
+          "ya": 0.78023125,
+          "na": 0.28098125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -13.5,
+          "odds": "+256",
+          "ya": 0.28098125,
+          "na": 0.78023125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+158",
+          "under": "-196",
+          "ya": 0.387068,
+          "na": 0.66177925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+256",
+          "under": "-301",
+          "ya": 0.28098125,
+          "na": 0.75069925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-272",
+          "under": "+238",
+          "ya": 0.73098125,
+          "na": 0.296177
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-224",
+          "under": "+193",
+          "ya": 0.69147325,
+          "na": 0.34168324999999994
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": -5.5,
+          "odds": "+284",
+          "ya": 0.26069925,
+          "na": 0.765472
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 5.5,
+          "odds": "-326",
+          "ya": 0.765472,
+          "na": 0.26069925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": -1.5,
+          "odds": "+176",
+          "ya": 0.36186925,
+          "na": 0.6667319999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 1.5,
+          "odds": "-200",
+          "ya": 0.6667319999999999,
+          "na": 0.36186925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+206",
+          "under": "-240",
+          "ya": 0.32652799999999993,
+          "na": 0.7062999999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": -3.5,
+          "odds": "+226",
+          "ya": 0.3063,
+          "na": 0.726048
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": 3.5,
+          "odds": "-265",
+          "ya": 0.726048,
+          "na": 0.3063
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+299",
+          "under": "-355",
+          "ya": 0.25054925,
+          "na": 0.78023125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": -7.5,
+          "odds": "+388",
+          "ya": 0.20479999999999995,
+          "na": 0.8097092499999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 208.5,
+          "over": "-345",
+          "under": "+291",
+          "ya": 0.775313,
+          "na": 0.255625
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 12.5,
+          "odds": "-309",
+          "ya": 0.755625,
+          "na": 0.275913
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -12.5,
+          "odds": "+262",
+          "ya": 0.275913,
+          "na": 0.755625
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+146",
+          "under": "-172",
+          "ya": 0.4072,
+          "na": 0.63203125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 14.5,
+          "odds": "-400",
+          "ya": 0.79988925,
+          "na": 0.235313
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -14.5,
+          "odds": "+325",
+          "ya": 0.235313,
+          "na": 0.79988925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+176",
+          "under": "-200",
+          "ya": 0.36186925,
+          "na": 0.6667319999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 223.5,
+          "over": "+134",
+          "under": "-158",
+          "ya": 0.427308,
+          "na": 0.61216925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+129",
+          "under": "-142",
+          "ya": 0.43735300000000005,
+          "na": 0.587308
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 221.5,
+          "over": "+112",
+          "under": "-126",
+          "ya": 0.47246324999999995,
+          "na": 0.5574250000000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 220.5,
+          "over": "+103",
+          "under": "-116",
+          "ya": 0.49249325,
+          "na": 0.537473
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-109",
+          "under": "-101",
+          "ya": 0.52249325,
+          "na": 0.50249925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-137",
+          "under": "+119",
+          "ya": 0.5773530000000001,
+          "na": 0.45742499999999997
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-145",
+          "under": "+129",
+          "ya": 0.5922832499999999,
+          "na": 0.43735300000000005
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-168",
+          "under": "+134",
+          "ya": 0.627068,
+          "na": 0.427308
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-187",
+          "under": "+158",
+          "ya": 0.6518692500000001,
+          "na": 0.387068
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 213.5,
+          "over": "-200",
+          "under": "+162",
+          "ya": 0.6667319999999999,
+          "na": 0.38203125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-121",
+          "under": "+109",
+          "ya": 0.547452,
+          "na": 0.477473
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 11.5,
+          "odds": "-252",
+          "ya": 0.716177,
+          "na": 0.3063
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -11.5,
+          "odds": "+226",
+          "ya": 0.3063,
+          "na": 0.716177
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 10.5,
+          "odds": "-235",
+          "ya": 0.7013592500000001,
+          "na": 0.33663299999999996
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -10.5,
+          "odds": "+197",
+          "ya": 0.33663299999999996,
+          "na": 0.7013592500000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 9.5,
+          "odds": "-205",
+          "ya": 0.6716832500000001,
+          "na": 0.356825
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -9.5,
+          "odds": "+180",
+          "ya": 0.356825,
+          "na": 0.6716832500000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 8.5,
+          "odds": "-179",
+          "ya": 0.64195325,
+          "na": 0.38203125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -8.5,
+          "odds": "+162",
+          "ya": 0.38203125,
+          "na": 0.64195325
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 7.5,
+          "odds": "-158",
+          "ya": 0.61216925,
+          "na": 0.42228325000000005
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -7.5,
+          "odds": "+137",
+          "ya": 0.42228325000000005,
+          "na": 0.61216925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 5.5,
+          "odds": "-116",
+          "ya": 0.537473,
+          "na": 0.487488
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -5.5,
+          "odds": "+105",
+          "ya": 0.487488,
+          "na": 0.537473
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 4.5,
+          "odds": "-101",
+          "ya": 0.50249925,
+          "na": 0.5274880000000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -4.5,
+          "odds": "-112",
+          "ya": 0.5274880000000001,
+          "na": 0.50249925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 3.5,
+          "odds": "+114",
+          "ya": 0.467452,
+          "na": 0.56240925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -3.5,
+          "odds": "-129",
+          "ya": 0.56240925,
+          "na": 0.467452
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 2.5,
+          "odds": "+134",
+          "ya": 0.427308,
+          "na": 0.6022292499999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -2.5,
+          "odds": "-151",
+          "ya": 0.6022292499999999,
+          "na": 0.427308
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 1.5,
+          "odds": "+146",
+          "ya": 0.4072,
+          "na": 0.627068
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -1.5,
+          "odds": "-168",
+          "ya": 0.627068,
+          "na": 0.4072
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "GS",
+          "line": 6.5,
+          "odds": "-137",
+          "ya": 0.5773530000000001,
+          "na": 0.46243924999999997
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -6.5,
+          "odds": "+116",
+          "ya": 0.46243924999999997,
+          "na": 0.5773530000000001
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "GS",
+          "line": 8.5,
+          "odds": "-109"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "HOU",
+          "line": -8.5,
+          "odds": "-102"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+102",
+          "under": "-115"
+        }
+      ],
+      "money": {
+        "ml_vol": 881161.4,
+        "spread_vol": 882101.2,
+        "total_vol": 228246.2,
+        "home_pct": 37.0,
+        "away_pct": 64.0
+      }
+    },
+    "NO@DET": {
+      "ml": {
+        "home": {
+          "Kalshi": "-276",
+          "Polymarket": "-233",
+          "Pinnacle": "-375"
+        },
+        "away": {
+          "Kalshi": "+229",
+          "Polymarket": "+223",
+          "Pinnacle": "+315"
+        }
+      },
+      "spread": {
+        "home": {},
+        "away": {},
+        "lines": {}
+      },
+      "total": {
+        "over": {},
+        "under": {},
+        "lines": {}
+      },
+      "quotes": [
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -10.5,
+          "odds": "+240"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 10.5,
+          "odds": "-290"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -6.5,
+          "odds": "+114"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 6.5,
+          "odds": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -7.5,
+          "odds": "+140"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 7.5,
+          "odds": "-168"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -11.5,
+          "odds": "+280"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -4.5,
+          "odds": "-126"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 4.5,
+          "odds": "+105"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -1.5,
+          "odds": "-208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 1.5,
+          "odds": "+173"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": -2.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": 2.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -9.5,
+          "odds": "+198"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 9.5,
+          "odds": "-239"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -3.5,
+          "odds": "-148"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 3.5,
+          "odds": "+124"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -8.5,
+          "odds": "+166"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 8.5,
+          "odds": "-199"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": -5.5,
+          "odds": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": 5.5,
+          "odds": "-112"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NO",
+          "line": -1.5,
+          "odds": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "DET",
+          "line": 1.5,
+          "odds": "-263"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+252",
+          "under": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-142",
+          "under": "+119"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-263",
+          "under": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 218.5,
+          "over": "+114",
+          "under": "-142"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 220.5,
+          "over": "+152",
+          "under": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+208",
+          "under": "-251"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-112",
+          "under": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-199",
+          "under": "+166"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -9.5,
+          "odds": "+203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 9.5,
+          "odds": "-212"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 220.5,
+          "over": "+186",
+          "under": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -8.5,
+          "odds": "+170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 8.5,
+          "odds": "-178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 218.5,
+          "over": "+144",
+          "under": "-150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -10.5,
+          "odds": "+245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 10.5,
+          "odds": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+233",
+          "under": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -7.5,
+          "odds": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 7.5,
+          "odds": "-144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 216.5,
+          "over": "+108",
+          "under": "-113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -11.5,
+          "odds": "+300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+300",
+          "under": "-335"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -6.5,
+          "odds": "+113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 6.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-122",
+          "under": "+117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -5.5,
+          "odds": "-104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 5.5,
+          "odds": "+100"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-156",
+          "under": "+150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -4.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 4.5,
+          "odds": "+117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-213",
+          "under": "+194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -3.5,
+          "odds": "-144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 3.5,
+          "odds": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 208.5,
+          "over": "-285",
+          "under": "+257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "DET",
+          "line": -1.5,
+          "odds": "-213"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": 1.5,
+          "odds": "+186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 221.5,
+          "over": "+203",
+          "under": "-223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NO",
+          "line": -2.5,
+          "odds": "+285"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 219.5,
+          "over": "+163",
+          "under": "-178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 217.5,
+          "over": "+122",
+          "under": "-133"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "DET",
+          "line": -10.0,
+          "odds": "+102"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "NO",
+          "line": 10.0,
+          "odds": "-112"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-110",
+          "under": "-102"
+        }
+      ],
+      "money": {
+        "ml_vol": 2970163.0,
+        "spread_vol": 786743.8,
+        "total_vol": 700719.0,
+        "home_pct": 72.0,
+        "away_pct": 29.0
+      }
+    },
+    "NY@UTAH": {
+      "ml": {
+        "home": {
+          "Kalshi": "+189",
+          "Polymarket": "+203",
+          "Novig": "+202",
+          "Pinnacle": "+182"
+        },
+        "away": {
+          "Kalshi": "-228",
+          "Polymarket": "-213",
+          "Novig": "-219",
+          "Pinnacle": "-200"
+        }
+      },
+      "spread": {
+        "home": {},
+        "away": {},
+        "lines": {}
+      },
+      "total": {
+        "over": {},
+        "under": {},
+        "lines": {}
+      },
+      "quotes": [
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -1.5,
+          "odds": "-199"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 1.5,
+          "odds": "+166"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -1.5,
+          "odds": "+198"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": 1.5,
+          "odds": "-251"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -3.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": 3.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -2.5,
+          "odds": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": 2.5,
+          "odds": "-276"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -7.5,
+          "odds": "+119"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 7.5,
+          "odds": "-148"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -9.5,
+          "odds": "+152"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 9.5,
+          "odds": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -5.5,
+          "odds": "-112"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 5.5,
+          "odds": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -3.5,
+          "odds": "-154"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 3.5,
+          "odds": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -2.5,
+          "odds": "-175"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 2.5,
+          "odds": "+146"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -6.5,
+          "odds": "+105"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 6.5,
+          "odds": "-126"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -4.5,
+          "odds": "-131"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 4.5,
+          "odds": "+109"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -12.5,
+          "odds": "+229"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 12.5,
+          "odds": "-276"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -8.5,
+          "odds": "+134"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 8.5,
+          "odds": "-161"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "NY",
+          "line": -10.5,
+          "odds": "+173"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 10.5,
+          "odds": "-208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 231.5,
+          "over": "+159",
+          "under": "-199"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 233.5,
+          "over": "+189",
+          "under": "-239"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 237.5,
+          "over": "+280",
+          "under": "-340"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 227.5,
+          "over": "+119",
+          "under": "-142"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 229.5,
+          "over": "+134",
+          "under": "-168"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+101",
+          "under": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 235.5,
+          "over": "+229",
+          "under": "-290"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 223.5,
+          "over": "-121",
+          "under": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 221.5,
+          "over": "-154",
+          "under": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-183",
+          "under": "+152"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-276",
+          "under": "+229"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-218",
+          "under": "+181"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 213.5,
+          "over": "-322",
+          "under": "+266"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -4.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 4.5,
+          "odds": "+117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+108",
+          "under": "-113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -5.5,
+          "odds": "-104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 5.5,
+          "odds": "+100"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 223.5,
+          "over": "-113",
+          "under": "+108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -3.5,
+          "odds": "-138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 3.5,
+          "odds": "+133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 227.5,
+          "over": "+122",
+          "under": "-127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -6.5,
+          "odds": "+113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 6.5,
+          "odds": "-117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 221.5,
+          "over": "-144",
+          "under": "+133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -2.5,
+          "odds": "-163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 2.5,
+          "odds": "+156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 229.5,
+          "over": "+144",
+          "under": "-156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -7.5,
+          "odds": "+133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 7.5,
+          "odds": "-138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-178",
+          "under": "+163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -1.5,
+          "odds": "-186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 1.5,
+          "odds": "+170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 231.5,
+          "over": "+178",
+          "under": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -8.5,
+          "odds": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 8.5,
+          "odds": "-156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-213",
+          "under": "+194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -9.5,
+          "odds": "+163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 9.5,
+          "odds": "-178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 233.5,
+          "over": "+203",
+          "under": "-223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -10.5,
+          "odds": "+186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 10.5,
+          "odds": "-203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-257",
+          "under": "+223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -1.5,
+          "odds": "+212"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": 1.5,
+          "odds": "-233"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 235.5,
+          "over": "+245",
+          "under": "-270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -12.5,
+          "odds": "+233"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 12.5,
+          "odds": "-270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 213.5,
+          "over": "-300",
+          "under": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -3.5,
+          "odds": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": 3.5,
+          "odds": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 237.5,
+          "over": "+285",
+          "under": "-335"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "NY",
+          "line": -14.5,
+          "odds": "+300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+122",
+          "under": "-127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 224.5,
+          "over": "-104",
+          "under": "+100"
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-165",
+          "under": "+140",
+          "ya": 0.62210325,
+          "na": 0.41725700000000004
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -3.5,
+          "odds": "+256",
+          "ya": 0.28098125,
+          "na": 0.745772
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": 3.5,
+          "odds": "-293",
+          "ya": 0.745772,
+          "na": 0.28098125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 233.5,
+          "over": "+197",
+          "under": "-219",
+          "ya": 0.33663299999999996,
+          "na": 0.6865279999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-179",
+          "under": "+155",
+          "ya": 0.64195325,
+          "na": 0.39210325
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 213.5,
+          "over": "-301",
+          "under": "+269",
+          "ya": 0.75069925,
+          "na": 0.27084325000000004
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 10.5,
+          "odds": "-209",
+          "ya": 0.6766329999999999,
+          "na": 0.356825
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -10.5,
+          "odds": "+180",
+          "ya": 0.356825,
+          "na": 0.6766329999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -1.5,
+          "odds": "+202",
+          "ya": 0.33158124999999994,
+          "na": 0.696417
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": 1.5,
+          "odds": "-229",
+          "ya": 0.696417,
+          "na": 0.33158124999999994
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -5.5,
+          "odds": "+325",
+          "ya": 0.235313,
+          "na": 0.794977
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": 5.5,
+          "odds": "-388",
+          "ya": 0.794977,
+          "na": 0.235313
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 14.5,
+          "odds": "-355",
+          "ya": 0.78023125,
+          "na": 0.26069925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -14.5,
+          "odds": "+284",
+          "ya": 0.26069925,
+          "na": 0.78023125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 237.5,
+          "over": "+284",
+          "under": "-345",
+          "ya": 0.26069925,
+          "na": 0.775313
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-209",
+          "under": "+188",
+          "ya": 0.6766329999999999,
+          "na": 0.346732
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 12.5,
+          "odds": "-272",
+          "ya": 0.73098125,
+          "na": 0.3063
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -12.5,
+          "odds": "+226",
+          "ya": 0.3063,
+          "na": 0.73098125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 235.5,
+          "over": "+238",
+          "under": "-279",
+          "ya": 0.296177,
+          "na": 0.7359129999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 211.5,
+          "over": "-376",
+          "under": "+344",
+          "ya": 0.79006325,
+          "na": 0.22514799999999996
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -16.5,
+          "odds": "+376",
+          "ya": 0.20988924999999997,
+          "na": 0.824428
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": -2.5,
+          "odds": "+226",
+          "ya": 0.3063,
+          "na": 0.73098125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": 2.5,
+          "odds": "-272",
+          "ya": 0.73098125,
+          "na": 0.3063
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-246",
+          "under": "+221",
+          "ya": 0.7112392500000001,
+          "na": 0.31135925000000003
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 221.5,
+          "over": "-148",
+          "under": "+131",
+          "ya": 0.597257,
+          "na": 0.43233125000000006
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 9.5,
+          "odds": "-183",
+          "ya": 0.646912,
+          "na": 0.376993
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -9.5,
+          "odds": "+165",
+          "ya": 0.376993,
+          "na": 0.646912
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 8.5,
+          "odds": "-161",
+          "ya": 0.6171369999999999,
+          "na": 0.42228325000000005
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -8.5,
+          "odds": "+137",
+          "ya": 0.42228325000000005,
+          "na": 0.6171369999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 7.5,
+          "odds": "-142",
+          "ya": 0.587308,
+          "na": 0.44739199999999996
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -7.5,
+          "odds": "+124",
+          "ya": 0.44739199999999996,
+          "na": 0.587308
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 6.5,
+          "odds": "-123",
+          "ya": 0.5524392499999999,
+          "na": 0.48248125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -6.5,
+          "odds": "+107",
+          "ya": 0.48248125,
+          "na": 0.5524392499999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 5.5,
+          "odds": "-101",
+          "ya": 0.50249925,
+          "na": 0.517497
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -5.5,
+          "odds": "-107",
+          "ya": 0.517497,
+          "na": 0.50249925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 3.5,
+          "odds": "+131",
+          "ya": 0.43233125000000006,
+          "na": 0.5922832499999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -3.5,
+          "odds": "-145",
+          "ya": 0.5922832499999999,
+          "na": 0.43233125000000006
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 2.5,
+          "odds": "+152",
+          "ya": 0.397137,
+          "na": 0.627068
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -2.5,
+          "odds": "-168",
+          "ya": 0.627068,
+          "na": 0.397137
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 1.5,
+          "odds": "+169",
+          "ya": 0.37195325,
+          "na": 0.656825
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -1.5,
+          "odds": "-191",
+          "ya": 0.656825,
+          "na": 0.37195325
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 4.5,
+          "odds": "+114",
+          "ya": 0.467452,
+          "na": 0.5574250000000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "NY",
+          "line": -4.5,
+          "odds": "-126",
+          "ya": 0.5574250000000001,
+          "na": 0.467452
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+180",
+          "under": "-214",
+          "ya": 0.356825,
+          "na": 0.68158125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 231.5,
+          "over": "+169",
+          "under": "-200",
+          "ya": 0.37195325,
+          "na": 0.6667319999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+155",
+          "under": "-179",
+          "ya": 0.39210325,
+          "na": 0.64195325
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 229.5,
+          "over": "+140",
+          "under": "-165",
+          "ya": 0.41725700000000004,
+          "na": 0.62210325
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+129",
+          "under": "-148",
+          "ya": 0.43735300000000005,
+          "na": 0.597257
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+114",
+          "under": "-129",
+          "ya": 0.467452,
+          "na": 0.56240925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+103",
+          "under": "-114",
+          "ya": 0.49249325,
+          "na": 0.53248125
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 224.5,
+          "over": "-109",
+          "under": "-103",
+          "ya": 0.52249325,
+          "na": 0.5075
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 223.5,
+          "over": "-116",
+          "under": "+105",
+          "ya": 0.537473,
+          "na": 0.487488
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 222.5,
+          "over": "-137",
+          "under": "+116",
+          "ya": 0.5773530000000001,
+          "na": 0.46243924999999997
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 227.5,
+          "over": "+121",
+          "under": "-137",
+          "ya": 0.45240924999999993,
+          "na": 0.5773530000000001
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "NY",
+          "line": -5.0,
+          "odds": "-107"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "UTAH",
+          "line": 5.0,
+          "odds": "-103"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Total",
+          "line": 225.0,
+          "over": "-106",
+          "under": "-106"
+        }
+      ],
+      "money": {
+        "ml_vol": 261451.9,
+        "spread_vol": 217422.2,
+        "total_vol": 136275.5,
+        "home_pct": 33.0,
+        "away_pct": 68.0
+      }
+    },
+    "PHI@PHX": {
+      "ml": {
+        "home": {
+          "Kalshi": "-161",
+          "Polymarket": "-150",
+          "Novig": "-151",
+          "Pinnacle": "-163"
+        },
+        "away": {
+          "Kalshi": "+129",
+          "Polymarket": "+144",
+          "Novig": "+140",
+          "Pinnacle": "+143"
+        }
+      },
+      "spread": {
+        "home": {},
+        "away": {},
+        "lines": {}
+      },
+      "total": {
+        "over": {},
+        "under": {},
+        "lines": {}
+      },
+      "quotes": [
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -5.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 5.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -12.5,
+          "odds": "+280"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -6.5,
+          "odds": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 6.5,
+          "odds": "-154"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -4.5,
+          "odds": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 4.5,
+          "odds": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -1.5,
+          "odds": "-154"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 1.5,
+          "odds": "+129"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -10.5,
+          "odds": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 10.5,
+          "odds": "-276"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -9.5,
+          "odds": "+189"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 9.5,
+          "odds": "-239"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -7.5,
+          "odds": "+146"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 7.5,
+          "odds": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -2.5,
+          "odds": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 2.5,
+          "odds": "+109"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -1.5,
+          "odds": "+146"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 1.5,
+          "odds": "-175"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -3.5,
+          "odds": "-116"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 3.5,
+          "odds": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -8.5,
+          "odds": "+173"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 8.5,
+          "odds": "-208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -5.5,
+          "odds": "+114"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 5.5,
+          "odds": "-137"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -3.5,
+          "odds": "+181"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 3.5,
+          "odds": "-228"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -2.5,
+          "odds": "+166"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 2.5,
+          "odds": "-199"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-263",
+          "under": "+208"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-218",
+          "under": "+181"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-183",
+          "under": "+146"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-148",
+          "under": "+119"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+124",
+          "under": "-148"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+252",
+          "under": "-322"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+146",
+          "under": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+181",
+          "under": "-218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+218",
+          "under": "-276"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-121",
+          "under": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+105",
+          "under": "-126"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-322",
+          "under": "+266"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -4.5,
+          "odds": "+113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 4.5,
+          "odds": "-117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-122",
+          "under": "+117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -3.5,
+          "odds": "-108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 3.5,
+          "odds": "+104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-144",
+          "under": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -5.5,
+          "odds": "+127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 5.5,
+          "odds": "-133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 221.5,
+          "over": "+100",
+          "under": "-104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -2.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 2.5,
+          "odds": "+117"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-186",
+          "under": "+170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -6.5,
+          "odds": "+144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 6.5,
+          "odds": "-150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 223.5,
+          "over": "+122",
+          "under": "-127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -1.5,
+          "odds": "-138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 1.5,
+          "odds": "+133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 213.5,
+          "over": "-213",
+          "under": "+203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -7.5,
+          "odds": "+156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 7.5,
+          "odds": "-170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+138",
+          "under": "-156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -8.5,
+          "odds": "+186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 8.5,
+          "odds": "-194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 211.5,
+          "over": "-270",
+          "under": "+245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -9.5,
+          "odds": "+203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 9.5,
+          "odds": "-212"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 227.5,
+          "over": "+163",
+          "under": "-170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -1.5,
+          "odds": "+163"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 1.5,
+          "odds": "-170"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -10.5,
+          "odds": "+233"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 10.5,
+          "odds": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 229.5,
+          "over": "+194",
+          "under": "-212"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -3.5,
+          "odds": "+203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 3.5,
+          "odds": "-223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -12.5,
+          "odds": "+300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 231.5,
+          "over": "+233",
+          "under": "-257"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -5.5,
+          "odds": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 5.5,
+          "odds": "-285"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 233.5,
+          "over": "+285",
+          "under": "-355"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-108",
+          "under": "+104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+108",
+          "under": "-117"
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+137",
+          "under": "-158",
+          "ya": 0.42228325000000005,
+          "na": 0.61216925
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 234.5,
+          "over": "+325",
+          "under": "-388",
+          "ya": 0.235313,
+          "na": 0.794977
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 1.5,
+          "odds": "-172",
+          "ya": 0.63203125,
+          "na": 0.387068
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -1.5,
+          "odds": "+158",
+          "ya": 0.387068,
+          "na": 0.63203125
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -14.5,
+          "odds": "+388",
+          "ya": 0.20479999999999995,
+          "na": 0.8195232499999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+180",
+          "under": "-205",
+          "ya": 0.356825,
+          "na": 0.6716832500000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 210.5,
+          "over": "-309",
+          "under": "+276",
+          "ya": 0.755625,
+          "na": 0.265772
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+226",
+          "under": "-265",
+          "ya": 0.3063,
+          "na": 0.726048
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 3.5,
+          "odds": "-219",
+          "ya": 0.6865279999999999,
+          "na": 0.33663299999999996
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -3.5,
+          "odds": "+197",
+          "ya": 0.33663299999999996,
+          "na": 0.6865279999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 2.5,
+          "odds": "-196",
+          "ya": 0.66177925,
+          "na": 0.36691199999999996
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -2.5,
+          "odds": "+173",
+          "ya": 0.36691199999999996,
+          "na": 0.66177925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 7.5,
+          "odds": "-365",
+          "ya": 0.7851480000000001,
+          "na": 0.235313
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -7.5,
+          "odds": "+325",
+          "ya": 0.235313,
+          "na": 0.7851480000000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": 5.5,
+          "odds": "-293",
+          "ya": 0.745772,
+          "na": 0.275913
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": -5.5,
+          "odds": "+262",
+          "ya": 0.275913,
+          "na": 0.745772
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 212.5,
+          "over": "-265",
+          "under": "+221",
+          "ya": 0.726048,
+          "na": 0.31135925000000003
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+152",
+          "under": "-175",
+          "ya": 0.397137,
+          "na": 0.636993
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+262",
+          "under": "-318",
+          "ya": 0.275913,
+          "na": 0.76054925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -12.5,
+          "odds": "+291",
+          "ya": 0.255625,
+          "na": 0.775313
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 12.5,
+          "odds": "-345",
+          "ya": 0.775313,
+          "na": 0.255625
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 208.5,
+          "over": "-376",
+          "under": "+316",
+          "ya": 0.79006325,
+          "na": 0.24039324999999998
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -10.5,
+          "odds": "+226",
+          "ya": 0.3063,
+          "na": 0.726048
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 10.5,
+          "odds": "-265",
+          "ya": 0.726048,
+          "na": 0.3063
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 224.5,
+          "over": "+124",
+          "under": "-142",
+          "ya": 0.44739199999999996,
+          "na": 0.587308
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 223.5,
+          "over": "+116",
+          "under": "-126",
+          "ya": 0.46243924999999997,
+          "na": 0.5574250000000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 222.5,
+          "over": "+105",
+          "under": "-119",
+          "ya": 0.487488,
+          "na": 0.54246325
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 221.5,
+          "over": "-101",
+          "under": "-109",
+          "ya": 0.50249925,
+          "na": 0.52249325
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-112",
+          "under": "+103",
+          "ya": 0.5274880000000001,
+          "na": 0.49249325
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-129",
+          "under": "+119",
+          "ya": 0.56240925,
+          "na": 0.45742499999999997
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-155",
+          "under": "+134",
+          "ya": 0.6072,
+          "na": 0.427308
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-172",
+          "under": "+149",
+          "ya": 0.63203125,
+          "na": 0.40216925000000003
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-191",
+          "under": "+165",
+          "ya": 0.656825,
+          "na": 0.376993
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 214.5,
+          "over": "-214",
+          "under": "+180",
+          "ya": 0.68158125,
+          "na": 0.356825
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 213.5,
+          "over": "-235",
+          "under": "+202",
+          "ya": 0.7013592500000001,
+          "na": 0.33158124999999994
+        },
+        {
+          "venue": "Novig",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-139",
+          "under": "+126",
+          "ya": 0.58233125,
+          "na": 0.44237325000000005
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -1.5,
+          "odds": "-148",
+          "ya": 0.597257,
+          "na": 0.43735300000000005
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 1.5,
+          "odds": "+129",
+          "ya": 0.43735300000000005,
+          "na": 0.597257
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -2.5,
+          "odds": "-129",
+          "ya": 0.56240925,
+          "na": 0.467452
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 2.5,
+          "odds": "+114",
+          "ya": 0.467452,
+          "na": 0.56240925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -3.5,
+          "odds": "-107",
+          "ya": 0.517497,
+          "na": 0.50249925
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 3.5,
+          "odds": "-101",
+          "ya": 0.50249925,
+          "na": 0.517497
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -5.5,
+          "odds": "+119",
+          "ya": 0.45742499999999997,
+          "na": 0.5773530000000001
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 5.5,
+          "odds": "-137",
+          "ya": 0.5773530000000001,
+          "na": 0.45742499999999997
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -6.5,
+          "odds": "+140",
+          "ya": 0.41725700000000004,
+          "na": 0.6072
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 6.5,
+          "odds": "-155",
+          "ya": 0.6072,
+          "na": 0.41725700000000004
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -7.5,
+          "odds": "+155",
+          "ya": 0.39210325,
+          "na": 0.636993
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 7.5,
+          "odds": "-175",
+          "ya": 0.636993,
+          "na": 0.39210325
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -8.5,
+          "odds": "+180",
+          "ya": 0.356825,
+          "na": 0.6667319999999999
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 8.5,
+          "odds": "-200",
+          "ya": 0.6667319999999999,
+          "na": 0.356825
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -9.5,
+          "odds": "+206",
+          "ya": 0.32652799999999993,
+          "na": 0.696417
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 9.5,
+          "odds": "-229",
+          "ya": 0.696417,
+          "na": 0.32652799999999993
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -4.5,
+          "odds": "+112",
+          "ya": 0.47246324999999995,
+          "na": 0.547452
+        },
+        {
+          "venue": "Novig",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 4.5,
+          "odds": "-121",
+          "ya": 0.547452,
+          "na": 0.47246324999999995
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "PHI",
+          "line": 4.0,
+          "odds": "-103"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "PHX",
+          "line": -4.0,
+          "odds": "-109"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Total",
+          "line": 222.5,
+          "over": "-104",
+          "under": "-110"
+        }
+      ],
+      "money": {
+        "ml_vol": 1264439.0,
+        "spread_vol": 509140.2,
+        "total_vol": 138192.5,
+        "home_pct": 60.0,
+        "away_pct": 42.0
+      }
+    },
+    "WSH@TOR": {
+      "ml": {
+        "home": {
+          "Kalshi": "-719",
+          "Polymarket": "-525",
+          "Pinnacle": "-303"
+        },
+        "away": {
+          "Kalshi": "+574",
+          "Polymarket": "+488",
+          "Pinnacle": "+260"
+        }
+      },
+      "spread": {
+        "home": {},
+        "away": {},
+        "lines": {}
+      },
+      "total": {
+        "over": {},
+        "under": {},
+        "lines": {}
+      },
+      "quotes": [
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -16.5,
+          "odds": "+152"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 16.5,
+          "odds": "-183"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -7.5,
+          "odds": "-218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 7.5,
+          "odds": "+181"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -6.5,
+          "odds": "-263"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 6.5,
+          "odds": "+218"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -5.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 5.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -20.5,
+          "odds": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 20.5,
+          "odds": "-306"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -18.5,
+          "odds": "+198"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 18.5,
+          "odds": "-239"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -14.5,
+          "odds": "+119"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 14.5,
+          "odds": "-142"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -13.5,
+          "odds": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 13.5,
+          "odds": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -11.5,
+          "odds": "-131"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 11.5,
+          "odds": "+109"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -10.5,
+          "odds": "-142"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 10.5,
+          "odds": "+119"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -9.5,
+          "odds": "-161"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 9.5,
+          "odds": "+134"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -8.5,
+          "odds": "-199"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 8.5,
+          "odds": "+166"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -12.5,
+          "odds": "-112"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 12.5,
+          "odds": "-107"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 232.5,
+          "over": "+208",
+          "under": "-251"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 228.5,
+          "over": "+129",
+          "under": "-154"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 222.5,
+          "over": "-142",
+          "under": "+119"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 216.5,
+          "over": "-306",
+          "under": "+252"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-239",
+          "under": "+198"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-191",
+          "under": "+159"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 224.5,
+          "over": "-121",
+          "under": "+101"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 226.5,
+          "over": "+101",
+          "under": "-121"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 234.5,
+          "over": "+266",
+          "under": "-322"
+        },
+        {
+          "venue": "Kalshi",
+          "market": "Total",
+          "line": 230.5,
+          "over": "+166",
+          "under": "-199"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -7.5,
+          "odds": "-186"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 7.5,
+          "odds": "+178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 219.5,
+          "over": "-186",
+          "under": "+178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -6.5,
+          "odds": "-213"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 6.5,
+          "odds": "+203"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 217.5,
+          "over": "-233",
+          "under": "+223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -8.5,
+          "odds": "-156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 8.5,
+          "odds": "+150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 221.5,
+          "over": "-144",
+          "under": "+138"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -5.5,
+          "odds": "-245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 5.5,
+          "odds": "+233"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 215.5,
+          "over": "-300",
+          "under": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -9.5,
+          "odds": "-133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 9.5,
+          "odds": "+127"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 223.5,
+          "over": "-113",
+          "under": "+108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -4.5,
+          "odds": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 4.5,
+          "odds": "+270"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -10.5,
+          "odds": "-122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 10.5,
+          "odds": "+113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 225.5,
+          "over": "+108",
+          "under": "-113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -11.5,
+          "odds": "-104"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 11.5,
+          "odds": "+100"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 227.5,
+          "over": "+133",
+          "under": "-144"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -12.5,
+          "odds": "+108"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 12.5,
+          "odds": "-113"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 229.5,
+          "over": "+163",
+          "under": "-178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -13.5,
+          "odds": "+122"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 13.5,
+          "odds": "-133"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 231.5,
+          "over": "+203",
+          "under": "-223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -15.5,
+          "odds": "+156"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 15.5,
+          "odds": "-178"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 233.5,
+          "over": "+257",
+          "under": "-285"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -17.5,
+          "odds": "+194"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 17.5,
+          "odds": "-223"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 235.5,
+          "over": "+300",
+          "under": "-376"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -19.5,
+          "odds": "+245"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 19.5,
+          "odds": "-300"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 220.5,
+          "over": "-156",
+          "under": "+150"
+        },
+        {
+          "venue": "Polymarket",
+          "market": "Total",
+          "line": 218.5,
+          "over": "-203",
+          "under": "+194"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "TOR",
+          "line": -8.0,
+          "odds": "-112"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Spread",
+          "team": "WSH",
+          "line": 8.0,
+          "odds": "+102"
+        },
+        {
+          "venue": "Pinnacle",
+          "market": "Total",
+          "line": 218.0,
+          "over": "-108",
+          "under": "-104"
+        }
+      ],
+      "money": {
+        "ml_vol": 1640506.4,
+        "spread_vol": 348502.2,
+        "total_vol": 678551.9,
+        "home_pct": 87.0,
+        "away_pct": 14.0
+      }
+    }
+  }
+}

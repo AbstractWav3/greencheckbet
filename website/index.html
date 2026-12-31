@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#060A12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GreenCheck">
+  <title>GreenCheck Sports Hub</title>
+  <style>
+    :root {
+      --bg: #060A12;
+      --bar: rgba(10, 15, 28, 0.84);
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #F4F7FC;
+      --muted: #94A3B8;
+      --emerald: #22E3A0;
+      --cyan: #38BDF8;
+    }
+    html.oled, html.oled body {
+      --bg: #000000;
+      --bar: #000000;
+      --border: rgba(255, 255, 255, 0.14);
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      color-scheme: dark;
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      overflow: hidden;
+      overscroll-behavior: none;
+      -webkit-text-size-adjust: 100%;
+    }
+    .shell {
+      display: flex;
+      flex-direction: column;
+      height: 100dvh;
+      width: 100%;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: max(8px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) 8px max(14px, env(safe-area-inset-left));
+      background: var(--bar);
+      border-bottom: 1px solid var(--border);
+      border-top: 3px solid transparent;
+      border-image: linear-gradient(90deg, #78BE20 0%, #236192 33%, #00338D 60%, #C60C30 82%, #FFB81C 100%) 1;
+      flex-shrink: 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 900;
+      font-size: 15px;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22E3A0;
+      box-shadow: 0 0 10px rgba(34, 227, 160, 0.7);
+      flex-shrink: 0;
+    }
+    .brand-dot.stale {
+      background: #FBBF24;
+      box-shadow: 0 0 10px rgba(251, 191, 36, 0.7);
+    }
+    .fresh-pill {
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.045);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px 8px;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+    nav.tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    nav.tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      border: 1px solid transparent;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 7px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      white-space: nowrap;
+      touch-action: manipulation;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .tab:hover { color: var(--text); background: rgba(255, 255, 255, 0.09); }
+    .tab.active[data-sport="all"] { background: linear-gradient(135deg, #22E3A0, #38BDF8); color: #05221A; }
+    .tab.active[data-sport="nba"] { background: linear-gradient(135deg, #78BE20, #236192); color: #FFFFFF; }
+    .tab.active[data-sport="nfl"] { background: linear-gradient(135deg, #00338D, #C60C30); color: #FFFFFF; }
+    .tab.active[data-sport="nhl"] { background: linear-gradient(135deg, #002654, #FFB81C); color: #FFFFFF; }
+    .tab.active[data-sport="cbb"] { background: linear-gradient(135deg, #000E2F, #E4002B); color: #FFFFFF; }
+    .tab .dot { display: none; width: 6px; height: 6px; border-radius: 50%; }
+    .tab[data-sport="all"] .dot { background: #22E3A0; }
+    .tab[data-sport="nba"] .dot { background: #78BE20; }
+    .tab[data-sport="nfl"] .dot { background: #C60C30; }
+    .tab[data-sport="nhl"] .dot { background: #FFB81C; }
+    .tab[data-sport="cbb"] .dot { background: #E4002B; }
+    .tab.active .dot { background: currentColor; opacity: 0.9; }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: auto;
+    }
+    .ctrl-btn, .open-link {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--muted);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.035);
+      padding: 6px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+      white-space: nowrap;
+      touch-action: manipulation;
+    }
+    .ctrl-btn:hover, .open-link:hover { color: var(--text); border-color: rgba(148, 163, 184, 0.35); }
+    .ctrl-btn.on { color: #22E3A0; border-color: rgba(34, 227, 160, 0.45); background: rgba(34, 227, 160, 0.12); }
+    iframe#view {
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      border: 0;
+      background: var(--bg);
+    }
+    #gcSplash {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: radial-gradient(700px 360px at 20% 10%, rgba(34,227,160,0.14), transparent 60%), radial-gradient(650px 340px at 85% 90%, rgba(56,189,248,0.14), transparent 60%), #050911;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
+    }
+    #gcSplash.hide { opacity: 0; visibility: hidden; pointer-events: none; }
+    .gc-splash-card {
+      width: min(560px, 100%);
+      background: rgba(11, 18, 34, 0.94);
+      border: 1px solid rgba(34, 227, 160, 0.35);
+      border-radius: 18px;
+      padding: 28px 26px 22px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+    .gc-splash-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      margin: 0 auto 14px;
+      background: linear-gradient(135deg, #22E3A0, #38BDF8);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 26px rgba(34, 227, 160, 0.35);
+    }
+    .gc-splash-icon svg { width: 26px; height: 26px; stroke: #041A13; stroke-width: 3; fill: none; }
+    .gc-splash-card h1 {
+      margin: 0 0 10px;
+      font-size: clamp(19px, 4vw, 24px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      background: linear-gradient(90deg, #F8FAFC, #6EE7B7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gc-splash-card p {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #CBD5E1;
+    }
+    .gc-splash-bar { height: 6px; border-radius: 999px; background: rgba(148,163,184,0.18); overflow: hidden; margin-bottom: 12px; }
+    .gc-splash-bar > div { height: 100%; width: 100%; transform-origin: left; background: linear-gradient(90deg, #22E3A0, #38BDF8); animation: gcLoad 2.4s ease forwards; }
+    @keyframes gcLoad { from { transform: scaleX(0.08); } to { transform: scaleX(1); } }
+    .gc-splash-btn {
+      border: 0;
+      border-radius: 10px;
+      padding: 8px 18px;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: #041A13;
+      background: linear-gradient(135deg, #22E3A0, #38BDF8);
+      cursor: pointer;
+    }
+    @media (max-width: 640px) {
+      .topbar {
+        order: 1;
+        padding: max(7px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) 7px max(10px, env(safe-area-inset-left));
+        gap: 6px;
+      }
+      iframe#view { order: 2; }
+      nav.tabs {
+        order: 3;
+        flex-shrink: 0;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 6px;
+        padding: 7px max(10px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
+        background: var(--bar);
+        border-top: 1px solid var(--border);
+        backdrop-filter: blur(14px);
+      }
+      .tab { flex-direction: column; gap: 3px; padding: 8px 4px; min-height: 44px; font-size: 11px; border-radius: 11px; }
+      .tab .dot { display: block; }
+      .fresh-pill { font-size: 9.5px; padding: 2px 6px; }
+      .open-link { display: none; }
+      .ctrl-btn { min-height: 36px; padding: 6px 11px; font-size: 11px; }
+    }
+  </style>
+</head>
+<body data-sync-ms="1798689801893">
+  <div id="gcSplash" role="dialog" aria-label="Welcome">
+    <div class="gc-splash-card">
+      <div class="gc-splash-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <h1>GreenCheckBets AI Predictions Model</h1>
+      <p>A casual betting companion built to help everyone spot high-value lines, track smart plays, and become sharper, more confident bettors. Re-priced daily by predictive probability models so you only see verified positive expected value (+EV). Welcome my friends, and good luck!</p>
+      <div class="gc-splash-bar"><div></div></div>
+      <button class="gc-splash-btn" type="button" onclick="dismissSplash()">Enter Dashboard →</button>
+    </div>
+  </div>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" id="freshDot"></span>
+        <span>GreenCheck</span>
+        <span class="fresh-pill" id="freshPill">Live</span>
+      </div>
+      <div class="actions" id="desktopSlot">
+        <button id="oledBtn" class="ctrl-btn" type="button" title="Toggle pure black OLED Night Mode">OLED</button>
+        <a id="openFull" class="open-link" href="./all" target="_blank" rel="noopener">Full tab ↗</a>
+      </div>
+    </header>
+    <nav class="tabs" id="sportNav" aria-label="Sports navigation">
+      <button class="tab" data-sport="all" type="button"><span class="dot"></span>ALL</button>
+      <button class="tab" data-sport="nba" type="button"><span class="dot"></span>NBA</button>
+      <button class="tab" data-sport="nfl" type="button"><span class="dot"></span>NFL</button>
+      <button class="tab" data-sport="nhl" type="button"><span class="dot"></span>NHL</button>
+      <button class="tab" data-sport="cbb" type="button"><span class="dot"></span>CBB</button>
+    </nav>
+    <iframe id="view" title="GreenCheck Sports Dashboard" loading="eager"></iframe>
+  </div>
+
+  <script>
+    const PAGES = {
+      all: { file: "./all", title: "GreenCheck — All Sports Hub" },
+      nba: { file: "./nba", title: "GreenCheck — NBA (Wolves)" },
+      nfl: { file: "./nfl", title: "GreenCheck — NFL (Bills)" },
+      nhl: { file: "./nhl", title: "GreenCheck — NHL (Sabres)" },
+      cbb: { file: "./cbb", title: "GreenCheck — CBB (UConn Huskies)" }
+    };
+
+    const topbar = document.querySelector(".topbar");
+    const actions = document.getElementById("desktopSlot");
+    const sportNav = document.getElementById("sportNav");
+    const shell = document.querySelector(".shell");
+    const frame = document.getElementById("view");
+    const openFull = document.getElementById("openFull");
+    const oledBtn = document.getElementById("oledBtn");
+    const freshPill = document.getElementById("freshPill");
+    const freshDot = document.getElementById("freshDot");
+    const tabs = Array.from(document.querySelectorAll(".tab[data-sport]"));
+    const mqMobile = window.matchMedia("(max-width: 640px)");
+
+    function dismissSplash() {
+      const sp = document.getElementById("gcSplash");
+      if (sp) sp.classList.add("hide");
+      try { sessionStorage.setItem("gc_seen_splash", "1"); } catch (e) {}
+    }
+    try {
+      if (sessionStorage.getItem("gc_seen_splash") === "1") dismissSplash();
+      else setTimeout(dismissSplash, 3200);
+    } catch (e) { setTimeout(dismissSplash, 3200); }
+
+    function placeNav() {
+      if (mqMobile.matches) {
+        if (sportNav.parentElement !== shell) shell.appendChild(sportNav);
+      } else {
+        if (sportNav.parentElement !== topbar) topbar.insertBefore(sportNav, actions);
+      }
+    }
+    if (mqMobile.addEventListener) mqMobile.addEventListener("change", placeNav);
+    else mqMobile.addListener(placeNav);
+    placeNav();
+
+    // OLED Night Mode toggle (synced to iframe via postMessage + localStorage)
+    let oledOn = false;
+    try { oledOn = localStorage.getItem("gc_oled") === "1"; } catch (e) {}
+    function applyOled(on) {
+      oledOn = !!on;
+      document.documentElement.classList.toggle("oled", oledOn);
+      oledBtn.classList.toggle("on", oledOn);
+      oledBtn.textContent = oledOn ? "OLED ON" : "OLED";
+      try { localStorage.setItem("gc_oled", oledOn ? "1" : "0"); } catch (e) {}
+      try {
+        if (frame.contentWindow) frame.contentWindow.postMessage({ type: "gc-oled", on: oledOn }, "*");
+      } catch (e) {}
+    }
+    oledBtn.addEventListener("click", () => applyOled(!oledOn));
+    frame.addEventListener("load", () => applyOled(oledOn));
+    applyOled(oledOn);
+
+    // Live freshness pill + countdown to next 5:15 PM ET auto-sync
+    function updateFreshness() {
+      const raw = Number(document.body.getAttribute("data-sync-ms") || "0");
+      let ageTxt = "Synced";
+      if (raw > 0 && isFinite(raw)) {
+        const mins = Math.max(0, Math.floor((Date.now() - raw) / 60000));
+        if (mins < 1) ageTxt = "Just now";
+        else if (mins < 60) ageTxt = mins + "m ago";
+        else if (mins < 1440) ageTxt = Math.floor(mins / 60) + "h ago";
+        else ageTxt = Math.floor(mins / 1440) + "d ago";
+        freshDot.classList.toggle("stale", mins >= 1080);
+      }
+      // Next 5:15 PM ET countdown
+      const now = new Date();
+      const etNow = new Date(now.toLocaleString("en-US", { timeZone: "America/New_York" }));
+      const target = new Date(etNow);
+      target.setHours(17, 15, 0, 0);
+      if (target <= etNow) target.setDate(target.getDate() + 1);
+      const diffM = Math.max(0, Math.floor((target - etNow) / 60000));
+      const ch = Math.floor(diffM / 60), cm = diffM % 60;
+      const cdTxt = mqMobile.matches ? ageTxt : (ageTxt + " · Next " + ch + "h " + cm + "m");
+      freshPill.textContent = cdTxt;
+      freshPill.title = "Updated " + ageTxt + " · Daily auto-sync 5:15 PM ET (" + ch + "h " + cm + "m left)";
+    }
+    updateFreshness();
+    setInterval(updateFreshness, 30000);
+
+    function selectSport(sport, pushHash) {
+      const key = PAGES[sport] ? sport : "all";
+      const page = PAGES[key];
+      if (frame.getAttribute("src") !== page.file) {
+        frame.setAttribute("src", page.file);
+      }
+      openFull.setAttribute("href", page.file);
+      document.title = page.title;
+      tabs.forEach(btn => {
+        const active = btn.dataset.sport === key;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      if (pushHash && location.hash !== "#" + key) {
+        history.replaceState(null, "", "#" + key);
+      }
+    }
+
+    tabs.forEach(btn => btn.addEventListener("click", () => selectSport(btn.dataset.sport, true)));
+    window.addEventListener("hashchange", () => {
+      selectSport((location.hash || "#all").replace("#", "").toLowerCase(), false);
+    });
+    selectSport((location.hash || "#all").replace("#", "").toLowerCase(), false);
+  </script>
+</body>
+</html>
